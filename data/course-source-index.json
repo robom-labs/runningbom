@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T09:58:09.645Z",
+  "generatedAt": "2026-11-28T20:10:29.487Z",
   "sourceSnapshotSha256": "700c0a4f34ec69802646ad121e83a422e0d290616ba05575ba49e2ff011ba6dc",
   "sourceRecordCount": 23,
   "records": [
@@ -21,7 +21,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:56:42.703Z",
+      "lastAttemptAt": "2026-11-28T20:09:06.745Z",
       "approvedCourseIds": []
     },
     {
@@ -66,7 +66,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:56:46.613Z",
+      "lastAttemptAt": "2026-11-28T20:09:09.912Z",
       "approvedCourseIds": []
     },
     {
@@ -83,7 +83,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:56:49.077Z",
+      "lastAttemptAt": "2026-11-28T20:09:12.598Z",
       "approvedCourseIds": []
     },
     {
@@ -98,15 +98,15 @@
       "seedUrls": [
         "https://sh-run.co.kr/"
       ],
-      "status": "verified-course-page",
+      "status": "verified-event-page",
       "resolvedOfficialPages": [
         {
           "url": "https://sh-run.co.kr/",
           "pageKind": "event",
           "verified": true,
           "title": "새한미디어마라톤",
-          "checkedAt": "2026-11-28T09:56:50.674Z",
-          "sha256": "b876e21dfd05ccc14f3b2dcde1f109d54132996857532f5a006b9852a5dcec30",
+          "checkedAt": "2026-11-28T20:09:15.215Z",
+          "sha256": "3ad01ce47c96c9a30cdd8ddf87635832a4718a7285880e3a3f5975188c5ef412",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -153,86 +153,56 @@
           "publishedDistanceKm": {
             "Half": 21.0975
           }
+        },
+        {
+          "url": "https://sh-run.co.kr/guide",
+          "pageKind": "event",
+          "verified": true,
+          "title": "guide",
+          "checkedAt": "2026-11-28T20:09:17.400Z",
+          "sha256": "9f314eeec594c4c010fe47f0d74245dab63da27323344c935b0914d4442f2a44",
+          "verification": "live-public-https",
+          "editionEvidence": {
+            "accepted": true,
+            "raceDate": "2026-11-29",
+            "year": "2026",
+            "matchedDate": "시2026. 11. 29",
+            "method": "explicit-year-month-day",
+            "matchedWords": [
+              "새한미디어"
+            ],
+            "excerpt": "라톤 로그인 위젯 문구 2026년 새한미디어마라톤대회안내 대회요강 시상내역 행사안내 오시는길 코스안내 대회요강2026 새한미디어 마라톤 대회 개요 대회명2026 새한미디어 마라톤일시2026. 11. 29(일) 오전 08:00 출발장소평화의공원 평화광장(서울 마포구 월드컵로) 종목하프코스, 10km, 5km참가인원4,000명참가비5km 45,000원 / 10km · 하프 50,000원주최/주관새한일보공동주관에코그린유니온후원순천세계수석박물관 하프 · 10km 동일 : 참가비 50,000원 5km : 참가비 45,000원입금계좌KB국민은행 373701 04 172507예금"
+          },
+          "seedURL": "https://sh-run.co.kr/",
+          "declaredBy": "https://sh-run.co.kr/",
+          "publishedGeometryLinks": [],
+          "publishedDistanceKm": {}
         }
       ],
       "navigationFrontier": [
         {
           "eventId": "schedule-a63a87b3ffd2",
           "raceDate": "2026-11-29",
-          "url": "https://sh-run.co.kr/guide_all",
-          "label": "대회안내",
+          "url": "https://sh-run.co.kr/guide",
+          "label": "대회요강",
           "anchorURL": "https://sh-run.co.kr/",
-          "anchorSha256": "b876e21dfd05ccc14f3b2dcde1f109d54132996857532f5a006b9852a5dcec30",
+          "anchorSha256": "3ad01ce47c96c9a30cdd8ddf87635832a4718a7285880e3a3f5975188c5ef412",
           "seedURL": "https://sh-run.co.kr/",
-          "checkedAt": "2026-11-28T09:56:50.674Z"
+          "checkedAt": "2026-11-28T20:09:15.215Z"
         },
         {
           "eventId": "schedule-a63a87b3ffd2",
           "raceDate": "2026-11-29",
-          "url": "https://sh-run.co.kr/guide",
-          "label": "대회요강",
+          "url": "https://sh-run.co.kr/course",
+          "label": "코스안내",
           "anchorURL": "https://sh-run.co.kr/",
-          "anchorSha256": "b876e21dfd05ccc14f3b2dcde1f109d54132996857532f5a006b9852a5dcec30",
+          "anchorSha256": "3ad01ce47c96c9a30cdd8ddf87635832a4718a7285880e3a3f5975188c5ef412",
           "seedURL": "https://sh-run.co.kr/",
-          "checkedAt": "2026-11-28T09:56:50.674Z"
+          "checkedAt": "2026-11-28T20:09:15.215Z"
         }
       ],
-      "lastAttemptAt": "2026-11-28T09:56:52.396Z",
-      "approvedCourseIds": [],
-      "staleLastKnownOfficialPages": [
-        {
-          "url": "https://sh-run.co.kr/guide",
-          "pageKind": "event",
-          "verified": true,
-          "title": "guide",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "4fce57a5a4f68e7a58d4ca20292186d9e70fe031338e85eb7454572d4a743bf2",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "2026. 11. 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "새한미디어"
-            ],
-            "excerpt": "톤 로그인 위젯 문구 2026년 새한미디어마라톤대회안내 대회요강 시상내역 행사안내 오시는길 코스안내 대회요강2026 새한미디어 마라톤 대회 개요 대회명2026 새한미디어 마라톤일시2026. 11. 29(일) 오전 08:00 출발장소평화의공원 평화광장(서울 마포구 월드컵로) 종목하프코스, 10km, 5km참가인원4,000명참가비5km 45,000원 / 10km · 하프 50,000원주최/주관새한일보공동주관에코그린유니온후원순천세계수석박물관 하프 · 10km 동일 : 참가비 50,000원 5km : 참가비 45,000원입금계좌KB국민은행 373701 04 172507예금주"
-          },
-          "seedURL": "https://sh-run.co.kr/",
-          "declaredBy": "https://sh-run.co.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://sh-run.co.kr/24",
-          "pageKind": "event",
-          "verified": true,
-          "title": "새한미디어마라톤",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "8b78c478bf48c996e10c700b4181d6778e507c5db72e196aa6e537b5e9f3c04f",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "2026년 11월 29",
-            "method": "same-origin-direct-declaration",
-            "matchedWords": [
-              "새한미디어"
-            ],
-            "excerpt": "참가신청 하세요!하프코스 · 10km · 5km선착순 마감 | 조기 마감 시 접수 종료 참가신청 하러가기 2026 새한미디어마라톤 대회함께 달리는 감동, 완주의 기쁨을 경험하세요!2026년 11월 29일 (일) | 상암 평화의공원 참가신청하러가기 단체참여신청 시10% 할인! 단체참가 신청하기 2026 새한미디어마라톤 대회함께 달리는 감동, 완주의 기쁨을 경험하세요!2026년 11월 29일 (일)상암 평화의공원 참가신청 하러가기 대회요강2026 새한미디어 마라톤 대회 개요 대회명2026 새한미디어 마라톤일시2026. 11. 29(일) 오전 07:00-14:00 장소평화",
-            "inheritedFrom": "https://sh-run.co.kr/",
-            "directlyDeclared": true
-          },
-          "seedURL": "https://sh-run.co.kr/",
-          "declaredBy": "https://sh-run.co.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {
-            "Half": 21.0975
-          }
-        }
-      ]
+      "lastAttemptAt": "2026-11-28T20:09:17.447Z",
+      "approvedCourseIds": []
     },
     {
       "eventId": "schedule-e1ef659c5b0d",
@@ -263,7 +233,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:57:02.821Z",
+      "lastAttemptAt": "2026-11-28T20:09:28.031Z",
       "approvedCourseIds": []
     },
     {
@@ -277,166 +247,13 @@
       "seedUrls": [
         "https://ajgrun.kr/"
       ],
-      "status": "retained-last-good",
+      "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:58:05.331Z",
-      "lastAttemptStatus": "pending-budget",
+      "lastAttemptAt": "2026-11-28T20:10:24.478Z",
       "approvedCourseIds": [
         "discovered-da0106bc81a79553-5k",
         "discovered-b989ab565e0463ab-10k"
-      ],
-      "staleLastKnownOfficialPages": [
-        {
-          "url": "https://ajgrun.kr/",
-          "pageKind": "event",
-          "verified": true,
-          "title": "제14회 안중근 평화 마라톤 대회제14회 안중근 평화 마라톤 대회",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "67c466a0dd86e7f278acd99155ca291eeae61ace339977797609be1563ecfe70",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "2026년 11월 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "안중근",
-              "평화"
-            ],
-            "excerpt": "자추가 대회기록 커뮤니티 공지사항 자유게시판 자주묻는질문 환불신청 대회갤러리 카톡문의 0.003.26(목) 안중근 정신찾기 새로운 개념의 통일운동제14회 안중근 평화 마라톤 대회 2026년 11월 29일(일) 오전 07:30여의도공원 문화의마당 멈추지 않는 신념, 평화를 향한 발걸음제14회 안중근 평화 마라톤 대회 2026년 11월 29일(일) 오전 07:30여의도공원 문화의마당 스포츠로 하나 되는 평화의 장,기억을 나누는 축제우리가 함께 달릴 때, 평화는 현실이 됩니다. 2026년 11월 29일(일) 오전 07:30 재생 일시정지 PREV NEXT 2026.3.1 "
-          },
-          "seedURL": "https://ajgrun.kr/",
-          "declaredBy": null,
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://ajgrun.kr/info/course.asp",
-          "pageKind": "course",
-          "verified": true,
-          "title": "제14회 안중근 평화 마라톤 대회2026 제13회 안중근평화마라톤 대회",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "019bd6b1cb82819f4b5b39018c6ae4969bee68808c00fd9637db3807b9708cb6",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "2026년 11월 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "안중근",
-              "평화"
-            ],
-            "excerpt": "내 기념품안내 참가신청ᆞ조회 참가비안내 참가신청 참가신청조회 / 단체참가자추가 대회기록 커뮤니티 공지사항 자유게시판 자주묻는질문 환불신청 대회갤러리 카톡문의 0.003.26(목) 2026년 11월 29일 제14회 안중근 평화 마라톤 대회 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 코스안내 Home > 대회안내> 코스안내 5km 코스 10km 코스 하프코스 서울특별시 영등포구 여의공원로 68(여의도동) 지하철 이용시 9호선 '국회의사당역' 4번 출구에서 516m 버스 이용시 마을 .."
-          },
-          "seedURL": "https://ajgrun.kr/",
-          "declaredBy": "https://ajgrun.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://ajgrun.kr/info/",
-          "pageKind": "event",
-          "verified": true,
-          "title": "제14회 안중근 평화 마라톤 대회2026 제13회 안중근평화마라톤 대회",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "52f58fa1df5b22de3cab65cbaea985813cdfbfaa55162b5e70d5b647f9757b15",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "2026년 11월 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "안중근",
-              "평화"
-            ],
-            "excerpt": "내 기념품안내 참가신청ᆞ조회 참가비안내 참가신청 참가신청조회 / 단체참가자추가 대회기록 커뮤니티 공지사항 자유게시판 자주묻는질문 환불신청 대회갤러리 카톡문의 0.003.26(목) 2026년 11월 29일 제14회 안중근 평화 마라톤 대회 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 대회요강 Home > 대회안내> 대회요강 대회요강 안중근평화마라톤대회 안내정보 대회정보 대회명 제14회 안중근 평화 마라톤 출발지 여의도공원 문화의마당 대회일시 2026년 11월 29일(일) 오전 07:30 출발 접수기간 2026년 11월 22일(일)까지 환불기간 2026년 11월"
-          },
-          "seedURL": "https://ajgrun.kr/",
-          "declaredBy": "https://ajgrun.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://ajgrun.kr/info/invite.asp",
-          "pageKind": "event",
-          "verified": true,
-          "title": "제14회 안중근 평화 마라톤 대회2026 제13회 안중근평화마라톤 대회",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "9aabf937876f6b24062b6a1654afa61a24656ecb585a0344e62c6a40188c728b",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "2026년 11월 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "안중근",
-              "평화"
-            ],
-            "excerpt": "내 기념품안내 참가신청ᆞ조회 참가비안내 참가신청 참가신청조회 / 단체참가자추가 대회기록 커뮤니티 공지사항 자유게시판 자주묻는질문 환불신청 대회갤러리 카톡문의 0.003.26(목) 2026년 11월 29일 제14회 안중근 평화 마라톤 대회 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 인사말 Home > 대회안내> 인사말 인사말 기억을 넘어 실천으로, 달림으로 이어가는 평화의 길 제14회 안중근 평화 마라톤 대회에 함께해 주신 모든 분께 진심으로 감사드립니다. 안중근 의사는 조국의 독립을 위해 자신의 삶을 바친 독립운동가이자, 서로의 존엄을 지키며 함께 살아가는"
-          },
-          "seedURL": "https://ajgrun.kr/",
-          "declaredBy": "https://ajgrun.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://ajgrun.kr/info/notice.asp",
-          "pageKind": "event",
-          "verified": true,
-          "title": "제14회 안중근 평화 마라톤 대회2026 제13회 안중근평화마라톤 대회대회",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "f5c0fc09f313c087d6a20e837284fd5e6c0d42046d7901f1d8a7bfba35c5ca9e",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "2026년 11월 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "안중근",
-              "평화"
-            ],
-            "excerpt": "내 기념품안내 참가신청ᆞ조회 참가비안내 참가신청 참가신청조회 / 단체참가자추가 대회기록 커뮤니티 공지사항 자유게시판 자주묻는질문 환불신청 대회갤러리 카톡문의 0.003.26(목) 2026년 11월 29일 제14회 안중근 평화 마라톤 대회 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 참가유의사항 Home > 대회안내> 참가유의사항 참가자 유의사항 집결시간 및 장소 • 시간 2026년 11월 29일(일) 07:30 출발 • 집결 2026년 11월 29일(일) 06:30 집결 • 장소 여의도공원 문화의마당 탈의 및 물품 보관소 운영 • 대회 당일 탈의실 및 물품 "
-          },
-          "seedURL": "https://ajgrun.kr/",
-          "declaredBy": "https://ajgrun.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://ajgrun.kr/info/location.asp",
-          "pageKind": "event",
-          "verified": true,
-          "title": "제14회 안중근 평화 마라톤 대회2026 제13회 안중근평화마라톤 대회",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "3bb4704cf8ebd4531b98a96124e368ec84554f79585440a3c35175e7a8999b11",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "2026년 11월 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "안중근",
-              "평화"
-            ],
-            "excerpt": "내 기념품안내 참가신청ᆞ조회 참가비안내 참가신청 참가신청조회 / 단체참가자추가 대회기록 커뮤니티 공지사항 자유게시판 자주묻는질문 환불신청 대회갤러리 카톡문의 0.003.26(목) 2026년 11월 29일 제14회 안중근 평화 마라톤 대회 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 대회장 찾아가기 Home > 대회안내> 대회장 찾아가기 여의도공원 문화의마당 서울 영등포구 여의도동 2 네이버지도 보러가기 지하철로 오시는 길 지하철 5·9호선 여의도역 3번 출구 3번 출구에서 국회의사당 방향으로 이동한 후 여의도공원으로 들어오세요. 공원 내 문화의마당 대회 집결"
-          },
-          "seedURL": "https://ajgrun.kr/",
-          "declaredBy": "https://ajgrun.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        }
       ]
     },
     {
@@ -451,15 +268,15 @@
       "seedUrls": [
         "https://runwithus.co.kr/index"
       ],
-      "status": "verified-course-page",
+      "status": "verified-event-page",
       "resolvedOfficialPages": [
         {
           "url": "https://runwithus.co.kr/index",
           "pageKind": "event",
           "verified": true,
           "title": "2026 천안희망나눔 마라톤",
-          "checkedAt": "2026-11-28T09:58:07.756Z",
-          "sha256": "70c9336036eaebcddd76bf89fd7fa7f4e872d2564b011f5919d3815adc7d93a0",
+          "checkedAt": "2026-11-28T20:10:27.127Z",
+          "sha256": "0a602b92f0bdf62ffb67d39d73cc814755e86726a434694bdb3e5490918d3171",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -502,132 +319,58 @@
           "declaredBy": "https://runwithus.co.kr/index",
           "publishedGeometryLinks": [],
           "publishedDistanceKm": {}
-        }
-      ],
-      "navigationFrontier": [
-        {
-          "eventId": "schedule-8545440939c1",
-          "raceDate": "2026-11-29",
-          "url": "https://runwithus.co.kr/15",
-          "label": "대회안내",
-          "anchorURL": "https://runwithus.co.kr/index",
-          "anchorSha256": "70c9336036eaebcddd76bf89fd7fa7f4e872d2564b011f5919d3815adc7d93a0",
-          "seedURL": "https://runwithus.co.kr/index",
-          "checkedAt": "2026-11-28T09:58:07.756Z"
-        },
-        {
-          "eventId": "schedule-8545440939c1",
-          "raceDate": "2026-11-29",
-          "url": "https://runwithus.co.kr/21",
-          "label": "대회요강",
-          "anchorURL": "https://runwithus.co.kr/index",
-          "anchorSha256": "70c9336036eaebcddd76bf89fd7fa7f4e872d2564b011f5919d3815adc7d93a0",
-          "seedURL": "https://runwithus.co.kr/index",
-          "checkedAt": "2026-11-28T09:58:07.756Z"
-        }
-      ],
-      "lastAttemptAt": "2026-11-28T09:58:09.643Z",
-      "approvedCourseIds": [
-        "discovered-23eac5a7877732d9-5k",
-        "discovered-d4db8ae51772c16b-10k"
-      ],
-      "staleLastKnownOfficialPages": [
-        {
-          "url": "https://runwithus.co.kr/31/?idx=174918546&bmode=view",
-          "pageKind": "course",
-          "verified": true,
-          "title": "[코스 확정 안내] 2026 천안희망나눔 마라톤 — 걷기 3.65km·5km·10km : 2026 천안희망나눔 마라톤",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "fbf509481fb5bda8d1de12869e62acb4ce6cacf589739e87d979b9a0bcb4fc49",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "2026년 11월 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "천안독립기념관"
-            ],
-            "excerpt": "살펴봐 주세요.현장에서는 안내 표지와 운영요원의 안내에 따라 이동해 주세요.대회 전 홈페이지 공지사항과 코스안내를 다시 확인해 주세요.우리의 한 걸음이 누군가에게 희망이 되는 날,2026년 11월 29일 천안 독립기념관에서 만나겠습니다.참가자 여러분의 뜻깊은 도전과 완주를 응원합니다.감사합니다.2026 천안희망나눔 마라톤 사무국코스안내 바로가기 → [물품 발송 안내] 배번호 등 대회 물품, 11월 9일부터 신청 주소로 우편 발송 목록 주최 : 충남 사랑의열매 ᅵ천안시사랑의열매나눔봉사단 주관 : 이봉주 장학회 ᅵ 천안시사랑의열매나눔봉사단 l 구공스테이 상호 : 주식회사"
-          },
-          "seedURL": "https://runwithus.co.kr/index",
-          "declaredBy": "https://runwithus.co.kr/index",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
         },
         {
           "url": "https://runwithus.co.kr/21",
           "pageKind": "event",
           "verified": true,
           "title": "2026 천안희망나눔 마라톤",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "60826d94cb29cc8a7e4cb08e8703c191cb53bcdb0f78f1b16821dd0c7c2db55d",
-          "verification": "hash-verified-saved-audit",
+          "checkedAt": "2026-11-28T20:10:29.450Z",
+          "sha256": "e11c464340f6f05438eeab0f44088825290429795aa891d3ca4da256b87d41e4",
+          "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
             "raceDate": "2026-11-29",
             "year": "2026",
-            "matchedDate": "2026년 11월 29",
+            "matchedDate": "시2026년 11월 29",
             "method": "explicit-year-month-day",
             "matchedWords": [
               "천안독립기념관"
             ],
-            "excerpt": "티 대회요강 코스안내 참가유의사항 대회장 찾아가기 Overview대회요강 대회요강 코스안내 참가유의사항 대회장 찾아가기 대회요강 대회정보 대회명2026 천안희망나눔 마라톤 대회일시2026년 11월 29일(일) 08:00~14:00 대회장소천안 독립기념관 겨레의큰마당 대회종목10KM, 5KM, 3.65KM(걷기) 주최충남 사랑의열매 ᅵ 천안시사랑의열매나눔봉사단 주관이봉주 장학회 ᅵ 천안시사랑의열매나눔봉사단 l 구공스테이 후원 후원 구공스테이 ᅵ 오소 디퓨저 ᅵ 오소만물상 ᅵ 포스기어 참가비안내 참가비걷기(3.65km) : 19,000원 ᅵ 마라톤(5km・10km) : "
+            "excerpt": " 안내도 참가유의사항 대회장 찾아가기 Overview대회요강 대회요강 코스안내 행사장 안내도 참가유의사항 대회장 찾아가기 대회요강 대회정보 대회명2026 천안희망나눔 마라톤 대회일시2026년 11월 29일(일) 08:00~14:00 대회장소천안 독립기념관 겨레의큰마당 대회종목10KM, 5KM, 3.65KM(걷기) 주최충남 사랑의열매 ᅵ 천안시사랑의열매나눔봉사단 주관이봉주 장학회 ᅵ 천안시사랑의열매나눔봉사단 l 구공스테이 후원 후원 구공스테이 ᅵ 오소 디퓨저 ᅵ 오소만물상 ᅵ 포스기어 참가비안내 참가비걷기(3.65km) : 19,000원 ᅵ 마라톤(5km・10km) :"
           },
           "seedURL": "https://runwithus.co.kr/index",
           "declaredBy": "https://runwithus.co.kr/index",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://runwithus.co.kr/31/?idx=174918697&bmode=view",
-          "pageKind": "event",
-          "verified": true,
-          "title": "[물품 발송 안내] 배번호 등 대회 물품, 11월 9일부터 신청 주소로 우편 발송 : 2026 천안희망나눔 마라톤",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "a2c0e309ddf91f3289dd3e736a0acff4a1071b1762b360e14e864a8973850ecf",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "2026년 11월 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "천안독립기념관"
-            ],
-            "excerpt": "지참하실 수 있도록 잘 보관해 주세요.수령하신 물품에 이상이 있거나 배송 관련 확인이 필요한 경우 사무국으로 문의해 주세요.참가자 여러분의 한 걸음이 따뜻한 나눔으로 이어지는 날,2026년 11월 29일 천안 독립기념관에서 만나겠습니다.안전하고 즐거운 대회를 향한 여러분의 준비를 응원합니다.감사합니다.2026 천안희망나눔 마라톤 사무국 [출발 안내] 5km·10km 신청순 그룹 배정 및 출발 시간 안내 [코스 확정 안내] 2026 천안희망나눔 마라톤 — 걷기 3.65km·5km·10km 목록 주최 : 충남 사랑의열매 ᅵ천안시사랑의열매나눔봉사단 주관 : 이봉주 장학회 "
-          },
-          "seedURL": "https://runwithus.co.kr/index",
-          "declaredBy": "https://runwithus.co.kr/index",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://runwithus.co.kr/31/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=174918546&t=board",
-          "pageKind": "course",
-          "verified": true,
-          "title": "[코스 확정 안내] 2026 천안희망나눔 마라톤 — 걷기 3.65km·5km·10km : 2026 천안희망나눔 마라톤",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "59bf90c425920feab2b53ffe25e89a937c40b4bdf6bfec38fa5fefbdada6ed39",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "2026년 11월 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "천안독립기념관"
-            ],
-            "excerpt": "살펴봐 주세요.현장에서는 안내 표지와 운영요원의 안내에 따라 이동해 주세요.대회 전 홈페이지 공지사항과 코스안내를 다시 확인해 주세요.우리의 한 걸음이 누군가에게 희망이 되는 날,2026년 11월 29일 천안 독립기념관에서 만나겠습니다.참가자 여러분의 뜻깊은 도전과 완주를 응원합니다.감사합니다.2026 천안희망나눔 마라톤 사무국코스안내 바로가기 → [물품 발송 안내] 배번호 등 대회 물품, 11월 9일부터 신청 주소로 우편 발송 목록 주최 : 충남 사랑의열매 ᅵ천안시사랑의열매나눔봉사단 주관 : 이봉주 장학회 ᅵ 천안시사랑의열매나눔봉사단 l 구공스테이 상호 : 주식회사"
-          },
-          "seedURL": "https://runwithus.co.kr/index",
-          "declaredBy": "https://runwithus.co.kr/31/?idx=174918697&bmode=view",
           "publishedGeometryLinks": [],
           "publishedDistanceKm": {}
         }
+      ],
+      "navigationFrontier": [
+        {
+          "eventId": "schedule-8545440939c1",
+          "raceDate": "2026-11-29",
+          "url": "https://runwithus.co.kr/21",
+          "label": "대회요강",
+          "anchorURL": "https://runwithus.co.kr/index",
+          "anchorSha256": "0a602b92f0bdf62ffb67d39d73cc814755e86726a434694bdb3e5490918d3171",
+          "seedURL": "https://runwithus.co.kr/index",
+          "checkedAt": "2026-11-28T20:10:27.127Z"
+        },
+        {
+          "eventId": "schedule-8545440939c1",
+          "raceDate": "2026-11-29",
+          "url": "https://runwithus.co.kr/22",
+          "label": "코스안내",
+          "anchorURL": "https://runwithus.co.kr/index",
+          "anchorSha256": "0a602b92f0bdf62ffb67d39d73cc814755e86726a434694bdb3e5490918d3171",
+          "seedURL": "https://runwithus.co.kr/index",
+          "checkedAt": "2026-11-28T20:10:27.127Z"
+        }
+      ],
+      "lastAttemptAt": "2026-11-28T20:10:29.484Z",
+      "approvedCourseIds": [
+        "discovered-23eac5a7877732d9-5k",
+        "discovered-d4db8ae51772c16b-10k"
       ]
     },
     {
@@ -657,7 +400,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:57:03.454Z",
+      "lastAttemptAt": "2026-11-28T20:09:28.770Z",
       "approvedCourseIds": []
     },
     {
@@ -671,178 +414,13 @@
       "seedUrls": [
         "https://energyrun.kr/"
       ],
-      "status": "retained-last-good",
+      "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:57:07.391Z",
-      "lastAttemptStatus": "pending-budget",
+      "lastAttemptAt": "2026-11-28T20:09:31.986Z",
       "approvedCourseIds": [
         "v53-image-schedule-ea1078c4a6be-20261205-5km",
         "v53-image-schedule-ea1078c4a6be-20261205-10km"
-      ],
-      "staleLastKnownOfficialPages": [
-        {
-          "url": "https://energyrun.kr/",
-          "pageKind": "event",
-          "verified": true,
-          "title": "2026 하남 미사 호수 에너지런2026 하남 미사 호수 에너지런하남 어텀 패밀리 마라톤 대회 취소 안내",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "8359293fb89056206fbe418dac89f91ece93b3336337cb5652121153ed432bee",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-05",
-            "year": "2026",
-            "matchedDate": "2026년 12월 5",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "하남",
-              "미사",
-              "호수",
-              "에너지런"
-            ],
-            "excerpt": " 대회기록 개인기록조회 커뮤니티 공지사항 자주묻는질문 환불신청 대회갤러리 카카오톡문의 MENU Menu 0.003.26(목) 2026 하남 미사 호수 에너지런 하남 미사 경정 공원2026년 12월 5일(토) 대회요강 대회일시 2026.12.05(토요일)오전 09시 00분 출발 출발지 하남미사 경정공원 접수기간 ~ 2026.11.26(목요일) 까지(조기 마감 될 수 있음) 참가종목 5km, 10km 참가비 전종목 - 50,000원 참가비입금 신한은행 140-016-401006 행복한가게 주최/주관 (사)행복한가게 Day Hour Min Sec 2026 하남 미사 호수 "
-          },
-          "seedURL": "https://energyrun.kr/",
-          "declaredBy": null,
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://energyrun.kr/info/course.asp",
-          "pageKind": "course",
-          "verified": true,
-          "title": "2026 하남 미사 호수 에너지런2026 하남 미사 호수 에너지런대회",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "0c9307fbd5b8fad6af2ae4217254e2ea173f1e54ba93b722d5dcc28ab7eece27",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-05",
-            "year": "2026",
-            "matchedDate": "2026년 12월 5",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "하남",
-              "미사",
-              "호수",
-              "에너지런"
-            ],
-            "excerpt": "청ᆞ조회 참가비안내 참가신청 참가신청조회 단체참가자추가 대회기록 개인기록조회 커뮤니티 공지사항 자주묻는질문 환불신청 대회갤러리 카카오톡문의 MENU Menu 0.003.26(목) 2026년 12월 5일(토)하남 미사 호수 에너지런 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 코스안내 Home > 대회안내> 코스안내 - 5Km 코스 - - 10Km 코스 하남미사경정공원에서 \"출발/도착\" 하는 것은 변동없으나, 마라톤 주로 코스는 변경될 수 있습니다. 카톡상담 참가신청 홈 상담문의 메뉴 2026 하남 미사 호수 에너지런 하남 미사 경정 공원2026년 12월 5일"
-          },
-          "seedURL": "https://energyrun.kr/",
-          "declaredBy": "https://energyrun.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://energyrun.kr/info/",
-          "pageKind": "event",
-          "verified": true,
-          "title": "2026 하남 미사 호수 에너지런2026 하남 미사 호수 에너지런대회",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "0b7a30d7db11b0d991ff5e2045c0c8f90ab42efe150bb6f1921ffaabdaacb1ae",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-05",
-            "year": "2026",
-            "matchedDate": "2026년 12월 5",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "하남",
-              "미사",
-              "호수",
-              "에너지런"
-            ],
-            "excerpt": "청ᆞ조회 참가비안내 참가신청 참가신청조회 단체참가자추가 대회기록 개인기록조회 커뮤니티 공지사항 자주묻는질문 환불신청 대회갤러리 카카오톡문의 MENU Menu 0.003.26(목) 2026년 12월 5일(토)하남 미사 호수 에너지런 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 대회요강 Home > 대회안내> 대회요강 대회정보 대회명 2026 하남 미사 호수 에너지런 대회일시 2026.12.05(토요일) 오전 09시 00분 출발 접수기간 ~ 2026.11.26(목요일) 까지 대회장소 하남미사 경정공원 대회종목 5km, 10km 주최/주관 (사)행복한가게 후원 참"
-          },
-          "seedURL": "https://energyrun.kr/",
-          "declaredBy": "https://energyrun.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://energyrun.kr/info/invite.asp",
-          "pageKind": "event",
-          "verified": true,
-          "title": "2026 하남 미사 호수 에너지런2026 하남 미사 호수 에너지런",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "709cdb6de4f61d6d10a545ed2b92723a9ae1bb653364a1b8822006a3116aaa03",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-05",
-            "year": "2026",
-            "matchedDate": "2026년 12월 5",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "하남",
-              "미사",
-              "호수",
-              "에너지런"
-            ],
-            "excerpt": "청ᆞ조회 참가비안내 참가신청 참가신청조회 단체참가자추가 대회기록 개인기록조회 커뮤니티 공지사항 자주묻는질문 환불신청 대회갤러리 카카오톡문의 MENU Menu 0.003.26(목) 2026년 12월 5일(토)하남 미사 호수 에너지런 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 인사말 Home > 대회안내> 인사말 2026 하남 미사 호수 에너지런는 생활체육의 활성화와 지역 주민의 건강 증진 및 스포츠 문화 발전을 통하여 지역 이미지 향상과 구민 화합의 한마당을 목적으로 개최하게 되었습니다. 안녕하십니까, 2026 하남 미사 호수 에너지런에 함께해 주신 여러분들"
-          },
-          "seedURL": "https://energyrun.kr/",
-          "declaredBy": "https://energyrun.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://energyrun.kr/info/notice.asp",
-          "pageKind": "event",
-          "verified": true,
-          "title": "2026 하남 미사 호수 에너지런2026 하남 미사 호수 에너지런",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "fc02ee2b0b3f1c2ff3c0278f2e57854fe8dae62a2d4953ccbe14116a57105690",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-05",
-            "year": "2026",
-            "matchedDate": "2026년 12월 5",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "하남",
-              "미사",
-              "호수",
-              "에너지런"
-            ],
-            "excerpt": "청ᆞ조회 참가비안내 참가신청 참가신청조회 단체참가자추가 대회기록 개인기록조회 커뮤니티 공지사항 자주묻는질문 환불신청 대회갤러리 카카오톡문의 MENU Menu 0.003.26(목) 2026년 12월 5일(토)하남 미사 호수 에너지런 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 참가유의사항 Home > 대회안내> 참가유의사항 집결시간 및 장소 시간 2026년 12월 05일 (토) 09:00 출발 집결 2026년 12월 05일 (토) 08:00 집결 장소 하남미사 경정공원 탈의 및 물품 보관소 운영 대회 당일 탈의실 및 물품 보관소를 운영합니다. 단, 귀중품은 각"
-          },
-          "seedURL": "https://energyrun.kr/",
-          "declaredBy": "https://energyrun.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://energyrun.kr/info/location.asp",
-          "pageKind": "event",
-          "verified": true,
-          "title": "2026 하남 미사 호수 에너지런2026 하남 미사 호수 에너지런",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "80eadf052a16de656fc05d4199345b916d29229a02399df57cfa2ca197a5591d",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-05",
-            "year": "2026",
-            "matchedDate": "2026년 12월 5",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "하남",
-              "미사",
-              "호수",
-              "에너지런"
-            ],
-            "excerpt": "청ᆞ조회 참가비안내 참가신청 참가신청조회 단체참가자추가 대회기록 개인기록조회 커뮤니티 공지사항 자주묻는질문 환불신청 대회갤러리 카카오톡문의 MENU Menu 0.003.26(목) 2026년 12월 5일(토)하남 미사 호수 에너지런 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 대회장 찾아가기 Home > 대회안내> 대회장 찾아가기 2026 하남 미사 호수 에너지런대회 하남 미사 경정공원 지번경기 하남시 미사동 15 문의 02-888-8875 지도 스카이뷰 대회 당일 주차 공간이 협소하고 혼잡이 예상되오니 대중교통을 이용해 주시기 바랍니다. 네이버지도 보러가기 "
-          },
-          "seedURL": "https://energyrun.kr/",
-          "declaredBy": "https://energyrun.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        }
       ]
     },
     {
@@ -858,7 +436,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:57:07.581Z",
+      "lastAttemptAt": "2026-11-28T20:09:32.190Z",
       "approvedCourseIds": []
     },
     {
@@ -876,7 +454,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:57:18.330Z",
+      "lastAttemptAt": "2026-11-28T20:09:43.147Z",
       "approvedCourseIds": []
     },
     {
@@ -897,8 +475,8 @@
           "pageKind": "event",
           "verified": true,
           "title": "부산브릿지마라톤 BUSAN BRIDGE MARATHON",
-          "checkedAt": "2026-11-28T09:57:20.442Z",
-          "sha256": "2b90da04a0510774c356db825dd2120188b6d0f70d80402c8b9c7b289db52cac",
+          "checkedAt": "2026-11-28T20:09:44.726Z",
+          "sha256": "b79487b6bb4b281356d3dbc9a26d9a9a8f7065040c5dc34b976412fe88f5c4b2",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -923,114 +501,28 @@
         {
           "eventId": "schedule-131f1dcdf8d7",
           "raceDate": "2026-12-06",
-          "url": "https://www.busanmarathon.com/guide/demands?gubun=demands",
-          "label": "참가자 유의사항",
+          "url": "https://www.busanmarathon.com/popup/popup_2026_1012",
+          "label": "",
           "anchorURL": "https://www.busanmarathon.com/",
-          "anchorSha256": "2b90da04a0510774c356db825dd2120188b6d0f70d80402c8b9c7b289db52cac",
+          "anchorSha256": "b79487b6bb4b281356d3dbc9a26d9a9a8f7065040c5dc34b976412fe88f5c4b2",
           "seedURL": "https://www.busanmarathon.com/",
-          "checkedAt": "2026-11-28T09:57:20.442Z"
+          "checkedAt": "2026-11-28T20:09:44.726Z"
         },
         {
           "eventId": "schedule-131f1dcdf8d7",
           "raceDate": "2026-12-06",
-          "url": "https://www.busanmarathon.com/guide/souvenir?gubun=souvenir",
-          "label": "참가기념품",
+          "url": "https://www.busanmarathon.com/guide/mainpoints?gubun=mainpoints",
+          "label": "대회요강",
           "anchorURL": "https://www.busanmarathon.com/",
-          "anchorSha256": "2b90da04a0510774c356db825dd2120188b6d0f70d80402c8b9c7b289db52cac",
+          "anchorSha256": "b79487b6bb4b281356d3dbc9a26d9a9a8f7065040c5dc34b976412fe88f5c4b2",
           "seedURL": "https://www.busanmarathon.com/",
-          "checkedAt": "2026-11-28T09:57:20.442Z"
+          "checkedAt": "2026-11-28T20:09:44.726Z"
         }
       ],
-      "lastAttemptAt": "2026-11-28T09:57:20.463Z",
+      "lastAttemptAt": "2026-11-28T20:09:44.743Z",
       "approvedCourseIds": [
         "v53-image-schedule-131f1dcdf8d7-20261206-42p195km",
         "v53-image-schedule-131f1dcdf8d7-20261206-10km"
-      ],
-      "staleLastKnownOfficialPages": [
-        {
-          "url": "https://www.busanmarathon.com/course/course_full?gubun=full",
-          "pageKind": "course",
-          "verified": true,
-          "title": "부산브릿지마라톤 BUSAN BRIDGE MARATHON",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "3b65621e24f9403ebb136bace251e1b148ab6f5d349d0c6801a68e20eedd000c",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-06",
-            "year": "2026",
-            "matchedDate": "2026년 12월 6",
-            "method": "same-origin-direct-declaration",
-            "matchedWords": [
-              "부산브릿지"
-            ],
-            "excerpt": "EN JP CN Days : Hours : Minutes Seconds 참가신청 바로가기 Race Info 대 회 명부산브릿지마라톤 BUSAN BRIDGE MARATHON 대회일시2026년 12월 6일 일요일 집결장소부산 벡스코 제1전시장 접수기간2026년 8월 24일(월) 10시~ 선착순마감 참가종목풀코스(42.195Km)|로드레이스(10Km) 참가인원총 12,000명 (Full 5,000명|10K 7,000명) 주 최부산광역시, KNN, 대한육상연맹 주 관KNN,부산육상연맹 후 원문화체육관광부 FULL 10K Course Notice 부산브릿지마라톤 추가접수 일정",
-            "inheritedFrom": "https://www.busanmarathon.com/",
-            "directlyDeclared": true
-          },
-          "seedURL": "https://www.busanmarathon.com/",
-          "declaredBy": "https://www.busanmarathon.com/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {
-            "Full": 42.195
-          }
-        },
-        {
-          "url": "https://www.busanmarathon.com/course/course_10k?gubun=10k",
-          "pageKind": "course",
-          "verified": true,
-          "title": "부산브릿지마라톤 BUSAN BRIDGE MARATHON",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "6036b6984e4fa6d5dd4f0f56a0b3a5ff7f0b9d500424be3d2b92a426ecc0805b",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-06",
-            "year": "2026",
-            "matchedDate": "2026년 12월 6",
-            "method": "same-origin-direct-declaration",
-            "matchedWords": [
-              "부산브릿지"
-            ],
-            "excerpt": "EN JP CN Days : Hours : Minutes Seconds 참가신청 바로가기 Race Info 대 회 명부산브릿지마라톤 BUSAN BRIDGE MARATHON 대회일시2026년 12월 6일 일요일 집결장소부산 벡스코 제1전시장 접수기간2026년 8월 24일(월) 10시~ 선착순마감 참가종목풀코스(42.195Km)|로드레이스(10Km) 참가인원총 12,000명 (Full 5,000명|10K 7,000명) 주 최부산광역시, KNN, 대한육상연맹 주 관KNN,부산육상연맹 후 원문화체육관광부 FULL 10K Course Notice 부산브릿지마라톤 추가접수 일정",
-            "inheritedFrom": "https://www.busanmarathon.com/",
-            "directlyDeclared": true
-          },
-          "seedURL": "https://www.busanmarathon.com/",
-          "declaredBy": "https://www.busanmarathon.com/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {
-            "Full": 42.195
-          }
-        },
-        {
-          "url": "https://www.busanmarathon.com/multiboard/skin/notice/board_view.php?gubun=GRB&roundid=1&boardid=grb_notice&maxseq=10",
-          "pageKind": "course",
-          "verified": true,
-          "title": "부산브릿지마라톤 BUSAN BRIDGE MARATHON",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "2b17710892b264d5e42d1d6505f32bec0739d25cef8f61aff9e934a2bb26411b",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-06",
-            "year": "2026",
-            "matchedDate": "2026년 12월 6",
-            "method": "same-origin-direct-declaration",
-            "matchedWords": [
-              "부산브릿지"
-            ],
-            "excerpt": "EN JP CN Days : Hours : Minutes Seconds 참가신청 바로가기 Race Info 대 회 명부산브릿지마라톤 BUSAN BRIDGE MARATHON 대회일시2026년 12월 6일 일요일 집결장소부산 벡스코 제1전시장 접수기간2026년 8월 24일(월) 10시~ 선착순마감 참가종목풀코스(42.195Km)|로드레이스(10Km) 참가인원총 12,000명 (Full 5,000명|10K 7,000명) 주 최부산광역시, KNN, 대한육상연맹 주 관KNN,부산육상연맹 후 원문화체육관광부 FULL 10K Course Notice 부산브릿지마라톤 추가접수 일정",
-            "inheritedFrom": "https://www.busanmarathon.com/",
-            "directlyDeclared": true
-          },
-          "seedURL": "https://www.busanmarathon.com/",
-          "declaredBy": "https://www.busanmarathon.com/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {
-            "Full": 42.195
-          }
-        }
       ]
     },
     {
@@ -1047,7 +539,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:57:22.012Z",
+      "lastAttemptAt": "2026-11-28T20:09:46.259Z",
       "approvedCourseIds": []
     },
     {
@@ -1062,97 +554,13 @@
         "https://gibukidsrun.kr/",
         "https://gibukidsrun.kr/marathon_application/app2.asp"
       ],
-      "status": "retained-last-good",
+      "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:57:32.454Z",
-      "lastAttemptStatus": "unverified",
+      "lastAttemptAt": "2026-11-28T20:09:56.837Z",
       "approvedCourseIds": [
         "v53-image-schedule-5949f7d5a414-20261212-10km",
         "v53-image-schedule-5949f7d5a414-20261212-5km"
-      ],
-      "staleLastKnownOfficialPages": [
-        {
-          "url": "https://gibukidsrun.kr/",
-          "pageKind": "event",
-          "verified": true,
-          "title": "소년소녀 가장 돕기 기부런",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "f5a2148fe7ae003e8d2819a0ea08df4a17067ebb8cd645f188d5ceb8bc3b3bed",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-12",
-            "year": "2026",
-            "matchedDate": "2026. 12. 12",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "소년소녀",
-              "가장",
-              "돕기",
-              "기부런"
-            ],
-            "excerpt": "여형 자선 마라톤으로, 참가비 일부 금액은 기부처를 통해 소년소녀 가장 지원에 사용됩니다. 행사명 2026 소년소녀 가장 돕기 기부런 함께 달리고 함께 나누는 희망 프로젝트 일시 2026. 12. 12. (토) 06:00 운영 개시 · 07:00 개회식 10:00 폐회 / 11:00 철거 완료 장소 월드컵공원 평화광장 서울특별시 마포구 상암동 (공원 내부 코스 기준) 소년소녀 가장 돕기 기부런 대회까지 - 49 일 남았습니다. 함께 달리고 함께 나누는 희망 프로젝트. 한 걸음, 한 걸음이 아이들의 별이 됩니다. 시민 참여형 자선 마라톤으로, 참가비 일부 금액은 기부처"
-          },
-          "seedURL": "https://gibukidsrun.kr/",
-          "declaredBy": null,
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://gibukidsrun.kr/sub/intro/introduce.asp",
-          "pageKind": "event",
-          "verified": true,
-          "title": "소년소녀 가장 돕기 기부런",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "dbfe64b9e7d023bac777a480dfb33c35c03df62c1a21e208e142a1e555fcc70a",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-12",
-            "year": "2026",
-            "matchedDate": "2026년 12월 12",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "소년소녀",
-              "가장",
-              "돕기",
-              "기부런"
-            ],
-            "excerpt": "항 시상안내 기념품안내 찾아오시는 길 MARATHON OVERVIEW 대회개요 소년소녀 가장 돕기 기부런의 모든 정보를 확인하세요 대회명 2026 소년소녀 가장 돕기 기부런 일시 2026년 12월 12일 (토) 오전 06:30 집결, 07:30 출발 장소 월드컵공원 평화광장 종목 10Km (07:30) / 5Km · 걷기 (07:40) 참가비 10Km: 50,000원 / 5Km : 50,000원 / 걷기 : 45,000원 * 기부처을 통해 참가비 일부 기부 주최 주관 기부처 별도공지 문의 02-556-8879 / k-sopung@naver.com MARATHON PU"
-          },
-          "seedURL": "https://gibukidsrun.kr/",
-          "declaredBy": "https://gibukidsrun.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://gibukidsrun.kr/sub/join/guide.asp",
-          "pageKind": "event",
-          "verified": true,
-          "title": "소년소녀 가장 돕기 기부런",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "88ee7a1a8019e9d816d0cc781f07192d3bebd15badf8195f561a7f49b915c582",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-12",
-            "year": "2026",
-            "matchedDate": "2026년 12월 12",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "소년소녀",
-              "가장",
-              "돕기",
-              "기부런"
-            ],
-            "excerpt": "연락처)와 환불받으실 계좌 정보(은행, 예금주, 계좌번호)를 환불신청서에 작성 후 제출해 주시기를 바랍니다. 개인참가신청 단체참가신청 소년소녀 가장 돕기 기부런, 함께 달려주세요 2026년 12월 12일 토요일, 월드컵공원 평화광장 만나요 함께 달리고 함께 나누는 희망 프로젝트! 참가신청 바로가기 → 소년소녀 가장 돕기 기부런 PROPOSAL · 2026 | 함께 달리고 함께 나누는 희망 프로젝트 HOST 주식회사 소풍 · SOPUNG Co., Ltd. 사업자번호 : 250-86-00555 대표 최종화 기부처 초록우산 (사회복지법인 어린이재단) 문의 02-556-88"
-          },
-          "seedURL": "https://gibukidsrun.kr/",
-          "declaredBy": "https://gibukidsrun.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        }
       ]
     },
     {
@@ -1168,146 +576,15 @@
       "seedUrls": [
         "https://www.jinma.co.kr/"
       ],
-      "status": "retained-last-good",
+      "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:57:36.504Z",
-      "lastAttemptStatus": "pending-budget",
+      "lastAttemptAt": "2026-11-28T20:10:00.298Z",
       "approvedCourseIds": [
         "discovered-fe04e83a43084860-full",
         "discovered-b5a3e078c1874281-half",
         "discovered-78825265cf80f7d9-10k",
         "discovered-8bc87ad8db7d6e6b-5k"
-      ],
-      "staleLastKnownOfficialPages": [
-        {
-          "url": "https://www.jinma.co.kr/ko/",
-          "pageKind": "event",
-          "verified": true,
-          "title": "진주마라톤대회",
-          "checkedAt": "2026-10-24T01:15:25.422Z",
-          "sha256": "763a5a5e8420cce7a158ffa69614a43e07d9b2553aaa9ce86bc6f1e943a41c9d",
-          "verification": "hash-verified-main-hegel-official-receipt",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-13",
-            "year": "2026",
-            "matchedDate": "2026년 12월 13",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "진주"
-            ],
-            "excerpt": "[52830] 경상남도 진주시 동진로 415(충무공동, 진주종합경기장내) HOME 사이드메뉴 닫기 LOGIN 시민들이 만드는 풀뿌리 마라톤대회 제36회 진주마라톤대회 D-0일 일시2026년 12월 13일(일) 오전 09:30(출발) 장소진주노을공원(남강댐 물 문화관) 종목4개 종목(풀코스, 하프코스, 10km코스, 5km코스) 접수기간2026년 09월 14일(월) 10:00 ~ (5,000명 선착순) 주최진주시육상연맹 주관진주시육상연맹 record_voice_over인사말 assignment대회요강 emoji_events시상안내 warning_amber유의사항 car"
-          },
-          "seedURL": "https://www.jinma.co.kr/",
-          "declaredBy": null,
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://www.jinma.co.kr/ko/sub3_1.html",
-          "pageKind": "course",
-          "verified": true,
-          "title": "풀코스 | 대회코스 | 진주마라톤대회",
-          "checkedAt": "2026-10-24T01:15:41.461Z",
-          "sha256": "a33f2fb54170951d856d2479e4cb969f864f13d12263a78a99465c271d914538",
-          "verification": "hash-verified-main-hegel-official-receipt",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-13",
-            "year": "2026",
-            "matchedDate": "2026년 12월 13",
-            "method": "same-origin-direct-declaration",
-            "matchedWords": [
-              "진주"
-            ],
-            "excerpt": "[52830] 경상남도 진주시 동진로 415(충무공동, 진주종합경기장내) HOME 사이드메뉴 닫기 LOGIN 시민들이 만드는 풀뿌리 마라톤대회 제36회 진주마라톤대회 D-0일 일시2026년 12월 13일(일) 오전 09:30(출발) 장소진주노을공원(남강댐 물 문화관) 종목4개 종목(풀코스, 하프코스, 10km코스, 5km코스) 접수기간2026년 09월 14일(월) 10:00 ~ (5,000명 선착순) 주최진주시육상연맹 주관진주시육상연맹 record_voice_over인사말 assignment대회요강 emoji_events시상안내 warning_amber유의사항 car",
-            "inheritedFrom": "https://www.jinma.co.kr/ko/",
-            "directlyDeclared": true
-          },
-          "seedURL": "https://www.jinma.co.kr/",
-          "declaredBy": "https://www.jinma.co.kr/ko/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://www.jinma.co.kr/ko/sub3_2.html",
-          "pageKind": "course",
-          "verified": true,
-          "title": "하프코스 | 대회코스 | 진주마라톤대회",
-          "checkedAt": "2026-10-24T01:15:41.697Z",
-          "sha256": "5a4e3123a4f1b4147feb2b5123173fe6b748a660038a32db04664ec7a3411b5e",
-          "verification": "hash-verified-main-hegel-official-receipt",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-13",
-            "year": "2026",
-            "matchedDate": "2026년 12월 13",
-            "method": "same-origin-direct-declaration",
-            "matchedWords": [
-              "진주"
-            ],
-            "excerpt": "[52830] 경상남도 진주시 동진로 415(충무공동, 진주종합경기장내) HOME 사이드메뉴 닫기 LOGIN 시민들이 만드는 풀뿌리 마라톤대회 제36회 진주마라톤대회 D-0일 일시2026년 12월 13일(일) 오전 09:30(출발) 장소진주노을공원(남강댐 물 문화관) 종목4개 종목(풀코스, 하프코스, 10km코스, 5km코스) 접수기간2026년 09월 14일(월) 10:00 ~ (5,000명 선착순) 주최진주시육상연맹 주관진주시육상연맹 record_voice_over인사말 assignment대회요강 emoji_events시상안내 warning_amber유의사항 car",
-            "inheritedFrom": "https://www.jinma.co.kr/ko/",
-            "directlyDeclared": true
-          },
-          "seedURL": "https://www.jinma.co.kr/",
-          "declaredBy": "https://www.jinma.co.kr/ko/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://www.jinma.co.kr/ko/sub3_3.html",
-          "pageKind": "course",
-          "verified": true,
-          "title": "10km 코스 | 대회코스 | 진주마라톤대회",
-          "checkedAt": "2026-10-24T01:15:59.994Z",
-          "sha256": "4b32c931d0d74d6bb9d2eed4382b3caa075fbfae5617605bebb138f57649bbca",
-          "verification": "hash-verified-main-hegel-official-receipt",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-13",
-            "year": "2026",
-            "matchedDate": "2026년 12월 13",
-            "method": "same-origin-direct-declaration",
-            "matchedWords": [
-              "진주"
-            ],
-            "excerpt": "[52830] 경상남도 진주시 동진로 415(충무공동, 진주종합경기장내) HOME 사이드메뉴 닫기 LOGIN 시민들이 만드는 풀뿌리 마라톤대회 제36회 진주마라톤대회 D-0일 일시2026년 12월 13일(일) 오전 09:30(출발) 장소진주노을공원(남강댐 물 문화관) 종목4개 종목(풀코스, 하프코스, 10km코스, 5km코스) 접수기간2026년 09월 14일(월) 10:00 ~ (5,000명 선착순) 주최진주시육상연맹 주관진주시육상연맹 record_voice_over인사말 assignment대회요강 emoji_events시상안내 warning_amber유의사항 car",
-            "inheritedFrom": "https://www.jinma.co.kr/ko/",
-            "directlyDeclared": true
-          },
-          "seedURL": "https://www.jinma.co.kr/",
-          "declaredBy": "https://www.jinma.co.kr/ko/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://www.jinma.co.kr/ko/sub3_4.html",
-          "pageKind": "course",
-          "verified": true,
-          "title": "5km 코스 | 대회코스 | 진주마라톤대회",
-          "checkedAt": "2026-10-24T01:16:00.478Z",
-          "sha256": "d86dc5fa6153f3a86017dc495983c611f2fc9563e730c4faafb609649d514d8d",
-          "verification": "hash-verified-main-hegel-official-receipt",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-13",
-            "year": "2026",
-            "matchedDate": "2026년 12월 13",
-            "method": "same-origin-direct-declaration",
-            "matchedWords": [
-              "진주"
-            ],
-            "excerpt": "[52830] 경상남도 진주시 동진로 415(충무공동, 진주종합경기장내) HOME 사이드메뉴 닫기 LOGIN 시민들이 만드는 풀뿌리 마라톤대회 제36회 진주마라톤대회 D-0일 일시2026년 12월 13일(일) 오전 09:30(출발) 장소진주노을공원(남강댐 물 문화관) 종목4개 종목(풀코스, 하프코스, 10km코스, 5km코스) 접수기간2026년 09월 14일(월) 10:00 ~ (5,000명 선착순) 주최진주시육상연맹 주관진주시육상연맹 record_voice_over인사말 assignment대회요강 emoji_events시상안내 warning_amber유의사항 car",
-            "inheritedFrom": "https://www.jinma.co.kr/ko/",
-            "directlyDeclared": true
-          },
-          "seedURL": "https://www.jinma.co.kr/",
-          "declaredBy": "https://www.jinma.co.kr/ko/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        }
       ]
     },
     {
@@ -1322,172 +599,13 @@
       "seedUrls": [
         "https://k-run.kr/"
       ],
-      "status": "retained-last-good",
+      "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:57:39.862Z",
-      "lastAttemptStatus": "pending-budget",
+      "lastAttemptAt": "2026-11-28T20:10:03.601Z",
       "approvedCourseIds": [
         "v53-image-schedule-ee939bf465d5-20261226-5km",
         "v53-image-schedule-ee939bf465d5-20261226-10km"
-      ],
-      "staleLastKnownOfficialPages": [
-        {
-          "url": "https://k-run.kr/",
-          "pageKind": "event",
-          "verified": true,
-          "title": "2026 코리아시즌 레이스2026 코리아시즌 레이스",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "62c77fa7bd1ce473bcad4fcdd201b9c52a17bd5668b99f55a7db2a3dd99f30b3",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-26",
-            "year": "2026",
-            "matchedDate": "2026.12.26",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "코리아",
-              "시즌",
-              "레이스"
-            ],
-            "excerpt": "조회 커뮤니티 하위분류 공지사항 자주묻는질문 환불신청 대회갤러리 카카오상담문의 전체메뉴열기 전체메뉴 모두가 함께 뛰는 즐거움 2026 코리아시즌 레이스 2026 코리아시즌 레이스 2026.12.26 09:00 2026 코리아시즌 레이스 2026.12.26 09:00 2026 코리아시즌 레이스 2026.12.26 09:00 회사소개 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 시상 및 기념품 시상안내 기념품안내 참가신청ᆞ조회 참가비안내 참가신청 참가신청조회ᆞ단체참가자추가 대회기록 개인기록조회 커뮤니티 공지사항 자주묻는질문 환불신청 대회갤러리 0.003.26(목"
-          },
-          "seedURL": "https://k-run.kr/",
-          "declaredBy": null,
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://k-run.kr/info/course.asp",
-          "pageKind": "course",
-          "verified": true,
-          "title": "2026 코리아시즌 레이스러닝크루 마라톤",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "2ac858d4fc1ce73413e3ae6ba58a6b28bb6608156c5f87dcd5c0f54255187b95",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-26",
-            "year": "2026",
-            "matchedDate": "2026.12.26",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "코리아",
-              "시즌",
-              "레이스"
-            ],
-            "excerpt": "조회 커뮤니티 하위분류 공지사항 자주묻는질문 환불신청 대회갤러리 카카오상담문의 전체메뉴열기 전체메뉴 모두가 함께 뛰는 즐거움 2026 코리아시즌 레이스 2026 코리아시즌 레이스 2026.12.26 09:00 2026 코리아시즌 레이스 2026.12.26 09:00 2026 코리아시즌 레이스 2026.12.26 09:00 회사소개 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 시상 및 기념품 시상안내 기념품안내 참가신청ᆞ조회 참가비안내 참가신청 참가신청조회ᆞ단체참가자추가 대회기록 개인기록조회 커뮤니티 공지사항 자주묻는질문 환불신청 대회갤러리 0.003.26(목"
-          },
-          "seedURL": "https://k-run.kr/",
-          "declaredBy": "https://k-run.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://k-run.kr/info/",
-          "pageKind": "event",
-          "verified": true,
-          "title": "2026 코리아시즌 레이스코리아시즌 레이스",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "f24efb0968185cfa2058cea7288833f2a37d602719c0beeb99a4d5c2addde13f",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-26",
-            "year": "2026",
-            "matchedDate": "2026.12.26",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "코리아",
-              "시즌",
-              "레이스"
-            ],
-            "excerpt": "조회 커뮤니티 하위분류 공지사항 자주묻는질문 환불신청 대회갤러리 카카오상담문의 전체메뉴열기 전체메뉴 모두가 함께 뛰는 즐거움 2026 코리아시즌 레이스 2026 코리아시즌 레이스 2026.12.26 09:00 2026 코리아시즌 레이스 2026.12.26 09:00 2026 코리아시즌 레이스 2026.12.26 09:00 회사소개 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 시상 및 기념품 시상안내 기념품안내 참가신청ᆞ조회 참가비안내 참가신청 참가신청조회ᆞ단체참가자추가 대회기록 개인기록조회 커뮤니티 공지사항 자주묻는질문 환불신청 대회갤러리 0.003.26(목"
-          },
-          "seedURL": "https://k-run.kr/",
-          "declaredBy": "https://k-run.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://k-run.kr/info/invite.asp",
-          "pageKind": "event",
-          "verified": true,
-          "title": "2026 코리아시즌 레이스코리아시즌 레이스",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "6bc346390ab0a60b95ca21c5fad61cbd12fd8c499b29ee0004cd5d90e24e8db5",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-26",
-            "year": "2026",
-            "matchedDate": "2026.12.26",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "코리아",
-              "시즌",
-              "레이스"
-            ],
-            "excerpt": "조회 커뮤니티 하위분류 공지사항 자주묻는질문 환불신청 대회갤러리 카카오상담문의 전체메뉴열기 전체메뉴 모두가 함께 뛰는 즐거움 2026 코리아시즌 레이스 2026 코리아시즌 레이스 2026.12.26 09:00 2026 코리아시즌 레이스 2026.12.26 09:00 2026 코리아시즌 레이스 2026.12.26 09:00 회사소개 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 시상 및 기념품 시상안내 기념품안내 참가신청ᆞ조회 참가비안내 참가신청 참가신청조회ᆞ단체참가자추가 대회기록 개인기록조회 커뮤니티 공지사항 자주묻는질문 환불신청 대회갤러리 0.003.26(목"
-          },
-          "seedURL": "https://k-run.kr/",
-          "declaredBy": "https://k-run.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://k-run.kr/info/notice.asp",
-          "pageKind": "event",
-          "verified": true,
-          "title": "2026 코리아시즌 레이스코리아시즌 레이스",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "0f4b5f0c1a2c226b56a176d1f95c7b381d3e12d09dcbb4c7c6d6852e8d82f34f",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-26",
-            "year": "2026",
-            "matchedDate": "2026.12.26",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "코리아",
-              "시즌",
-              "레이스"
-            ],
-            "excerpt": "조회 커뮤니티 하위분류 공지사항 자주묻는질문 환불신청 대회갤러리 카카오상담문의 전체메뉴열기 전체메뉴 모두가 함께 뛰는 즐거움 2026 코리아시즌 레이스 2026 코리아시즌 레이스 2026.12.26 09:00 2026 코리아시즌 레이스 2026.12.26 09:00 2026 코리아시즌 레이스 2026.12.26 09:00 회사소개 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 시상 및 기념품 시상안내 기념품안내 참가신청ᆞ조회 참가비안내 참가신청 참가신청조회ᆞ단체참가자추가 대회기록 개인기록조회 커뮤니티 공지사항 자주묻는질문 환불신청 대회갤러리 0.003.26(목"
-          },
-          "seedURL": "https://k-run.kr/",
-          "declaredBy": "https://k-run.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://k-run.kr/info/location.asp",
-          "pageKind": "event",
-          "verified": true,
-          "title": "2026 코리아시즌 레이스코리아시즌 레이스",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "2282822a776676951333b62d859de0df3898f3f378009f34a9405afb9681bad4",
-          "verification": "hash-verified-saved-audit",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-12-26",
-            "year": "2026",
-            "matchedDate": "2026.12.26",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "코리아",
-              "시즌",
-              "레이스"
-            ],
-            "excerpt": "조회 커뮤니티 하위분류 공지사항 자주묻는질문 환불신청 대회갤러리 카카오상담문의 전체메뉴열기 전체메뉴 모두가 함께 뛰는 즐거움 2026 코리아시즌 레이스 2026 코리아시즌 레이스 2026.12.26 09:00 2026 코리아시즌 레이스 2026.12.26 09:00 2026 코리아시즌 레이스 2026.12.26 09:00 회사소개 인사말 대회요강 코스안내 참가유의사항 대회장 찾아가기 시상 및 기념품 시상안내 기념품안내 참가신청ᆞ조회 참가비안내 참가신청 참가신청조회ᆞ단체참가자추가 대회기록 개인기록조회 커뮤니티 공지사항 자주묻는질문 환불신청 대회갤러리 0.003.26(목"
-          },
-          "seedURL": "https://k-run.kr/",
-          "declaredBy": "https://k-run.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        }
       ]
     },
     {
@@ -1506,7 +624,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:57:54.366Z",
+      "lastAttemptAt": "2026-11-28T20:10:14.181Z",
       "approvedCourseIds": []
     },
     {
@@ -1522,15 +640,15 @@
         "https://seoul-marathon.com/",
         "https://seoul-marathon.com/95"
       ],
-      "status": "verified-event-page",
+      "status": "verified-course-page",
       "resolvedOfficialPages": [
         {
           "url": "https://seoul-marathon.com/96",
           "pageKind": "event",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-11-28T09:57:56.104Z",
-          "sha256": "5720f06239f1bd6ea7f2652942153f00be6ba8d2388700dd7c4c4ba70491fd5f",
+          "checkedAt": "2026-11-28T20:10:16.719Z",
+          "sha256": "89fb86a61da121dc047c1d89f7187eced194ac80d2520c4aaf444c83a4daa9a6",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -1571,31 +689,15 @@
           "declaredBy": null,
           "publishedGeometryLinks": [],
           "publishedDistanceKm": {}
-        }
-      ],
-      "navigationFrontier": [
-        {
-          "eventId": "schedule-4630dd861837",
-          "raceDate": "2027-03-21",
-          "url": "https://seoul-marathon.com/91",
-          "label": "코스안내",
-          "anchorURL": "https://seoul-marathon.com/96",
-          "anchorSha256": "5720f06239f1bd6ea7f2652942153f00be6ba8d2388700dd7c4c4ba70491fd5f",
-          "seedURL": "https://seoul-marathon.com/96",
-          "checkedAt": "2026-11-28T09:57:56.104Z"
-        }
-      ],
-      "lastAttemptAt": "2026-11-28T09:57:58.935Z",
-      "approvedCourseIds": [],
-      "staleLastKnownOfficialPages": [
+        },
         {
           "url": "https://seoul-marathon.com/91",
           "pageKind": "course",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-10-23T19:41:00.794Z",
-          "sha256": "5e1671f9dbf8e808d069e5d3067cdf79bad7c68b118b18f47eb6718c8b82dc6a",
-          "verification": "hash-verified-saved-audit",
+          "checkedAt": "2026-11-28T20:10:17.591Z",
+          "sha256": "2cf5b066f0ceafaf99e042206c1407b822d37b242e8603d2aa2524c20fc4b2a6",
+          "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
             "raceDate": "2027-03-21",
@@ -1605,7 +707,7 @@
             "matchedWords": [
               "서울"
             ],
-            "excerpt": " NEWS 교류 협력 대회 베이징 마라톤 icon icon KREN日本語 icon 서울마라톤 MENU 대회개요 대회개요 대회명 2027 서울마라톤 겸 제 97회 동아마라톤 대회일 2027년 3월 21일 일요일 집결장소 풀코스: 광화문광장(예정)10km코스: 잠실종합운동장(예정) 부문 ​​풀코스, 10km코스 2026 SEOUL MARATHON RECAP 서울마라톤 조직위원회주소 서울특별시 서대문구 충정로 29 고객센터 02-312-1998 사업자등록번호 102-81-03525 대표이사 김재호, 임채청 통신판매업신고번호 제2016-서울종로-0685 Copyright c",
+            "excerpt": "항 NEWS 교류 협력 대회 베이징 마라톤 icon icon KREN日本語 icon 서울마라톤 MENU 대회개요 대회개요 대회명 2027 서울마라톤 겸 제 97회 동아마라톤 대회일 2027년 3월 21일 일요일 집결장소 풀코스: 광화문광장(예정)10km코스: 잠실종합운동장(예정) 부문 ​​풀코스, 10km코스 2026 SEOUL MARATHON RECAP 서울마라톤 조직위원회주소 서울특별시 서대문구 충정로 29 고객센터 02-312-1998 사업자등록번호 102-81-03525 대표이사 김재호, 임채청 통신판매업신고번호 제2016-서울종로-0685 Copyright ",
             "inheritedFrom": "https://seoul-marathon.com/96",
             "directlyDeclared": true
           },
@@ -1614,7 +716,10 @@
           "publishedGeometryLinks": [],
           "publishedDistanceKm": {}
         }
-      ]
+      ],
+      "navigationFrontier": [],
+      "lastAttemptAt": "2026-11-28T20:10:17.615Z",
+      "approvedCourseIds": []
     },
     {
       "eventId": "schedule-c0e2f01b26d3",
@@ -1631,7 +736,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-28T09:58:02.148Z",
+      "lastAttemptAt": "2026-11-28T20:10:20.998Z",
       "approvedCourseIds": []
     }
   ]
