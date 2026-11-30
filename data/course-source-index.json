@@ -1,135 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:36:28.777Z",
-  "sourceSnapshotSha256": "f5afab5deb62cb2ba1ebf38657b86b026ad612a830852bc18e52fe4bd2a4177f",
-  "sourceRecordCount": 18,
+  "generatedAt": "2026-11-30T08:29:46.595Z",
+  "sourceSnapshotSha256": "43d0629ae825ee2f0688110818e6ac5a7c1aca3a296164fddc921fea5c7c61ed",
+  "sourceRecordCount": 35,
   "records": [
     {
-      "eventId": "schedule-a63a87b3ffd2",
-      "eventName": "2026 새한미디어 마라톤",
-      "raceDate": "2026-11-29",
+      "eventId": "schedule-8d9017136dbf",
+      "eventName": "2026 모악트레일런",
+      "raceDate": "2026-12-05",
       "distanceKeys": [
-        "5K",
-        "10K",
-        "Half"
-      ],
-      "seedUrls": [
-        "https://sh-run.co.kr/"
-      ],
-      "status": "verified-event-page",
-      "resolvedOfficialPages": [
-        {
-          "url": "https://sh-run.co.kr/",
-          "pageKind": "event",
-          "verified": true,
-          "title": "새한미디어마라톤",
-          "checkedAt": "2026-11-29T20:35:16.125Z",
-          "sha256": "3b892ef96a8a9fec73798611285dcd56f6c6d92a69650dfb4b545a5b9ee3228f",
-          "verification": "live-public-https",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "!2026년 11월 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "새한미디어"
-            ],
-            "excerpt": " 참가신청 하세요!하프코스 · 10km · 5km선착순 마감 | 조기 마감 시 접수 종료 참가신청 하러가기 2026 새한미디어마라톤 대회함께 달리는 감동, 완주의 기쁨을 경험하세요!2026년 11월 29일 (일) | 상암 평화의공원 참가신청하러가기 단체참여신청 시10% 할인! 단체참가 신청하기 2026 새한미디어마라톤 대회함께 달리는 감동, 완주의 기쁨을 경험하세요!2026년 11월 29일 (일)상암 평화의공원 참가신청 하러가기 대회요강2026 새한미디어 마라톤 대회 개요 대회명2026 새한미디어 마라톤일시2026. 11. 29(일) 오전 07:00-14:00 장소평"
-          },
-          "seedURL": "https://sh-run.co.kr/",
-          "declaredBy": null,
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {
-            "Half": 21.0975
-          }
-        },
-        {
-          "url": "https://sh-run.co.kr/course",
-          "pageKind": "course",
-          "verified": true,
-          "title": "course",
-          "checkedAt": "2026-11-29T07:31:44.043Z",
-          "sha256": "a646e35edaf5689902511c157fa381f09bab4f309454b5c8d2f556e30f26b4d5",
-          "verification": "live-public-https",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "!2026년 11월 29",
-            "method": "same-origin-direct-declaration",
-            "matchedWords": [
-              "새한미디어"
-            ],
-            "excerpt": " 참가신청 하세요!하프코스 · 10km · 5km선착순 마감 | 조기 마감 시 접수 종료 참가신청 하러가기 2026 새한미디어마라톤 대회함께 달리는 감동, 완주의 기쁨을 경험하세요!2026년 11월 29일 (일) | 상암 평화의공원 참가신청하러가기 단체참여신청 시10% 할인! 단체참가 신청하기 2026 새한미디어마라톤 대회함께 달리는 감동, 완주의 기쁨을 경험하세요!2026년 11월 29일 (일)상암 평화의공원 참가신청 하러가기 대회요강2026 새한미디어 마라톤 대회 개요 대회명2026 새한미디어 마라톤일시2026. 11. 29(일) 오전 07:00-14:00 장소평",
-            "inheritedFrom": "https://sh-run.co.kr/",
-            "directlyDeclared": true
-          },
-          "seedURL": "https://sh-run.co.kr/",
-          "declaredBy": "https://sh-run.co.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {
-            "Half": 21.0975
-          }
-        },
-        {
-          "url": "https://sh-run.co.kr/guide",
-          "pageKind": "event",
-          "verified": true,
-          "title": "guide",
-          "checkedAt": "2026-11-29T20:35:18.240Z",
-          "sha256": "83d1d7d3a925f614f11bb5dc1d6fa435e145ef50bfe2b284415f06656c63b25f",
-          "verification": "live-public-https",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "시2026. 11. 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "새한미디어"
-            ],
-            "excerpt": "라톤 로그인 위젯 문구 2026년 새한미디어마라톤대회안내 대회요강 시상내역 행사안내 오시는길 코스안내 대회요강2026 새한미디어 마라톤 대회 개요 대회명2026 새한미디어 마라톤일시2026. 11. 29(일) 오전 08:00 출발장소평화의공원 평화광장(서울 마포구 월드컵로) 종목하프코스, 10km, 5km참가인원4,000명참가비5km 45,000원 / 10km · 하프 50,000원주최/주관새한일보공동주관에코그린유니온후원순천세계수석박물관 하프 · 10km 동일 : 참가비 50,000원 5km : 참가비 45,000원입금계좌KB국민은행 373701 04 172507예금"
-          },
-          "seedURL": "https://sh-run.co.kr/",
-          "declaredBy": "https://sh-run.co.kr/",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        }
-      ],
-      "navigationFrontier": [
-        {
-          "eventId": "schedule-a63a87b3ffd2",
-          "raceDate": "2026-11-29",
-          "url": "https://sh-run.co.kr/course",
-          "label": "코스안내",
-          "anchorURL": "https://sh-run.co.kr/",
-          "anchorSha256": "3b892ef96a8a9fec73798611285dcd56f6c6d92a69650dfb4b545a5b9ee3228f",
-          "seedURL": "https://sh-run.co.kr/",
-          "checkedAt": "2026-11-29T20:35:16.125Z"
-        },
-        {
-          "eventId": "schedule-a63a87b3ffd2",
-          "raceDate": "2026-11-29",
-          "url": "https://sh-run.co.kr/guide",
-          "label": "대회요강",
-          "anchorURL": "https://sh-run.co.kr/",
-          "anchorSha256": "3b892ef96a8a9fec73798611285dcd56f6c6d92a69650dfb4b545a5b9ee3228f",
-          "seedURL": "https://sh-run.co.kr/",
-          "checkedAt": "2026-11-29T20:35:16.125Z"
-        }
-      ],
-      "lastAttemptAt": "2026-11-29T20:35:18.348Z",
-      "approvedCourseIds": []
-    },
-    {
-      "eventId": "schedule-e1ef659c5b0d",
-      "eventName": "2026 서울사랑마라톤",
-      "raceDate": "2026-11-29",
-      "distanceKeys": [
-        "5K",
-        "10K",
-        "Half"
+        "23K"
       ],
       "seedUrls": [],
       "status": "unverified",
@@ -138,164 +18,11 @@
       "approvedCourseIds": []
     },
     {
-      "eventId": "schedule-0103ac98f029",
-      "eventName": "2026 정읍공동체 프리마켓 마라톤",
-      "raceDate": "2026-11-29",
+      "eventId": "schedule-c6babe7788aa",
+      "eventName": "2026 유관순 평화 마라톤",
+      "raceDate": "2026-12-05",
       "distanceKeys": [
         "5K",
-        "10K"
-      ],
-      "seedUrls": [
-        "https://www.xn--ob0bs4k27c8xc9da633vynbkyur2ft5hckl.kr/"
-      ],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-29T20:35:28.811Z",
-      "approvedCourseIds": []
-    },
-    {
-      "eventId": "schedule-d69c5917f56a",
-      "eventName": "제14회 안중근 평화 마라톤",
-      "raceDate": "2026-11-29",
-      "distanceKeys": [
-        "5K",
-        "10K"
-      ],
-      "seedUrls": [
-        "https://ajgrun.kr/"
-      ],
-      "status": "pending-budget",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-29T20:36:23.589Z",
-      "approvedCourseIds": [
-        "discovered-da0106bc81a79553-5k",
-        "discovered-b989ab565e0463ab-10k"
-      ]
-    },
-    {
-      "eventId": "schedule-8545440939c1",
-      "eventName": "제2회 천안독립기념관 마라톤대회",
-      "raceDate": "2026-11-29",
-      "distanceKeys": [
-        "3.56K",
-        "5K",
-        "10K"
-      ],
-      "seedUrls": [
-        "https://runwithus.co.kr/index"
-      ],
-      "status": "verified-event-page",
-      "resolvedOfficialPages": [
-        {
-          "url": "https://runwithus.co.kr/index",
-          "pageKind": "event",
-          "verified": true,
-          "title": "2026 천안희망나눔 마라톤",
-          "checkedAt": "2026-11-29T20:36:26.063Z",
-          "sha256": "bc2d5d2e0b172325740330ed210a054a53586f2832425a418901780c1d956960",
-          "verification": "live-public-https",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "Y2026. 11. 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "천안독립기념관"
-            ],
-            "excerpt": " HOPE당신의 한 걸음이,누군가의 희망으로.이봉주와 함께 달리고, 독립운동가 후손에게 마음을 전하는 하루.천안 독립기념관에서 나에게 맞는 코스로 함께해요. 01 / RACE DAY2026. 11. 29. 일요일오전 8시 집결 · 9시 출발02 / LOCATION천안 독립기념관집결 장소 · 겨레의집03 / TOGETHER이봉주와 함께하는 레이스독립운동가 후손 후원 CHOOSE YOUR RACE우리의 속도는 달라도,마음은 같은 결승선으로.가볍게 걷는 즐거움부터 나만의 기록에 도전하는 순간까지. WALK · TOGETHER3.65km함께 걷는 희망가족, 친구와 발맞추어나"
-          },
-          "seedURL": "https://runwithus.co.kr/index",
-          "declaredBy": null,
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://runwithus.co.kr/22",
-          "pageKind": "course",
-          "verified": true,
-          "title": "2026 천안희망나눔 마라톤",
-          "checkedAt": "2026-11-29T07:33:06.378Z",
-          "sha256": "4e7f2d35d2529101e4582df191c2668503dfc9de983f33f98221062675798f44",
-          "verification": "live-public-https",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "Y2026. 11. 29",
-            "method": "same-origin-direct-declaration",
-            "matchedWords": [
-              "천안독립기념관"
-            ],
-            "excerpt": " HOPE당신의 한 걸음이,누군가의 희망으로.이봉주와 함께 달리고, 독립운동가 후손에게 마음을 전하는 하루.천안 독립기념관에서 나에게 맞는 코스로 함께해요. 01 / RACE DAY2026. 11. 29. 일요일오전 8시 집결 · 9시 출발02 / LOCATION천안 독립기념관집결 장소 · 겨레의집03 / TOGETHER이봉주와 함께하는 레이스독립운동가 후손 후원 CHOOSE YOUR RACE우리의 속도는 달라도,마음은 같은 결승선으로.가볍게 걷는 즐거움부터 나만의 기록에 도전하는 순간까지. WALK · TOGETHER3.65km함께 걷는 희망가족, 친구와 발맞추어나",
-            "inheritedFrom": "https://runwithus.co.kr/index",
-            "directlyDeclared": true
-          },
-          "seedURL": "https://runwithus.co.kr/index",
-          "declaredBy": "https://runwithus.co.kr/index",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        },
-        {
-          "url": "https://runwithus.co.kr/21",
-          "pageKind": "event",
-          "verified": true,
-          "title": "2026 천안희망나눔 마라톤",
-          "checkedAt": "2026-11-29T20:36:28.731Z",
-          "sha256": "b97b7274ab6d6a1fe5667d25e12f369209f5098f4f1b66763598debaeb2bc35c",
-          "verification": "live-public-https",
-          "editionEvidence": {
-            "accepted": true,
-            "raceDate": "2026-11-29",
-            "year": "2026",
-            "matchedDate": "시2026년 11월 29",
-            "method": "explicit-year-month-day",
-            "matchedWords": [
-              "천안독립기념관"
-            ],
-            "excerpt": " 안내도 참가유의사항 대회장 찾아가기 Overview대회요강 대회요강 코스안내 행사장 안내도 참가유의사항 대회장 찾아가기 대회요강 대회정보 대회명2026 천안희망나눔 마라톤 대회일시2026년 11월 29일(일) 08:00~14:00 대회장소천안 독립기념관 겨레의큰마당 대회종목10KM, 5KM, 3.65KM(걷기) 주최충남 사랑의열매 ᅵ 천안시사랑의열매나눔봉사단 주관이봉주 장학회 ᅵ 천안시사랑의열매나눔봉사단 l 구공스테이 후원 후원 구공스테이 ᅵ 오소 디퓨저 ᅵ 오소만물상 ᅵ 포스기어 참가비안내 참가비걷기(3.65km) : 19,000원 ᅵ 마라톤(5km・10km) :"
-          },
-          "seedURL": "https://runwithus.co.kr/index",
-          "declaredBy": "https://runwithus.co.kr/index",
-          "publishedGeometryLinks": [],
-          "publishedDistanceKm": {}
-        }
-      ],
-      "navigationFrontier": [
-        {
-          "eventId": "schedule-8545440939c1",
-          "raceDate": "2026-11-29",
-          "url": "https://runwithus.co.kr/22",
-          "label": "코스안내",
-          "anchorURL": "https://runwithus.co.kr/index",
-          "anchorSha256": "bc2d5d2e0b172325740330ed210a054a53586f2832425a418901780c1d956960",
-          "seedURL": "https://runwithus.co.kr/index",
-          "checkedAt": "2026-11-29T20:36:26.063Z"
-        },
-        {
-          "eventId": "schedule-8545440939c1",
-          "raceDate": "2026-11-29",
-          "url": "https://runwithus.co.kr/21",
-          "label": "대회요강",
-          "anchorURL": "https://runwithus.co.kr/index",
-          "anchorSha256": "bc2d5d2e0b172325740330ed210a054a53586f2832425a418901780c1d956960",
-          "seedURL": "https://runwithus.co.kr/index",
-          "checkedAt": "2026-11-29T20:36:26.063Z"
-        }
-      ],
-      "lastAttemptAt": "2026-11-29T20:36:28.774Z",
-      "approvedCourseIds": [
-        "discovered-23eac5a7877732d9-5k",
-        "discovered-d4db8ae51772c16b-10k"
-      ]
-    },
-    {
-      "eventId": "schedule-2e1cb273d3c4",
-      "eventName": "제9회 광진구청장배 육상대회",
-      "raceDate": "2026-11-29",
-      "distanceKeys": [
         "10K"
       ],
       "seedUrls": [],
@@ -318,7 +45,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-29T20:35:29.725Z",
+      "lastAttemptAt": "2026-11-30T08:28:55.919Z",
       "approvedCourseIds": []
     },
     {
@@ -335,11 +62,25 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-29T20:35:33.355Z",
+      "lastAttemptAt": "2026-11-30T08:28:58.512Z",
       "approvedCourseIds": [
         "v53-image-schedule-ea1078c4a6be-20261205-5km",
         "v53-image-schedule-ea1078c4a6be-20261205-10km"
       ]
+    },
+    {
+      "eventId": "schedule-4d43b7e1e5cc",
+      "eventName": "2026 허그런(HUG RUN)",
+      "raceDate": "2026-12-05",
+      "distanceKeys": [
+        "5K",
+        "10K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
     },
     {
       "eventId": "schedule-0a1966a96d32",
@@ -354,7 +95,22 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-29T20:35:33.537Z",
+      "lastAttemptAt": "2026-11-30T08:28:58.754Z",
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-5da866a2b89d",
+      "eventName": "오크밸리 윈터 하프 마라톤",
+      "raceDate": "2026-12-05",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
       "approvedCourseIds": []
     },
     {
@@ -372,7 +128,36 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-29T20:35:44.233Z",
+      "lastAttemptAt": "2026-11-30T08:29:09.723Z",
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-a3eec0592a6b",
+      "eventName": "제4회 가든파이브 라이프 레이스",
+      "raceDate": "2026-12-05",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-11864eda3566",
+      "eventName": "2026 대전보문산트레일",
+      "raceDate": "2026-12-06",
+      "distanceKeys": [
+        "10K",
+        "15K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
       "approvedCourseIds": []
     },
     {
@@ -393,8 +178,8 @@
           "pageKind": "event",
           "verified": true,
           "title": "부산브릿지마라톤 BUSAN BRIDGE MARATHON",
-          "checkedAt": "2026-11-29T20:35:45.853Z",
-          "sha256": "98001f43f45240223f693622e1d7c15c3b5bfcd4b0ab6b4654d8813a5dc5cb68",
+          "checkedAt": "2026-11-30T08:29:11.137Z",
+          "sha256": "2d83067a5573136a00f1432c7793908aeb8e037750c49f88f9a04a0a9abc9b70",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -419,29 +204,58 @@
         {
           "eventId": "schedule-131f1dcdf8d7",
           "raceDate": "2026-12-06",
-          "url": "https://www.busanmarathon.com/popup/popup_2026_1012",
-          "label": "",
+          "url": "https://www.busanmarathon.com/guide/award?gubun=award",
+          "label": "시상안내",
           "anchorURL": "https://www.busanmarathon.com/",
-          "anchorSha256": "98001f43f45240223f693622e1d7c15c3b5bfcd4b0ab6b4654d8813a5dc5cb68",
+          "anchorSha256": "2d83067a5573136a00f1432c7793908aeb8e037750c49f88f9a04a0a9abc9b70",
           "seedURL": "https://www.busanmarathon.com/",
-          "checkedAt": "2026-11-29T20:35:45.853Z"
+          "checkedAt": "2026-11-30T08:29:11.137Z"
         },
         {
           "eventId": "schedule-131f1dcdf8d7",
           "raceDate": "2026-12-06",
-          "url": "https://www.busanmarathon.com/guide/mainpoints?gubun=mainpoints",
-          "label": "대회요강",
+          "url": "https://www.busanmarathon.com/guide/demands?gubun=demands",
+          "label": "참가자 유의사항",
           "anchorURL": "https://www.busanmarathon.com/",
-          "anchorSha256": "98001f43f45240223f693622e1d7c15c3b5bfcd4b0ab6b4654d8813a5dc5cb68",
+          "anchorSha256": "2d83067a5573136a00f1432c7793908aeb8e037750c49f88f9a04a0a9abc9b70",
           "seedURL": "https://www.busanmarathon.com/",
-          "checkedAt": "2026-11-29T20:35:45.853Z"
+          "checkedAt": "2026-11-30T08:29:11.137Z"
         }
       ],
-      "lastAttemptAt": "2026-11-29T20:35:45.889Z",
+      "lastAttemptAt": "2026-11-30T08:29:11.163Z",
       "approvedCourseIds": [
         "v53-image-schedule-131f1dcdf8d7-20261206-42p195km",
         "v53-image-schedule-131f1dcdf8d7-20261206-10km"
       ]
+    },
+    {
+      "eventId": "schedule-2ac7a1a39036",
+      "eventName": "2026 청춘런",
+      "raceDate": "2026-12-06",
+      "distanceKeys": [
+        "5K",
+        "10K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-a30620cde104",
+      "eventName": "2026 화순고인돌마라톤",
+      "raceDate": "2026-12-06",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
     },
     {
       "eventId": "schedule-2de9b74c248d",
@@ -457,7 +271,76 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-29T20:35:47.251Z",
+      "lastAttemptAt": "2026-11-30T08:29:12.276Z",
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-73391ac53117",
+      "eventName": "대전보문산트레일런",
+      "raceDate": "2026-12-06",
+      "distanceKeys": [
+        "15K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-677e049186c8",
+      "eventName": "사바스티안 사웨 초청기념 월드레코드 마라톤축제",
+      "raceDate": "2026-12-06",
+      "distanceKeys": [
+        "10K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-c82da2af5f38",
+      "eventName": "제1회 정읍 고향사랑기부마라톤",
+      "raceDate": "2026-12-06",
+      "distanceKeys": [
+        "5K",
+        "10K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-209c8a88c426",
+      "eventName": "제20회 양산전국하프마라톤",
+      "raceDate": "2026-12-06",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-c8643971d2c4",
+      "eventName": "2026 성남 헤리티지 런",
+      "raceDate": "2026-12-12",
+      "distanceKeys": [
+        "5K",
+        "10K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
       "approvedCourseIds": []
     },
     {
@@ -475,11 +358,138 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-29T20:35:57.650Z",
+      "lastAttemptAt": "2026-11-30T08:29:22.653Z",
       "approvedCourseIds": [
         "v53-image-schedule-5949f7d5a414-20261212-10km",
         "v53-image-schedule-5949f7d5a414-20261212-5km"
       ]
+    },
+    {
+      "eventId": "schedule-c294b0cba50d",
+      "eventName": "2026 연합뉴스 하남 국제 트레일런 페스티벌",
+      "raceDate": "2026-12-12",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "15K",
+        "28K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-760d89a4efc4",
+      "eventName": "2026 평창 스노우런",
+      "raceDate": "2026-12-12",
+      "distanceKeys": [
+        "15K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-2141ef3003a7",
+      "eventName": "2026 ONE MORE RUN",
+      "raceDate": "2026-12-12",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-a28ecfd31680",
+      "eventName": "제3회 긍정의힘 마라톤",
+      "raceDate": "2026-12-12",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-cf9e87bff20a",
+      "eventName": "화성레이스",
+      "raceDate": "2026-12-12",
+      "distanceKeys": [
+        "5K",
+        "10K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-65b02a2028f3",
+      "eventName": "2026 시즌마감마라톤대회",
+      "raceDate": "2026-12-13",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-a0f348aa2c71",
+      "eventName": "2026이순신런페스타",
+      "raceDate": "2026-12-13",
+      "distanceKeys": [
+        "6.4K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-2dd6ae4aaf44",
+      "eventName": "부산금정산성트레일",
+      "raceDate": "2026-12-13",
+      "distanceKeys": [
+        "18K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-306681f04e02",
+      "eventName": "제2회 일자산TRAL RUNNING",
+      "raceDate": "2026-12-13",
+      "distanceKeys": [
+        "8K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
     },
     {
       "eventId": "schedule-221be78438dc",
@@ -497,13 +507,28 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-29T20:36:01.206Z",
+      "lastAttemptAt": "2026-11-30T08:29:26.275Z",
       "approvedCourseIds": [
         "discovered-fe04e83a43084860-full",
         "discovered-b5a3e078c1874281-half",
         "discovered-78825265cf80f7d9-10k",
         "discovered-8bc87ad8db7d6e6b-5k"
       ]
+    },
+    {
+      "eventId": "schedule-d6fbf49102d3",
+      "eventName": "제5회 밤섬 마라톤",
+      "raceDate": "2026-12-13",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
     },
     {
       "eventId": "schedule-ee939bf465d5",
@@ -520,7 +545,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-29T20:36:04.343Z",
+      "lastAttemptAt": "2026-11-30T08:29:29.096Z",
       "approvedCourseIds": [
         "v53-image-schedule-ee939bf465d5-20261226-5km",
         "v53-image-schedule-ee939bf465d5-20261226-10km"
@@ -542,7 +567,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-29T20:36:14.772Z",
+      "lastAttemptAt": "2026-11-30T08:29:39.495Z",
       "approvedCourseIds": []
     },
     {
@@ -558,15 +583,15 @@
         "https://seoul-marathon.com/",
         "https://seoul-marathon.com/95"
       ],
-      "status": "verified-course-page",
+      "status": "verified-event-page",
       "resolvedOfficialPages": [
         {
           "url": "https://seoul-marathon.com/96",
           "pageKind": "event",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-11-29T20:36:16.250Z",
-          "sha256": "a1b318014fb864439d9143395b64077e27707c0c3ca728767887436e6a974431",
+          "checkedAt": "2026-11-30T08:29:40.762Z",
+          "sha256": "06a34075e4c4ab1216614072632b326a8377bb285e1d20505b018eb59ac8244b",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -589,8 +614,8 @@
           "pageKind": "event",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-11-29T07:32:52.205Z",
-          "sha256": "fd8040a8c951ef58e1deac527f5d51c192ded63785eb339159a7667534d8831c",
+          "checkedAt": "2026-11-30T08:29:43.263Z",
+          "sha256": "7db143bd2be4e6e023bfa943ec95fd2307649a8462fa8c69feea738b1c2e6a6d",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -635,8 +660,19 @@
           "publishedDistanceKm": {}
         }
       ],
-      "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-29T20:36:16.930Z",
+      "navigationFrontier": [
+        {
+          "eventId": "schedule-4630dd861837",
+          "raceDate": "2027-03-21",
+          "url": "https://seoul-marathon.com/91",
+          "label": "코스안내",
+          "anchorURL": "https://seoul-marathon.com/96",
+          "anchorSha256": "06a34075e4c4ab1216614072632b326a8377bb285e1d20505b018eb59ac8244b",
+          "seedURL": "https://seoul-marathon.com/96",
+          "checkedAt": "2026-11-30T08:29:40.762Z"
+        }
+      ],
+      "lastAttemptAt": "2026-11-30T08:29:43.285Z",
       "approvedCourseIds": []
     },
     {
@@ -654,7 +690,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-11-29T20:36:20.690Z",
+      "lastAttemptAt": "2026-11-30T08:29:46.593Z",
       "approvedCourseIds": []
     }
   ]
