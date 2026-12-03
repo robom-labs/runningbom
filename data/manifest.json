@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "static-c8a1b4a0d72ddc332eb3",
-  "generatedAt": "2026-12-02T02:53:58.677Z",
+  "contentVersion": "static-2e5791b3654eedfaea39",
+  "generatedAt": "2026-12-03T03:07:15.649Z",
   "minimumAppVersion": "0.19.0",
   "checksums": {
-    "races.json": "91a8561f9909e2a70410d8afd327a7cea7471e104c8c70f7fec6393436f17b03",
+    "races.json": "edfb070f68acc03ec75d6dc8c751b7e19013c9ae274312d6e080737bf4b77dc1",
     "shoes.json": "6995c88202f71b27a4683bde2cdd48521e25f6be18d8013f375e0d0f62bb7ea3",
     "upcoming-shoes.json": "8cb8da12ddd7b39aaa145571c915d3521cc9398a713879ddb8ca9c462cd23378",
     "coaching.json": "b74bb0f52aed26946bbdd9fe1a9f36c8b4d3b25e9d5dd1ab90643467aa0f3ce4"
   },
   "sizes": {
-    "races.json": 38859,
+    "races.json": 38861,
     "shoes.json": 7183,
     "upcoming-shoes.json": 238,
     "coaching.json": 1582015
