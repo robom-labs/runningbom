@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-04T22:31:34.831Z",
+  "checkedAt": "2026-12-05T11:55:07.331Z",
   "source": "RunRepeat",
   "sourceUrl": "https://runrepeat.com/catalog/running-shoes",
   "metric": "published-page-views",
@@ -277,7 +277,7 @@
       "model": "Altra Experience Flow 3",
       "value": 2297,
       "evidenceUrl": "https://runrepeat.com/altra-experience-flow-3",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=6",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
       "rank": 63
     },
     {
@@ -605,7 +605,7 @@
       "model": "ASICS Glideride Max 2",
       "value": 1058,
       "evidenceUrl": "https://runrepeat.com/asics-glideride-max-2",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=9",
       "rank": 88
     },
     {
@@ -613,7 +613,7 @@
       "model": "adidas Adizero Adios Pro 5",
       "value": 6053,
       "evidenceUrl": "https://runrepeat.com/adidas-adizero-adios-pro-5",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=6",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=2",
       "rank": 26
     },
     {
@@ -645,7 +645,7 @@
       "model": "adidas Ultraboost 5X",
       "value": 3389,
       "evidenceUrl": "https://runrepeat.com/adidas-ultraboost-5-x",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=2",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
       "rank": 44
     },
     {
@@ -709,7 +709,7 @@
       "model": "adidas Duramo Speed 2",
       "value": 2834,
       "evidenceUrl": "https://runrepeat.com/adidas-duramo-speed-2",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=11",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
       "rank": 49
     },
     {
@@ -773,7 +773,7 @@
       "model": "adidas Adizero Boston 12",
       "value": 3032,
       "evidenceUrl": "https://runrepeat.com/adidas-adizero-boston-12",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=4",
       "rank": 46
     },
     {
