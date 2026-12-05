@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:54:36.019Z",
-  "sourceSnapshotSha256": "7e9401cd4069f07203efe7d5711bc3b94ce1dc3b1d022005e16c6eea0048a18a",
+  "generatedAt": "2026-12-05T07:53:18.194Z",
+  "sourceSnapshotSha256": "6ee73ff267799ec852483bbf6bb575d5ff154616d47d740c8874db5183349788",
   "sourceRecordCount": 35,
   "records": [
     {
@@ -45,7 +45,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-04T20:53:41.057Z",
+      "lastAttemptAt": "2026-12-05T07:52:25.155Z",
       "approvedCourseIds": []
     },
     {
@@ -62,7 +62,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-04T20:53:43.832Z",
+      "lastAttemptAt": "2026-12-05T07:52:28.926Z",
       "approvedCourseIds": [
         "v53-image-schedule-ea1078c4a6be-20261205-5km",
         "v53-image-schedule-ea1078c4a6be-20261205-10km"
@@ -95,7 +95,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-04T20:53:44.021Z",
+      "lastAttemptAt": "2026-12-05T07:52:29.092Z",
       "approvedCourseIds": []
     },
     {
@@ -128,7 +128,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-04T20:53:54.812Z",
+      "lastAttemptAt": "2026-12-05T07:52:39.892Z",
       "approvedCourseIds": []
     },
     {
@@ -178,8 +178,8 @@
           "pageKind": "event",
           "verified": true,
           "title": "부산브릿지마라톤 BUSAN BRIDGE MARATHON",
-          "checkedAt": "2026-12-04T20:53:56.248Z",
-          "sha256": "913b13efd248d98053b72396e3033dff7703fef7a4879d54ca53c550522ffa0f",
+          "checkedAt": "2026-12-05T07:52:41.482Z",
+          "sha256": "5402c0a8bce88cc606483f63d238563c0594a5c427b24f3ef7305f1e1fe9858d",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -204,25 +204,25 @@
         {
           "eventId": "schedule-131f1dcdf8d7",
           "raceDate": "2026-12-06",
-          "url": "https://www.busanmarathon.com/popup/popup_2026_1206",
-          "label": "",
+          "url": "https://www.busanmarathon.com/guide/award?gubun=award",
+          "label": "시상안내",
           "anchorURL": "https://www.busanmarathon.com/",
-          "anchorSha256": "913b13efd248d98053b72396e3033dff7703fef7a4879d54ca53c550522ffa0f",
+          "anchorSha256": "5402c0a8bce88cc606483f63d238563c0594a5c427b24f3ef7305f1e1fe9858d",
           "seedURL": "https://www.busanmarathon.com/",
-          "checkedAt": "2026-12-04T20:53:56.248Z"
+          "checkedAt": "2026-12-05T07:52:41.482Z"
         },
         {
           "eventId": "schedule-131f1dcdf8d7",
           "raceDate": "2026-12-06",
-          "url": "https://www.busanmarathon.com/guide/mainpoints?gubun=mainpoints",
-          "label": "대회요강",
+          "url": "https://www.busanmarathon.com/guide/demands?gubun=demands",
+          "label": "참가자 유의사항",
           "anchorURL": "https://www.busanmarathon.com/",
-          "anchorSha256": "913b13efd248d98053b72396e3033dff7703fef7a4879d54ca53c550522ffa0f",
+          "anchorSha256": "5402c0a8bce88cc606483f63d238563c0594a5c427b24f3ef7305f1e1fe9858d",
           "seedURL": "https://www.busanmarathon.com/",
-          "checkedAt": "2026-12-04T20:53:56.248Z"
+          "checkedAt": "2026-12-05T07:52:41.482Z"
         }
       ],
-      "lastAttemptAt": "2026-12-04T20:53:56.288Z",
+      "lastAttemptAt": "2026-12-05T07:52:41.520Z",
       "approvedCourseIds": [
         "v53-image-schedule-131f1dcdf8d7-20261206-42p195km",
         "v53-image-schedule-131f1dcdf8d7-20261206-10km"
@@ -271,7 +271,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-04T20:53:57.765Z",
+      "lastAttemptAt": "2026-12-05T07:52:42.879Z",
       "approvedCourseIds": []
     },
     {
@@ -358,7 +358,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-04T20:54:08.156Z",
+      "lastAttemptAt": "2026-12-05T07:52:53.143Z",
       "approvedCourseIds": [
         "v53-image-schedule-5949f7d5a414-20261212-10km",
         "v53-image-schedule-5949f7d5a414-20261212-5km"
@@ -507,7 +507,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-04T20:54:11.992Z",
+      "lastAttemptAt": "2026-12-05T07:52:56.761Z",
       "approvedCourseIds": [
         "discovered-fe04e83a43084860-full",
         "discovered-b5a3e078c1874281-half",
@@ -545,7 +545,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-04T20:54:14.928Z",
+      "lastAttemptAt": "2026-12-05T07:52:59.746Z",
       "approvedCourseIds": [
         "v53-image-schedule-ee939bf465d5-20261226-5km",
         "v53-image-schedule-ee939bf465d5-20261226-10km"
@@ -567,7 +567,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-04T20:54:29.508Z",
+      "lastAttemptAt": "2026-12-05T07:53:10.014Z",
       "approvedCourseIds": []
     },
     {
@@ -583,15 +583,15 @@
         "https://seoul-marathon.com/",
         "https://seoul-marathon.com/95"
       ],
-      "status": "verified-course-page",
+      "status": "verified-event-page",
       "resolvedOfficialPages": [
         {
           "url": "https://seoul-marathon.com/96",
           "pageKind": "event",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-12-04T20:54:31.487Z",
-          "sha256": "591cd698ecafe3bfa59594142c2f1fe89863977d7b5f9d7ab0fc1ca03914dfe4",
+          "checkedAt": "2026-12-05T07:53:11.699Z",
+          "sha256": "2ce63ddb3d2ca4d7b71effd3cf0c8c27e2c13c33537f388c015c2d3a499c3cf0",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -614,8 +614,8 @@
           "pageKind": "event",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-12-04T07:58:54.794Z",
-          "sha256": "b003cac15d468f27c0ca82965329d62d7b7de6659ee142309168c0013a412f6f",
+          "checkedAt": "2026-12-05T07:53:14.846Z",
+          "sha256": "2c60c9cecd1d6a1fc9f4efa831464baecc8ff1b52fceac670fa90988012c170f",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -660,8 +660,19 @@
           "publishedDistanceKm": {}
         }
       ],
-      "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-04T20:54:32.227Z",
+      "navigationFrontier": [
+        {
+          "eventId": "schedule-4630dd861837",
+          "raceDate": "2027-03-21",
+          "url": "https://seoul-marathon.com/91",
+          "label": "코스안내",
+          "anchorURL": "https://seoul-marathon.com/96",
+          "anchorSha256": "2ce63ddb3d2ca4d7b71effd3cf0c8c27e2c13c33537f388c015c2d3a499c3cf0",
+          "seedURL": "https://seoul-marathon.com/96",
+          "checkedAt": "2026-12-05T07:53:11.699Z"
+        }
+      ],
+      "lastAttemptAt": "2026-12-05T07:53:14.882Z",
       "approvedCourseIds": []
     },
     {
@@ -679,7 +690,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-04T20:54:36.017Z",
+      "lastAttemptAt": "2026-12-05T07:53:18.191Z",
       "approvedCourseIds": []
     }
   ]
