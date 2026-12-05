@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.05-race-data-119",
+  "version": "2026.12.06-race-data-120",
   "sources": [
     "마라톤온라인",
     "마라톤GO",
@@ -8,223 +8,6 @@
   ],
   "featuredRaces": [],
   "scheduleFeed": [
-    {
-      "name": "2026 모악트레일런",
-      "date": "2026-12-05",
-      "time": "08:00 집결",
-      "region": "전북",
-      "venue": "대한민국술테마박물관",
-      "distances": [
-        "23K"
-      ],
-      "registrationOpenAt": "2026-10-26T00:00:00+09:00",
-      "registrationCloseAt": "2026-11-20T23:59:00+09:00",
-      "registrationOpenTimeConfirmed": false,
-      "registrationPeriodLabel": "10/26 - 11/20",
-      "registrationPeriodSource": "마라톤GO 공개 일정 상세",
-      "sourceDetailUrl": "https://marathongo.co.kr/raceDetail/domestic/2026-moakttrailrun",
-      "sourceName": "마라톤GO",
-      "dataVerifiedAt": "2026-11-29T20:39:19.585Z",
-      "status": "closed",
-      "courseLabel": "23K",
-      "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
-    },
-    {
-      "name": "2026 유관순 평화 마라톤",
-      "date": "2026-12-05",
-      "time": "9시 집결",
-      "region": "충남",
-      "venue": "천안 독립기념관 겨레의 큰 마",
-      "distances": [
-        "10K",
-        "5K"
-      ],
-      "registrationOpenAt": "2026-11-17T00:00:00+09:00",
-      "registrationCloseAt": "2026-11-23T23:59:00+09:00",
-      "registrationOpenTimeConfirmed": false,
-      "registrationPeriodLabel": "11/17 - 11/23",
-      "registrationPeriodSource": "마라톤GO 공개 일정 상세",
-      "sourceDetailUrl": "https://marathongo.co.kr/raceDetail/domestic/2026-yu-gwansoon-peace-marathon",
-      "sourceName": "마라톤GO",
-      "dataVerifiedAt": "2026-11-29T20:39:19.585Z",
-      "status": "closed",
-      "courseLabel": "10K,5K",
-      "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
-    },
-    {
-      "name": "2026 전국마라톤협회 금산 골드런 마라톤",
-      "date": "2026-12-05",
-      "time": "9시 집결",
-      "region": "충남",
-      "venue": "금산",
-      "distances": [
-        "5K",
-        "12km"
-      ],
-      "registrationOpenAt": "2026-07-02T00:00:00+09:00",
-      "registrationCloseAt": "2026-09-01T23:59:00+09:00",
-      "registrationOpenTimeConfirmed": false,
-      "registrationPeriodLabel": "07/02 - 09/01",
-      "registrationPeriodSource": "마라톤GO 공개 일정 상세",
-      "registrationUrl": "https://mara1080.com/event/df4b4e7d-4fbc-4843-858c-f15c032e92cb",
-      "sourceDetailUrl": "https://marathongo.co.kr/raceDetail/domestic/2026-goldrun-gumsan-marathon",
-      "sourceName": "마라톤GO",
-      "organizer": "전국마라톤협회",
-      "dataVerifiedAt": "2026-09-01T16:43:34.321Z",
-      "status": "closed",
-      "courseLabel": "5K,12km",
-      "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
-    },
-    {
-      "name": "2026 하남 미사 호수 에너지런",
-      "date": "2026-12-05",
-      "time": "09:00 집결",
-      "region": "경기",
-      "venue": "하남미사경정공원",
-      "distances": [
-        "10K",
-        "5K"
-      ],
-      "registrationOpenAt": "2026-08-03T00:00:00+09:00",
-      "registrationCloseAt": "2026-10-10T23:59:00+09:00",
-      "registrationOpenTimeConfirmed": false,
-      "registrationPeriodLabel": "08/03 - 10/10",
-      "registrationPeriodSource": "마라톤GO 공개 일정 상세",
-      "sourceDetailUrl": "https://marathongo.co.kr/raceDetail/domestic/2026-hanam-misa-lake-energy-run",
-      "sourceName": "마라톤GO",
-      "organizer": "(사)행복한가게",
-      "dataVerifiedAt": "2026-10-22T04:37:00.708Z",
-      "status": "closed",
-      "courseLabel": "10K,5K",
-      "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
-    },
-    {
-      "name": "2026 허그런(HUG RUN)",
-      "date": "2026-12-05",
-      "time": "08:00 집결",
-      "region": "서울",
-      "venue": "상암 월드컵공원 평화광장",
-      "distances": [
-        "10K",
-        "5K"
-      ],
-      "registrationOpenAt": "2026-10-06T00:00:00+09:00",
-      "registrationCloseAt": "2026-11-08T23:59:00+09:00",
-      "registrationOpenTimeConfirmed": false,
-      "registrationPeriodLabel": "10/06 - 11/08",
-      "registrationPeriodSource": "마라톤GO 공개 일정 상세",
-      "sourceDetailUrl": "https://marathongo.co.kr/raceDetail/domestic/2026-hug-run-charity-marathon",
-      "sourceName": "마라톤GO",
-      "dataVerifiedAt": "2026-11-29T20:39:19.585Z",
-      "status": "closed",
-      "courseLabel": "10K,5K",
-      "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
-    },
-    {
-      "name": "2026월드 레코드 국제 마라톤 축제 - 사웨",
-      "date": "2026-12-05",
-      "time": "10 집결",
-      "region": "충남",
-      "venue": "금산세계인삼엑스포광장",
-      "distances": [
-        "14km"
-      ],
-      "registrationOpenAt": "2026-08-31T00:00:00+09:00",
-      "registrationCloseAt": "2026-09-20T23:59:00+09:00",
-      "registrationOpenTimeConfirmed": false,
-      "registrationPeriodLabel": "08/31 - 09/20",
-      "registrationPeriodSource": "마라톤GO 공개 일정 상세",
-      "sourceDetailUrl": "https://marathongo.co.kr/raceDetail/domestic/2026-world-record-international-marathon-festival-sawe",
-      "sourceName": "마라톤GO",
-      "dataVerifiedAt": "2026-12-05T07:58:20.911Z",
-      "status": "unknown",
-      "courseLabel": "14km",
-      "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z",
-      "registrationDataStatus": "needs-review",
-      "registrationDataIssue": "공식 페이지에 2027년 5월 15일로 일정 연기가 안내돼 있어요. 기존 2026년 12월 5일 회차의 접수 상태는 확정 안내하지 않아요.",
-      "officialCorrectionSource": "https://mara1080.com/event/ccf77de8-1b14-4170-afcb-c2eeaee1a78d"
-    },
-    {
-      "name": "오크밸리 윈터 하프 마라톤",
-      "date": "2026-12-05",
-      "time": "10:00",
-      "region": "서울",
-      "venue": "오크 밸리 리조트",
-      "distances": [
-        "Half",
-        "10K",
-        "5K"
-      ],
-      "registrationOpenAt": "2026-09-25T00:00:00+09:00",
-      "registrationCloseAt": "2027-11-10T23:59:00+09:00",
-      "registrationOpenTimeConfirmed": false,
-      "registrationPeriodSource": "마라톤GO 공개 일정 상세",
-      "sourceDetailUrl": "https://marathongo.co.kr/raceDetail/domestic/oakvalley-winter-half-marathon-2026",
-      "sourceName": "마라톤GO",
-      "dataVerifiedAt": "2026-11-29T20:39:19.585Z",
-      "status": "unknown",
-      "courseLabel": "Half,10K,5K",
-      "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "registrationDataStatus": "needs-review",
-      "registrationDataIssue": "원문 접수 기간이 대회일 이후로 표시돼 상태를 자동 확정하지 않았습니다.",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
-    },
-    {
-      "name": "제23회 한강시민마라톤",
-      "date": "2026-12-05",
-      "time": "09:00 집결",
-      "region": "서울",
-      "venue": "여의도 물빛무대 앞 광장",
-      "distances": [
-        "Half",
-        "10K",
-        "5K"
-      ],
-      "registrationOpenAt": "2026-08-01T00:00:00+09:00",
-      "registrationCloseAt": "2026-10-28T23:59:00+09:00",
-      "registrationOpenTimeConfirmed": false,
-      "registrationPeriodLabel": "08/01 - 10/28",
-      "registrationPeriodSource": "마라톤GO 공개 일정 상세",
-      "sourceDetailUrl": "https://marathongo.co.kr/raceDetail/domestic/23rd-hangang-citizen-marathon-2026",
-      "sourceName": "마라톤GO",
-      "organizer": "(사)대한생활체육회",
-      "dataVerifiedAt": "2026-11-28T09:51:44.484Z",
-      "status": "closed",
-      "courseLabel": "Half,10K,5K",
-      "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
-    },
-    {
-      "name": "제4회 가든파이브 라이프 레이스",
-      "date": "2026-12-05",
-      "time": "AM 10:00 집결",
-      "region": "서울",
-      "venue": "서울 가든파이브라이프 중앙광장",
-      "distances": [
-        "Half",
-        "10K",
-        "5K",
-        "마니아"
-      ],
-      "registrationOpenAt": "2026-09-10T00:00:00+09:00",
-      "registrationCloseAt": "2026-11-16T23:59:00+09:00",
-      "registrationOpenTimeConfirmed": false,
-      "registrationPeriodLabel": "09/10 - 11/16",
-      "registrationPeriodSource": "마라톤GO 공개 일정 상세",
-      "sourceDetailUrl": "https://marathongo.co.kr/raceDetail/domestic/4th-gardenfive-life-race-2026-12-05",
-      "sourceName": "마라톤GO",
-      "dataVerifiedAt": "2026-11-29T20:39:19.585Z",
-      "status": "closed",
-      "courseLabel": "Half,10K,5K,마니아",
-      "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
-    },
     {
       "name": "2026 대전보문산트레일",
       "date": "2026-12-06",
@@ -246,7 +29,7 @@
       "status": "closed",
       "courseLabel": "15km,10K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "2026 부산브릿지 마라톤",
@@ -271,7 +54,7 @@
       "status": "closed",
       "courseLabel": "Full,10K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "2026 청춘런",
@@ -294,7 +77,7 @@
       "status": "closed",
       "courseLabel": "10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "2026 화순고인돌마라톤",
@@ -318,7 +101,7 @@
       "status": "closed",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "2026 황영조 로드레이스",
@@ -341,7 +124,7 @@
       "status": "closed",
       "courseLabel": "Half,10K,장소",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "대전보문산트레일런",
@@ -359,11 +142,11 @@
       "registrationPeriodSource": "마라톤GO 공개 일정 상세",
       "sourceDetailUrl": "https://marathongo.co.kr/raceDetail/domestic/daejeon-bomunsan-trailrun-2026-12-06",
       "sourceName": "마라톤GO",
-      "dataVerifiedAt": "2026-11-29T20:39:19.585Z",
-      "status": "open",
+      "dataVerifiedAt": "2026-12-05T18:24:36.039Z",
+      "status": "closed",
       "courseLabel": "15km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "사바스티안 사웨 초청기념 월드레코드 마라톤축제",
@@ -385,7 +168,7 @@
       "status": "closed",
       "courseLabel": "10K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "제1회 정읍 고향사랑기부마라톤",
@@ -410,7 +193,7 @@
       "status": "closed",
       "courseLabel": "10K,5K,5km가족.커플부(2인1조),10km 단체전(3인1조)",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "제20회 양산전국하프마라톤",
@@ -434,7 +217,7 @@
       "status": "closed",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "2026 성남 헤리티지 런",
@@ -457,7 +240,7 @@
       "status": "closed",
       "courseLabel": "10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "2026 소년소녀 가장 돕기 기부런",
@@ -481,7 +264,7 @@
       "status": "closed",
       "courseLabel": "10K,5K,걷기,장소",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "2026 연합뉴스 하남 국제 트레일런 페스티벌",
@@ -506,7 +289,7 @@
       "status": "closed",
       "courseLabel": "10K,5K,15km,28km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "2026 평창 스노우런",
@@ -528,7 +311,7 @@
       "status": "closed",
       "courseLabel": "15km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "2026 ONE MORE RUN",
@@ -552,7 +335,7 @@
       "status": "closed",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "제3회 긍정의힘 마라톤",
@@ -576,7 +359,7 @@
       "status": "open",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "화성레이스",
@@ -599,7 +382,7 @@
       "status": "closed",
       "courseLabel": "10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "2026 시즌마감마라톤대회",
@@ -623,7 +406,7 @@
       "status": "closed",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "2026이순신런페스타",
@@ -645,7 +428,7 @@
       "status": "closed",
       "courseLabel": "6.4km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "부산금정산성트레일",
@@ -667,7 +450,7 @@
       "status": "open",
       "courseLabel": "18km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "제2회 일자산TRAL RUNNING",
@@ -689,7 +472,7 @@
       "status": "closed",
       "courseLabel": "8km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "제36회 진주마라톤",
@@ -710,7 +493,7 @@
       "sourceDetailUrl": "https://marathongo.co.kr/raceDetail/domestic/36th-jinju-marathon-2026-rooted-community-run",
       "sourceName": "마라톤GO",
       "organizer": "진주시육상연맹",
-      "dataVerifiedAt": "2026-12-05T07:58:20.911Z",
+      "dataVerifiedAt": "2026-12-05T18:24:36.039Z",
       "status": "closed",
       "courseLabel": "Full,Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
@@ -739,7 +522,7 @@
       "status": "closed",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "2026 코리아 시즌 레이스",
@@ -763,7 +546,7 @@
       "status": "open",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "희망드림 제24회 동계마라톤대회",
@@ -817,7 +600,7 @@
       "status": "closed",
       "courseLabel": "Full,10K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     },
     {
       "name": "제9회 오션뷰 기장바다마라톤",
@@ -843,10 +626,10 @@
       "status": "open",
       "courseLabel": "Half,10K,3km 슬로우조깅",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-05T07:58:20.911Z"
+      "lastObservedAt": "2026-12-05T18:24:36.039Z"
     }
   ],
-  "lastSuccessfulRefreshAt": "2026-12-04T20:57:10.732Z",
+  "lastSuccessfulRefreshAt": "2026-12-05T18:24:36.039Z",
   "refreshPolicy": {
     "provider": "마라톤GO 공개 국내 일정",
     "providerUrl": "https://marathongo.co.kr/raceSchedule/domestic",
@@ -854,8 +637,53 @@
     "rule": "필수 필드와 정적 검증을 통과한 값만 게시"
   },
   "sourceRefreshAudit": {
-    "checkedAt": "2026-12-05T07:58:20.911Z",
+    "checkedAt": "2026-12-05T18:24:36.039Z",
     "targets": [
+      {
+        "url": "https://marathongo.co.kr/raceDetail/domestic/2026-goldrun-gumsan-marathon",
+        "outcome": "parsed",
+        "raceDate": "2026-12-05"
+      },
+      {
+        "url": "https://marathongo.co.kr/raceDetail/domestic/2026-hanam-misa-lake-energy-run",
+        "outcome": "parsed",
+        "raceDate": "2026-12-05"
+      },
+      {
+        "url": "https://marathongo.co.kr/raceDetail/domestic/2026-hug-run-charity-marathon",
+        "outcome": "parsed",
+        "raceDate": "2026-12-05"
+      },
+      {
+        "url": "https://marathongo.co.kr/raceDetail/domestic/2026-moakttrailrun",
+        "outcome": "parsed",
+        "raceDate": "2026-12-05"
+      },
+      {
+        "url": "https://marathongo.co.kr/raceDetail/domestic/2026-world-record-international-marathon-festival-sawe",
+        "outcome": "parsed",
+        "raceDate": "2026-12-05"
+      },
+      {
+        "url": "https://marathongo.co.kr/raceDetail/domestic/2026-yu-gwansoon-peace-marathon",
+        "outcome": "parsed",
+        "raceDate": "2026-12-05"
+      },
+      {
+        "url": "https://marathongo.co.kr/raceDetail/domestic/23rd-hangang-citizen-marathon-2026",
+        "outcome": "parsed",
+        "raceDate": "2026-12-05"
+      },
+      {
+        "url": "https://marathongo.co.kr/raceDetail/domestic/4th-gardenfive-life-race-2026-12-05",
+        "outcome": "parsed",
+        "raceDate": "2026-12-05"
+      },
+      {
+        "url": "https://marathongo.co.kr/raceDetail/domestic/oakvalley-winter-half-marathon-2026",
+        "outcome": "parsed",
+        "raceDate": "2026-12-05"
+      },
       {
         "url": "https://marathongo.co.kr/raceDetail/domestic/hope-dream-24th-winter-marathon-2027",
         "outcome": "failed",
@@ -887,21 +715,6 @@
         "raceDate": "2026-12-06"
       },
       {
-        "url": "https://marathongo.co.kr/raceDetail/domestic/2026-goldrun-gumsan-marathon",
-        "outcome": "parsed",
-        "raceDate": "2026-12-05"
-      },
-      {
-        "url": "https://marathongo.co.kr/raceDetail/domestic/2026-hanam-misa-lake-energy-run",
-        "outcome": "parsed",
-        "raceDate": "2026-12-05"
-      },
-      {
-        "url": "https://marathongo.co.kr/raceDetail/domestic/2026-hug-run-charity-marathon",
-        "outcome": "parsed",
-        "raceDate": "2026-12-05"
-      },
-      {
         "url": "https://marathongo.co.kr/raceDetail/domestic/2026-hwang-youngjo-roadrace",
         "outcome": "parsed",
         "raceDate": "2026-12-06"
@@ -920,11 +733,6 @@
         "url": "https://marathongo.co.kr/raceDetail/domestic/2026-korea-season-race",
         "outcome": "parsed",
         "raceDate": "2026-12-26"
-      },
-      {
-        "url": "https://marathongo.co.kr/raceDetail/domestic/2026-moakttrailrun",
-        "outcome": "parsed",
-        "raceDate": "2026-12-05"
       },
       {
         "url": "https://marathongo.co.kr/raceDetail/domestic/2026-one-more-run-final-challenge",
@@ -947,19 +755,9 @@
         "raceDate": "2026-12-12"
       },
       {
-        "url": "https://marathongo.co.kr/raceDetail/domestic/2026-world-record-international-marathon-festival-sawe",
-        "outcome": "parsed",
-        "raceDate": "2026-12-05"
-      },
-      {
         "url": "https://marathongo.co.kr/raceDetail/domestic/2026-yonhap-news-hanam-international-trailrun-festival",
         "outcome": "parsed",
         "raceDate": "2026-12-12"
-      },
-      {
-        "url": "https://marathongo.co.kr/raceDetail/domestic/2026-yu-gwansoon-peace-marathon",
-        "outcome": "parsed",
-        "raceDate": "2026-12-05"
       },
       {
         "url": "https://marathongo.co.kr/raceDetail/domestic/2027-seoul-international-marathon",
@@ -972,11 +770,6 @@
         "raceDate": "2026-12-06"
       },
       {
-        "url": "https://marathongo.co.kr/raceDetail/domestic/23rd-hangang-citizen-marathon-2026",
-        "outcome": "parsed",
-        "raceDate": "2026-12-05"
-      },
-      {
         "url": "https://marathongo.co.kr/raceDetail/domestic/2nd-iljasan-trail-running-2026-12-13",
         "outcome": "parsed",
         "raceDate": "2026-12-13"
@@ -985,11 +778,6 @@
         "url": "https://marathongo.co.kr/raceDetail/domestic/3rd-power-of-positivity-marathon-2026-12-12",
         "outcome": "parsed",
         "raceDate": "2026-12-12"
-      },
-      {
-        "url": "https://marathongo.co.kr/raceDetail/domestic/4th-gardenfive-life-race-2026-12-05",
-        "outcome": "parsed",
-        "raceDate": "2026-12-05"
       },
       {
         "url": "https://marathongo.co.kr/raceDetail/domestic/5th-bamseom-marathon-2026-12-13",
@@ -1020,11 +808,6 @@
         "url": "https://marathongo.co.kr/raceDetail/domestic/jeongeup-hometown-love-donation-marathon-2026",
         "outcome": "parsed",
         "raceDate": "2026-12-06"
-      },
-      {
-        "url": "https://marathongo.co.kr/raceDetail/domestic/oakvalley-winter-half-marathon-2026",
-        "outcome": "parsed",
-        "raceDate": "2026-12-05"
       },
       {
         "url": "https://marathongo.co.kr/raceDetail/domestic/sebastian-sawey-world-record-marathon-2026",
