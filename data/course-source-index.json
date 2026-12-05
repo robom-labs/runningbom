@@ -1,151 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T07:53:18.194Z",
-  "sourceSnapshotSha256": "6ee73ff267799ec852483bbf6bb575d5ff154616d47d740c8874db5183349788",
-  "sourceRecordCount": 35,
+  "generatedAt": "2026-12-05T20:33:40.344Z",
+  "sourceSnapshotSha256": "1a2a1035d4da2f20f72694e548a408292be18cf09a6e9bfb93a450bed25958be",
+  "sourceRecordCount": 26,
   "records": [
-    {
-      "eventId": "schedule-8d9017136dbf",
-      "eventName": "2026 모악트레일런",
-      "raceDate": "2026-12-05",
-      "distanceKeys": [
-        "23K"
-      ],
-      "seedUrls": [],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "approvedCourseIds": []
-    },
-    {
-      "eventId": "schedule-c6babe7788aa",
-      "eventName": "2026 유관순 평화 마라톤",
-      "raceDate": "2026-12-05",
-      "distanceKeys": [
-        "5K",
-        "10K"
-      ],
-      "seedUrls": [],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "approvedCourseIds": []
-    },
-    {
-      "eventId": "schedule-8eb0ef7668fd",
-      "eventName": "2026 전국마라톤협회 금산 골드런 마라톤",
-      "raceDate": "2026-12-05",
-      "distanceKeys": [
-        "5K",
-        "12K"
-      ],
-      "seedUrls": [
-        "https://mara1080.com/event/df4b4e7d-4fbc-4843-858c-f15c032e92cb"
-      ],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-05T07:52:25.155Z",
-      "approvedCourseIds": []
-    },
-    {
-      "eventId": "schedule-ea1078c4a6be",
-      "eventName": "2026 하남 미사 호수 에너지런",
-      "raceDate": "2026-12-05",
-      "distanceKeys": [
-        "5K",
-        "10K"
-      ],
-      "seedUrls": [
-        "https://energyrun.kr/"
-      ],
-      "status": "pending-budget",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-05T07:52:28.926Z",
-      "approvedCourseIds": [
-        "v53-image-schedule-ea1078c4a6be-20261205-5km",
-        "v53-image-schedule-ea1078c4a6be-20261205-10km"
-      ]
-    },
-    {
-      "eventId": "schedule-4d43b7e1e5cc",
-      "eventName": "2026 허그런(HUG RUN)",
-      "raceDate": "2026-12-05",
-      "distanceKeys": [
-        "5K",
-        "10K"
-      ],
-      "seedUrls": [],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "approvedCourseIds": []
-    },
-    {
-      "eventId": "schedule-0a1966a96d32",
-      "eventName": "2026월드 레코드 국제 마라톤 축제 - 사웨",
-      "raceDate": "2026-12-05",
-      "distanceKeys": [
-        "14K"
-      ],
-      "seedUrls": [
-        "https://mara1080.com/event/ccf77de8-1b14-4170-afcb-c2eeaee1a78d/guide/overview"
-      ],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-05T07:52:29.092Z",
-      "approvedCourseIds": []
-    },
-    {
-      "eventId": "schedule-5da866a2b89d",
-      "eventName": "오크밸리 윈터 하프 마라톤",
-      "raceDate": "2026-12-05",
-      "distanceKeys": [
-        "5K",
-        "10K",
-        "Half"
-      ],
-      "seedUrls": [],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "approvedCourseIds": []
-    },
-    {
-      "eventId": "schedule-33d3fa60ce84",
-      "eventName": "제23회 한강시민마라톤",
-      "raceDate": "2026-12-05",
-      "distanceKeys": [
-        "5K",
-        "10K",
-        "Half"
-      ],
-      "seedUrls": [
-        "https://www.hangangmarathon.kr/"
-      ],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-05T07:52:39.892Z",
-      "approvedCourseIds": []
-    },
-    {
-      "eventId": "schedule-a3eec0592a6b",
-      "eventName": "제4회 가든파이브 라이프 레이스",
-      "raceDate": "2026-12-05",
-      "distanceKeys": [
-        "5K",
-        "10K",
-        "Half"
-      ],
-      "seedUrls": [],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "approvedCourseIds": []
-    },
     {
       "eventId": "schedule-11864eda3566",
       "eventName": "2026 대전보문산트레일",
@@ -178,8 +36,8 @@
           "pageKind": "event",
           "verified": true,
           "title": "부산브릿지마라톤 BUSAN BRIDGE MARATHON",
-          "checkedAt": "2026-12-05T07:52:41.482Z",
-          "sha256": "5402c0a8bce88cc606483f63d238563c0594a5c427b24f3ef7305f1e1fe9858d",
+          "checkedAt": "2026-12-05T20:33:04.030Z",
+          "sha256": "b205407fba259746f7e8dcd2c4607be17d123808a706d2bdf9d2fd1221e91601",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -204,25 +62,25 @@
         {
           "eventId": "schedule-131f1dcdf8d7",
           "raceDate": "2026-12-06",
-          "url": "https://www.busanmarathon.com/guide/award?gubun=award",
-          "label": "시상안내",
+          "url": "https://www.busanmarathon.com/popup/popup_2026_1206",
+          "label": "",
           "anchorURL": "https://www.busanmarathon.com/",
-          "anchorSha256": "5402c0a8bce88cc606483f63d238563c0594a5c427b24f3ef7305f1e1fe9858d",
+          "anchorSha256": "b205407fba259746f7e8dcd2c4607be17d123808a706d2bdf9d2fd1221e91601",
           "seedURL": "https://www.busanmarathon.com/",
-          "checkedAt": "2026-12-05T07:52:41.482Z"
+          "checkedAt": "2026-12-05T20:33:04.030Z"
         },
         {
           "eventId": "schedule-131f1dcdf8d7",
           "raceDate": "2026-12-06",
-          "url": "https://www.busanmarathon.com/guide/demands?gubun=demands",
-          "label": "참가자 유의사항",
+          "url": "https://www.busanmarathon.com/guide/mainpoints?gubun=mainpoints",
+          "label": "대회요강",
           "anchorURL": "https://www.busanmarathon.com/",
-          "anchorSha256": "5402c0a8bce88cc606483f63d238563c0594a5c427b24f3ef7305f1e1fe9858d",
+          "anchorSha256": "b205407fba259746f7e8dcd2c4607be17d123808a706d2bdf9d2fd1221e91601",
           "seedURL": "https://www.busanmarathon.com/",
-          "checkedAt": "2026-12-05T07:52:41.482Z"
+          "checkedAt": "2026-12-05T20:33:04.030Z"
         }
       ],
-      "lastAttemptAt": "2026-12-05T07:52:41.520Z",
+      "lastAttemptAt": "2026-12-05T20:33:04.073Z",
       "approvedCourseIds": [
         "v53-image-schedule-131f1dcdf8d7-20261206-42p195km",
         "v53-image-schedule-131f1dcdf8d7-20261206-10km"
@@ -271,7 +129,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-05T07:52:42.879Z",
+      "lastAttemptAt": "2026-12-05T20:33:05.606Z",
       "approvedCourseIds": []
     },
     {
@@ -358,7 +216,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-05T07:52:53.143Z",
+      "lastAttemptAt": "2026-12-05T20:33:16.185Z",
       "approvedCourseIds": [
         "v53-image-schedule-5949f7d5a414-20261212-10km",
         "v53-image-schedule-5949f7d5a414-20261212-5km"
@@ -507,7 +365,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-05T07:52:56.761Z",
+      "lastAttemptAt": "2026-12-05T20:33:19.566Z",
       "approvedCourseIds": [
         "discovered-fe04e83a43084860-full",
         "discovered-b5a3e078c1874281-half",
@@ -545,7 +403,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-05T07:52:59.746Z",
+      "lastAttemptAt": "2026-12-05T20:33:22.912Z",
       "approvedCourseIds": [
         "v53-image-schedule-ee939bf465d5-20261226-5km",
         "v53-image-schedule-ee939bf465d5-20261226-10km"
@@ -567,7 +425,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-05T07:53:10.014Z",
+      "lastAttemptAt": "2026-12-05T20:33:33.668Z",
       "approvedCourseIds": []
     },
     {
@@ -583,15 +441,15 @@
         "https://seoul-marathon.com/",
         "https://seoul-marathon.com/95"
       ],
-      "status": "verified-event-page",
+      "status": "verified-course-page",
       "resolvedOfficialPages": [
         {
           "url": "https://seoul-marathon.com/96",
           "pageKind": "event",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-12-05T07:53:11.699Z",
-          "sha256": "2ce63ddb3d2ca4d7b71effd3cf0c8c27e2c13c33537f388c015c2d3a499c3cf0",
+          "checkedAt": "2026-12-05T20:33:35.852Z",
+          "sha256": "90f3b66c846e72024975257e9acd46460a03d18697365b5c8255029080e478ea",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -638,8 +496,8 @@
           "pageKind": "course",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-12-04T20:54:32.191Z",
-          "sha256": "83080e76e801c1cc0b230eff3dbf9ef6f8af35e0fdd742b3225c33cc3183f4cd",
+          "checkedAt": "2026-12-05T20:33:36.833Z",
+          "sha256": "09ba08d84307e8aae222326e46372d754c4f658e7ff7ea23771fec6fd835c69b",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -660,19 +518,8 @@
           "publishedDistanceKm": {}
         }
       ],
-      "navigationFrontier": [
-        {
-          "eventId": "schedule-4630dd861837",
-          "raceDate": "2027-03-21",
-          "url": "https://seoul-marathon.com/91",
-          "label": "코스안내",
-          "anchorURL": "https://seoul-marathon.com/96",
-          "anchorSha256": "2ce63ddb3d2ca4d7b71effd3cf0c8c27e2c13c33537f388c015c2d3a499c3cf0",
-          "seedURL": "https://seoul-marathon.com/96",
-          "checkedAt": "2026-12-05T07:53:11.699Z"
-        }
-      ],
-      "lastAttemptAt": "2026-12-05T07:53:14.882Z",
+      "navigationFrontier": [],
+      "lastAttemptAt": "2026-12-05T20:33:36.860Z",
       "approvedCourseIds": []
     },
     {
@@ -690,7 +537,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-05T07:53:18.191Z",
+      "lastAttemptAt": "2026-12-05T20:33:40.342Z",
       "approvedCourseIds": []
     }
   ]
