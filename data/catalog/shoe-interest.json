@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T22:23:55.521Z",
+  "checkedAt": "2026-12-07T13:19:08.574Z",
   "source": "RunRepeat",
   "sourceUrl": "https://runrepeat.com/catalog/running-shoes",
   "metric": "published-page-views",
@@ -125,7 +125,7 @@
       "model": "HOKA Clifton 11 GTX",
       "value": 8590,
       "evidenceUrl": "https://runrepeat.com/hoka-clifton-11-gtx",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
       "rank": 15
     },
     {
@@ -181,7 +181,7 @@
       "model": "HOKA Speedgoat 6",
       "value": 927,
       "evidenceUrl": "https://runrepeat.com/hoka-speedgoat-6",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=4",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=6",
       "rank": 90
     },
     {
@@ -429,7 +429,7 @@
       "model": "Salomon Aero Glide 4",
       "value": 1962,
       "evidenceUrl": "https://runrepeat.com/salomon-aero-glide-4",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=6",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=5",
       "rank": 70
     },
     {
@@ -517,7 +517,7 @@
       "model": "ASICS Superblast 3",
       "value": 15892,
       "evidenceUrl": "https://runrepeat.com/asics-superblast-3",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 3
     },
     {
@@ -549,7 +549,7 @@
       "model": "ASICS Sonicblast 2",
       "value": 4485,
       "evidenceUrl": "https://runrepeat.com/asics-sonicblast-2",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=13",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=11",
       "rank": 36
     },
     {
@@ -557,7 +557,7 @@
       "model": "ASICS GT 2000 15",
       "value": 8481,
       "evidenceUrl": "https://runrepeat.com/asics-gt-2000-15",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=5",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=4",
       "rank": 17
     },
     {
@@ -645,7 +645,7 @@
       "model": "adidas Galaxy 7",
       "value": 2422,
       "evidenceUrl": "https://runrepeat.com/adidas-galaxy-7",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=13",
       "rank": 59
     },
     {
@@ -717,7 +717,7 @@
       "model": "adidas Duramo Speed 2",
       "value": 2775,
       "evidenceUrl": "https://runrepeat.com/adidas-duramo-speed-2",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
       "rank": 50
     },
     {
@@ -725,7 +725,7 @@
       "model": "adidas Adizero Adios 9",
       "value": 3545,
       "evidenceUrl": "https://runrepeat.com/adidas-adizero-adios-9",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=9",
       "rank": 42
     },
     {
@@ -741,7 +741,7 @@
       "model": "adidas Adizero SL2",
       "value": 7816,
       "evidenceUrl": "https://runrepeat.com/adidas-adizero-sl2",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=5",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=4",
       "rank": 19
     },
     {
@@ -757,7 +757,7 @@
       "model": "adidas Supernova Prima 3",
       "value": 1375,
       "evidenceUrl": "https://runrepeat.com/adidas-supernova-prima-3",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=11",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
       "rank": 81
     },
     {
