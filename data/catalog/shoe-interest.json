@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-09T01:20:33.177Z",
+  "checkedAt": "2026-12-09T16:38:45.373Z",
   "source": "RunRepeat",
   "sourceUrl": "https://runrepeat.com/catalog/running-shoes",
   "metric": "published-page-views",
@@ -229,7 +229,7 @@
       "model": "New Balance SuperComp Rebel",
       "value": 13023,
       "evidenceUrl": "https://runrepeat.com/new-balance-super-comp-rebel",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=4",
       "rank": 5
     },
     {
@@ -525,7 +525,7 @@
       "model": "ASICS Superblast 3",
       "value": 15802,
       "evidenceUrl": "https://runrepeat.com/asics-superblast-3",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=2",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
       "rank": 3
     },
     {
@@ -605,7 +605,7 @@
       "model": "ASICS Magic Speed 5",
       "value": 4091,
       "evidenceUrl": "https://runrepeat.com/asics-magic-speed-5",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=9",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
       "rank": 38
     },
     {
@@ -613,7 +613,7 @@
       "model": "ASICS GT 1000 15",
       "value": 1314,
       "evidenceUrl": "https://runrepeat.com/asics-gt-1000-15",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=11",
       "rank": 82
     },
     {
@@ -725,7 +725,7 @@
       "model": "adidas Duramo Speed 2",
       "value": 2687,
       "evidenceUrl": "https://runrepeat.com/adidas-duramo-speed-2",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
       "rank": 51
     },
     {
@@ -741,7 +741,7 @@
       "model": "adidas Adizero Prime X3 STRUNG",
       "value": 2429,
       "evidenceUrl": "https://runrepeat.com/adidas-adizero-prime-x-3-strung",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=4",
       "rank": 58
     },
     {
