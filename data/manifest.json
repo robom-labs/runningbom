@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "static-2112e708dd580c5007d8",
+  "contentVersion": "static-9eca47cbd50f5939a34a",
   "generatedAt": "2026-12-08T18:41:51.293Z",
   "minimumAppVersion": "0.19.0",
   "checksums": {
-    "races.json": "eb9081f3d8a1ba042c3322c863833679523972722cd3921a0de911e6e288d10f",
+    "races.json": "f7d25978d3d468df1a5b7ed923402cfda23bede6852d823b959f931fe27146e5",
     "shoes.json": "6995c88202f71b27a4683bde2cdd48521e25f6be18d8013f375e0d0f62bb7ea3",
     "upcoming-shoes.json": "8cb8da12ddd7b39aaa145571c915d3521cc9398a713879ddb8ca9c462cd23378",
     "coaching.json": "b74bb0f52aed26946bbdd9fe1a9f36c8b4d3b25e9d5dd1ab90643467aa0f3ce4"
