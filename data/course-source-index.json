@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:33:52.639Z",
-  "sourceSnapshotSha256": "3b92b8c48eeb48c6a82a71a52e6c5d602333beccf9720ff227cf68dae6538249",
+  "generatedAt": "2026-12-09T11:30:28.024Z",
+  "sourceSnapshotSha256": "22125964d86daadc0f35ac53d28bd555e57d352de58f88d1e0b4b96516f50d0a",
   "sourceRecordCount": 17,
   "records": [
     {
@@ -33,7 +33,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-08T18:33:22.226Z",
+      "lastAttemptAt": "2026-12-09T11:30:04.105Z",
       "approvedCourseIds": [
         "v53-image-schedule-5949f7d5a414-20261212-10km",
         "v53-image-schedule-5949f7d5a414-20261212-5km"
@@ -182,7 +182,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-08T18:33:26.288Z",
+      "lastAttemptAt": "2026-12-09T11:30:07.291Z",
       "approvedCourseIds": [
         "discovered-fe04e83a43084860-full",
         "discovered-b5a3e078c1874281-half",
@@ -220,7 +220,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-08T18:33:29.357Z",
+      "lastAttemptAt": "2026-12-09T11:30:11.947Z",
       "approvedCourseIds": [
         "v53-image-schedule-ee939bf465d5-20261226-5km",
         "v53-image-schedule-ee939bf465d5-20261226-10km"
@@ -242,7 +242,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-08T18:33:43.513Z",
+      "lastAttemptAt": "2026-12-09T11:30:22.364Z",
       "approvedCourseIds": []
     },
     {
@@ -258,15 +258,15 @@
         "https://seoul-marathon.com/",
         "https://seoul-marathon.com/95"
       ],
-      "status": "verified-event-page",
+      "status": "verified-course-page",
       "resolvedOfficialPages": [
         {
           "url": "https://seoul-marathon.com/96",
           "pageKind": "event",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-12-08T18:33:45.135Z",
-          "sha256": "0aa717dcec7b1b272bf42fc8ca86c8a59bf6ebca497b8bad6e992135c8b46a2e",
+          "checkedAt": "2026-12-09T11:30:24.229Z",
+          "sha256": "2abbdadc9072750615051642598f6f4452cbedc2dc3e94f222c19926e4d16f51",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -313,8 +313,8 @@
           "pageKind": "course",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-12-08T02:04:47.620Z",
-          "sha256": "5cb9305f142473f5ace3d44a31b6a9119f2f72022379de4dbbe4443e474a49b8",
+          "checkedAt": "2026-12-09T11:30:24.889Z",
+          "sha256": "6fc9dcd01c7ddb17169afd07002c1443c02730df8b34c0665d7c633e25e02ee5",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -335,19 +335,8 @@
           "publishedDistanceKm": {}
         }
       ],
-      "navigationFrontier": [
-        {
-          "eventId": "schedule-4630dd861837",
-          "raceDate": "2027-03-21",
-          "url": "https://seoul-marathon.com/91",
-          "label": "코스안내",
-          "anchorURL": "https://seoul-marathon.com/96",
-          "anchorSha256": "0aa717dcec7b1b272bf42fc8ca86c8a59bf6ebca497b8bad6e992135c8b46a2e",
-          "seedURL": "https://seoul-marathon.com/96",
-          "checkedAt": "2026-12-08T18:33:45.135Z"
-        }
-      ],
-      "lastAttemptAt": "2026-12-08T18:33:48.871Z",
+      "navigationFrontier": [],
+      "lastAttemptAt": "2026-12-09T11:30:24.917Z",
       "approvedCourseIds": []
     },
     {
@@ -365,7 +354,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-08T18:33:52.636Z",
+      "lastAttemptAt": "2026-12-09T11:30:28.022Z",
       "approvedCourseIds": []
     }
   ]
