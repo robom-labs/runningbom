@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T09:40:06.198Z",
-  "sourceSnapshotSha256": "4a660661a48683a260df5ce15073e08a6fc9bbbc0f358f93b031e759ef236c03",
-  "sourceRecordCount": 17,
+  "generatedAt": "2026-12-13T04:31:55.064Z",
+  "sourceSnapshotSha256": "926f70f0fd39e07e9ea2721f968d40c841ad20cd5cd84b470e90ec460c1d74d8",
+  "sourceRecordCount": 37,
   "records": [
     {
       "eventId": "schedule-c8643971d2c4",
@@ -33,7 +33,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-12T09:39:43.953Z",
+      "lastAttemptAt": "2026-12-13T04:31:23.129Z",
       "approvedCourseIds": [
         "v53-image-schedule-5949f7d5a414-20261212-10km",
         "v53-image-schedule-5949f7d5a414-20261212-5km"
@@ -182,7 +182,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-12T09:39:47.136Z",
+      "lastAttemptAt": "2026-12-13T04:31:28.083Z",
       "approvedCourseIds": [
         "discovered-fe04e83a43084860-full",
         "discovered-b5a3e078c1874281-half",
@@ -206,6 +206,51 @@
       "approvedCourseIds": []
     },
     {
+      "eventId": "schedule-19260ca9665a",
+      "eventName": "2026금산 송년 무료 초청 마라톤 축제",
+      "raceDate": "2026-12-19",
+      "distanceKeys": [
+        "4K",
+        "10K",
+        "20K",
+        "Full"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-90ce454af437",
+      "eventName": "제2회 청춘 릴레이 마라톤",
+      "raceDate": "2026-12-19",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-d1bac0fc7c81",
+      "eventName": "2026 슬로우런마라톤(a.k.a. 동계훈련)",
+      "raceDate": "2026-12-20",
+      "distanceKeys": [
+        "5K",
+        "10K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
       "eventId": "schedule-ee939bf465d5",
       "eventName": "2026 코리아 시즌 레이스",
       "raceDate": "2026-12-26",
@@ -220,11 +265,222 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-12T09:39:49.895Z",
+      "lastAttemptAt": "2026-12-13T04:31:31.940Z",
       "approvedCourseIds": [
         "v53-image-schedule-ee939bf465d5-20261226-5km",
         "v53-image-schedule-ee939bf465d5-20261226-10km"
       ]
+    },
+    {
+      "eventId": "schedule-57b095c4c3b1",
+      "eventName": "경주 통포트레일",
+      "raceDate": "2026-12-27",
+      "distanceKeys": [
+        "18K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-1c13232dc1e7",
+      "eventName": "대회취소",
+      "raceDate": "2026-12-28",
+      "distanceKeys": [
+        "5K",
+        "10K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-9dcf48e3c356",
+      "eventName": "2027 제11회 새해일출런",
+      "raceDate": "2027-01-01",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-5f9f20da58d4",
+      "eventName": "제19회 전국새해알몸마라톤",
+      "raceDate": "2027-01-03",
+      "distanceKeys": [
+        "5K",
+        "10K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-6397afd5fe8c",
+      "eventName": "2027 서울 불암산트레일",
+      "raceDate": "2027-01-09",
+      "distanceKeys": [
+        "12K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-530017f0d919",
+      "eventName": "2027 전마협 새해 동계 마라톤",
+      "raceDate": "2027-01-10",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-35bb1a7c4d7b",
+      "eventName": "제19회 제천의림지삼한초록길 알몸마라톤",
+      "raceDate": "2027-01-10",
+      "distanceKeys": [
+        "7K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-f2a8a048bc44",
+      "eventName": "제21회 여수해양마라톤",
+      "raceDate": "2027-01-10",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half",
+        "Full"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-79ec94c843dc",
+      "eventName": "광주 무등산트레일",
+      "raceDate": "2027-01-17",
+      "distanceKeys": [
+        "20K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-833c193d2543",
+      "eventName": "2027 북극곰 마라톤",
+      "raceDate": "2027-01-23",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-1df490a2fc37",
+      "eventName": "스노우 트레일 런 태백 2027",
+      "raceDate": "2027-01-24",
+      "distanceKeys": [
+        "17K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-447da54912cc",
+      "eventName": "대관령시리즈 겨울편 트레일런&트레킹",
+      "raceDate": "2027-01-30",
+      "distanceKeys": [
+        "1.2K",
+        "5K",
+        "10K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-500bd4bc4f60",
+      "eventName": "2027 평창 대관령 알몸마라톤",
+      "raceDate": "2027-01-31",
+      "distanceKeys": [
+        "5K",
+        "10K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-fddd1bca7b4a",
+      "eventName": "2027 전마협 고흥 누리호 마라톤대회",
+      "raceDate": "2027-02-13",
+      "distanceKeys": [
+        "5K",
+        "10K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-c2cfe58d1d37",
+      "eventName": "2027 초코런",
+      "raceDate": "2027-02-14",
+      "distanceKeys": [
+        "5K",
+        "10K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
     },
     {
       "eventId": "schedule-4414899b84fb",
@@ -242,7 +498,38 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-12T09:40:00.370Z",
+      "lastAttemptAt": "2026-12-13T04:31:44.598Z",
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-2c6434da6660",
+      "eventName": "2027 낭만러너마라톤",
+      "raceDate": "2027-02-20",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half",
+        "32K"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
+      "approvedCourseIds": []
+    },
+    {
+      "eventId": "schedule-a71683f2e0c8",
+      "eventName": "2027 희망 청춘 런",
+      "raceDate": "2027-02-20",
+      "distanceKeys": [
+        "5K",
+        "10K",
+        "Half"
+      ],
+      "seedUrls": [],
+      "status": "unverified",
+      "resolvedOfficialPages": [],
+      "navigationFrontier": [],
       "approvedCourseIds": []
     },
     {
@@ -258,15 +545,15 @@
         "https://seoul-marathon.com/",
         "https://seoul-marathon.com/95"
       ],
-      "status": "verified-course-page",
+      "status": "verified-event-page",
       "resolvedOfficialPages": [
         {
           "url": "https://seoul-marathon.com/96",
           "pageKind": "event",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-12-12T09:40:02.109Z",
-          "sha256": "7da173366bc7e50c593af7250f2baef26f3576b67399a17b638d2667dca11c68",
+          "checkedAt": "2026-12-13T04:31:47.248Z",
+          "sha256": "01750423e6a1d7d5e336a8ae7c70a6b20c94ba420f94e34e9542686a99a8d19f",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -289,8 +576,8 @@
           "pageKind": "event",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-12-11T15:12:43.500Z",
-          "sha256": "e1e74991de1ff0027f5c8dc43fdbf47dd153dbcf7af6a25f5e1a398156f38e1f",
+          "checkedAt": "2026-12-13T04:31:50.693Z",
+          "sha256": "c62e98d400683f9447d5f39e78bd71cacf1e2a2685a3171bccc34b7c40abd9ab",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -335,8 +622,19 @@
           "publishedDistanceKm": {}
         }
       ],
-      "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-12T09:40:03.001Z",
+      "navigationFrontier": [
+        {
+          "eventId": "schedule-4630dd861837",
+          "raceDate": "2027-03-21",
+          "url": "https://seoul-marathon.com/91",
+          "label": "코스안내",
+          "anchorURL": "https://seoul-marathon.com/96",
+          "anchorSha256": "01750423e6a1d7d5e336a8ae7c70a6b20c94ba420f94e34e9542686a99a8d19f",
+          "seedURL": "https://seoul-marathon.com/96",
+          "checkedAt": "2026-12-13T04:31:47.248Z"
+        }
+      ],
+      "lastAttemptAt": "2026-12-13T04:31:50.723Z",
       "approvedCourseIds": []
     },
     {
@@ -354,7 +652,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-12T09:40:06.196Z",
+      "lastAttemptAt": "2026-12-13T04:31:55.062Z",
       "approvedCourseIds": []
     }
   ]
