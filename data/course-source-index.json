@@ -1,102 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:43:56.587Z",
-  "sourceSnapshotSha256": "0f58bc1bfb686bb827297214144d95ce54d23f9061da75e166093958e3931545",
-  "sourceRecordCount": 30,
+  "generatedAt": "2026-12-14T14:13:48.195Z",
+  "sourceSnapshotSha256": "561b311eaeba15d1267d591bbc6c63ea69aeac18035caf5058bf10036ea549f3",
+  "sourceRecordCount": 24,
   "records": [
-    {
-      "eventId": "schedule-65b02a2028f3",
-      "eventName": "2026 시즌마감마라톤대회",
-      "raceDate": "2026-12-13",
-      "distanceKeys": [
-        "5K",
-        "10K",
-        "Half"
-      ],
-      "seedUrls": [],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "approvedCourseIds": []
-    },
-    {
-      "eventId": "schedule-a0f348aa2c71",
-      "eventName": "2026이순신런페스타",
-      "raceDate": "2026-12-13",
-      "distanceKeys": [
-        "6.4K"
-      ],
-      "seedUrls": [],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "approvedCourseIds": []
-    },
-    {
-      "eventId": "schedule-2dd6ae4aaf44",
-      "eventName": "부산금정산성트레일",
-      "raceDate": "2026-12-13",
-      "distanceKeys": [
-        "18K"
-      ],
-      "seedUrls": [],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "approvedCourseIds": []
-    },
-    {
-      "eventId": "schedule-306681f04e02",
-      "eventName": "제2회 일자산TRAL RUNNING",
-      "raceDate": "2026-12-13",
-      "distanceKeys": [
-        "8K"
-      ],
-      "seedUrls": [],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "approvedCourseIds": []
-    },
-    {
-      "eventId": "schedule-221be78438dc",
-      "eventName": "제36회 진주마라톤",
-      "raceDate": "2026-12-13",
-      "distanceKeys": [
-        "5K",
-        "10K",
-        "Half",
-        "Full"
-      ],
-      "seedUrls": [
-        "https://www.jinma.co.kr/"
-      ],
-      "status": "pending-budget",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-13T21:43:37.638Z",
-      "approvedCourseIds": [
-        "discovered-fe04e83a43084860-full",
-        "discovered-b5a3e078c1874281-half",
-        "discovered-78825265cf80f7d9-10k",
-        "discovered-8bc87ad8db7d6e6b-5k"
-      ]
-    },
-    {
-      "eventId": "schedule-d6fbf49102d3",
-      "eventName": "제5회 밤섬 마라톤",
-      "raceDate": "2026-12-13",
-      "distanceKeys": [
-        "5K",
-        "10K",
-        "Half"
-      ],
-      "seedUrls": [],
-      "status": "unverified",
-      "resolvedOfficialPages": [],
-      "navigationFrontier": [],
-      "approvedCourseIds": []
-    },
     {
       "eventId": "schedule-19260ca9665a",
       "eventName": "2026금산 송년 무료 초청 마라톤 축제",
@@ -157,7 +64,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-13T21:43:40.507Z",
+      "lastAttemptAt": "2026-12-14T14:13:29.739Z",
       "approvedCourseIds": [
         "v53-image-schedule-ee939bf465d5-20261226-5km",
         "v53-image-schedule-ee939bf465d5-20261226-10km"
@@ -390,7 +297,7 @@
       "status": "unverified",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-13T21:43:50.914Z",
+      "lastAttemptAt": "2026-12-14T14:13:40.170Z",
       "approvedCourseIds": []
     },
     {
@@ -437,15 +344,15 @@
         "https://seoul-marathon.com/",
         "https://seoul-marathon.com/95"
       ],
-      "status": "verified-course-page",
+      "status": "verified-event-page",
       "resolvedOfficialPages": [
         {
           "url": "https://seoul-marathon.com/96",
           "pageKind": "event",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-12-13T21:43:52.393Z",
-          "sha256": "f504c85669e0497386c6c100b2f90c59496f9114f67ae8acf38cd0f1fede8161",
+          "checkedAt": "2026-12-14T14:13:42.119Z",
+          "sha256": "621b1b948fdc5b4e249c483ef15238ca24ebe8906d903ca070b2a2e3c9ab0650",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -468,8 +375,8 @@
           "pageKind": "event",
           "verified": true,
           "title": "서울마라톤",
-          "checkedAt": "2026-12-13T04:31:50.693Z",
-          "sha256": "c62e98d400683f9447d5f39e78bd71cacf1e2a2685a3171bccc34b7c40abd9ab",
+          "checkedAt": "2026-12-14T14:13:44.985Z",
+          "sha256": "e77b3fa372f6b0aac95b324ee6b9e022bbfe174c7d443d648875ecc9db38bf9f",
           "verification": "live-public-https",
           "editionEvidence": {
             "accepted": true,
@@ -514,8 +421,19 @@
           "publishedDistanceKm": {}
         }
       ],
-      "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-13T21:43:53.184Z",
+      "navigationFrontier": [
+        {
+          "eventId": "schedule-4630dd861837",
+          "raceDate": "2027-03-21",
+          "url": "https://seoul-marathon.com/91",
+          "label": "코스안내",
+          "anchorURL": "https://seoul-marathon.com/96",
+          "anchorSha256": "621b1b948fdc5b4e249c483ef15238ca24ebe8906d903ca070b2a2e3c9ab0650",
+          "seedURL": "https://seoul-marathon.com/96",
+          "checkedAt": "2026-12-14T14:13:42.119Z"
+        }
+      ],
+      "lastAttemptAt": "2026-12-14T14:13:45.038Z",
       "approvedCourseIds": []
     },
     {
@@ -533,7 +451,7 @@
       "status": "pending-budget",
       "resolvedOfficialPages": [],
       "navigationFrontier": [],
-      "lastAttemptAt": "2026-12-13T21:43:56.585Z",
+      "lastAttemptAt": "2026-12-14T14:13:48.194Z",
       "approvedCourseIds": []
     }
   ]
