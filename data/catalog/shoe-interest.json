@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T22:39:32.855Z",
+  "checkedAt": "2026-12-17T09:46:49.090Z",
   "source": "RunRepeat",
   "sourceUrl": "https://runrepeat.com/catalog/running-shoes",
   "metric": "published-page-views",
@@ -19,7 +19,7 @@
     {
       "item_id": "nike-structure26",
       "model": "Nike Structure 26",
-      "value": 3529,
+      "value": 3581,
       "evidenceUrl": "https://runrepeat.com/nike-structure-26",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 40
@@ -27,7 +27,7 @@
     {
       "item_id": "nike-vomero18",
       "model": "Nike Vomero 18",
-      "value": 10865,
+      "value": 10772,
       "evidenceUrl": "https://runrepeat.com/nike-vomero-18",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 8
@@ -35,7 +35,7 @@
     {
       "item_id": "nike-zoomfly6",
       "model": "Nike Zoom Fly 6",
-      "value": 7651,
+      "value": 7564,
       "evidenceUrl": "https://runrepeat.com/nike-zoom-fly-6",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 18
@@ -59,7 +59,7 @@
     {
       "item_id": "adidas-adiospro4",
       "model": "adidas Adizero Adios Pro 4",
-      "value": 7890,
+      "value": 7786,
       "evidenceUrl": "https://runrepeat.com/adidas-adizero-adios-pro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 17
@@ -67,7 +67,7 @@
     {
       "item_id": "shoe-1c761f3d3fb2",
       "model": "HOKA Mach 7",
-      "value": 5025,
+      "value": 4934,
       "evidenceUrl": "https://runrepeat.com/hoka-mach-7",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 31
@@ -75,7 +75,7 @@
     {
       "item_id": "shoe-35b554ef5797",
       "model": "HOKA Clifton 10",
-      "value": 4609,
+      "value": 4541,
       "evidenceUrl": "https://runrepeat.com/hoka-clifton-10",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 33
@@ -83,7 +83,7 @@
     {
       "item_id": "shoe-0e0b60206c49",
       "model": "HOKA Bondi 9",
-      "value": 7578,
+      "value": 7534,
       "evidenceUrl": "https://runrepeat.com/hoka-bondi-9",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 19
@@ -125,13 +125,13 @@
       "model": "HOKA Clifton 11 GTX",
       "value": 9522,
       "evidenceUrl": "https://runrepeat.com/hoka-clifton-11-gtx",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
       "rank": 11
     },
     {
       "item_id": "shoe-f938a498aa80",
       "model": "HOKA Speedgoat 7",
-      "value": 5046,
+      "value": 5012,
       "evidenceUrl": "https://runrepeat.com/hoka-speedgoat-7",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 30
@@ -205,7 +205,7 @@
       "model": "HOKA Cielo X1 3.0",
       "value": 2003,
       "evidenceUrl": "https://runrepeat.com/hoka-cielo-x-1-3-0",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=15",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=19",
       "rank": 67
     },
     {
@@ -214,7 +214,7 @@
       "value": 2072,
       "evidenceUrl": "https://runrepeat.com/hoka-mach-x-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=9",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-aa5f7b982665",
@@ -323,7 +323,7 @@
     {
       "item_id": "shoe-dd91b4d6ae8e",
       "model": "Saucony Endorphin Speed 5",
-      "value": 13070,
+      "value": 12838,
       "evidenceUrl": "https://runrepeat.com/saucony-endorphin-speed-5",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 5
@@ -331,7 +331,7 @@
     {
       "item_id": "shoe-c72b879522e7",
       "model": "Saucony Endorphin Azura",
-      "value": 12475,
+      "value": 12373,
       "evidenceUrl": "https://runrepeat.com/saucony-endorphin-azura",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 6
@@ -339,10 +339,10 @@
     {
       "item_id": "shoe-676682f543ca",
       "model": "KIPRUN Kipsummit Max",
-      "value": 2086,
+      "value": 2064,
       "evidenceUrl": "https://runrepeat.com/kiprun-kipsummit-max",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=13",
-      "rank": 63
+      "rank": 65
     },
     {
       "item_id": "shoe-bd156f5ab408",
@@ -366,7 +366,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-5e2cb6814e73",
@@ -382,7 +382,7 @@
       "value": 5520,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-elite-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=4",
-      "rank": 27
+      "rank": 28
     },
     {
       "item_id": "shoe-80f1ce092796",
@@ -414,7 +414,7 @@
       "value": 2081,
       "evidenceUrl": "https://runrepeat.com/mizuno-neo-zen-2",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
-      "rank": 64
+      "rank": 63
     },
     {
       "item_id": "shoe-eb155fec4be3",
@@ -483,18 +483,18 @@
     {
       "item_id": "shoe-df32b332d8f3",
       "model": "Brooks Adrenaline GTS 25",
-      "value": 5955,
+      "value": 5879,
       "evidenceUrl": "https://runrepeat.com/brooks-adrenaline-gts-25",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
-      "rank": 24
+      "rank": 25
     },
     {
       "item_id": "shoe-79c436f72b51",
       "model": "Brooks Glycerin 23",
-      "value": 5518,
+      "value": 5523,
       "evidenceUrl": "https://runrepeat.com/brooks-glycerin-23",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
-      "rank": 28
+      "rank": 27
     },
     {
       "item_id": "shoe-4b1067165523",
@@ -549,15 +549,15 @@
       "model": "ASICS Gel Kayano 33",
       "value": 6862,
       "evidenceUrl": "https://runrepeat.com/asics-gel-kayano-33",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=6",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=5",
       "rank": 21
     },
     {
       "item_id": "shoe-81d73661485f",
       "model": "ASICS Sonicblast 2",
-      "value": 4250,
+      "value": 4245,
       "evidenceUrl": "https://runrepeat.com/asics-sonicblast-2",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=13",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
       "rank": 35
     },
     {
@@ -643,7 +643,7 @@
     {
       "item_id": "shoe-48f19c64c1d6",
       "model": "adidas Adizero EVO SL",
-      "value": 29387,
+      "value": 29171,
       "evidenceUrl": "https://runrepeat.com/adidas-adizero-evo-sl",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 1
@@ -669,7 +669,7 @@
       "model": "adidas Runfalcon 5",
       "value": 2540,
       "evidenceUrl": "https://runrepeat.com/adidas-runfalcon-5",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=10",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=15",
       "rank": 48
     },
     {
@@ -683,7 +683,7 @@
     {
       "item_id": "shoe-db71d2f06c1a",
       "model": "adidas Hyperboost Edge",
-      "value": 10496,
+      "value": 10129,
       "evidenceUrl": "https://runrepeat.com/adidas-hyperboost-edge",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 9
@@ -725,7 +725,7 @@
       "model": "adidas Duramo Speed 2",
       "value": 2445,
       "evidenceUrl": "https://runrepeat.com/adidas-duramo-speed-2",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=11",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
       "rank": 50
     },
     {
@@ -763,7 +763,7 @@
     {
       "item_id": "shoe-ea82d6e1974b",
       "model": "adidas Supernova Prima 3",
-      "value": 1361,
+      "value": 1353,
       "evidenceUrl": "https://runrepeat.com/adidas-supernova-prima-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=13",
       "rank": 81
@@ -773,7 +773,7 @@
       "model": "adidas Adizero Adios Pro Evo 2",
       "value": 572,
       "evidenceUrl": "https://runrepeat.com/adidas-adizero-adios-pro-evo-2",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=14",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=13",
       "rank": 95
     },
     {
@@ -851,7 +851,7 @@
     {
       "item_id": "shoe-95dccd06854e",
       "model": "Nike Vomero 18",
-      "value": 10865,
+      "value": 10772,
       "evidenceUrl": "https://runrepeat.com/nike-vomero-18",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 8
@@ -859,7 +859,7 @@
     {
       "item_id": "shoe-d68c4dd88599",
       "model": "Nike Vomero 18",
-      "value": 10865,
+      "value": 10772,
       "evidenceUrl": "https://runrepeat.com/nike-vomero-18",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 8
@@ -883,7 +883,7 @@
     {
       "item_id": "shoe-74d8253bc8ec",
       "model": "Nike Vomero 18",
-      "value": 10865,
+      "value": 10772,
       "evidenceUrl": "https://runrepeat.com/nike-vomero-18",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 8
@@ -891,7 +891,7 @@
     {
       "item_id": "shoe-dd45888a1cf5",
       "model": "Nike Structure 26",
-      "value": 3529,
+      "value": 3581,
       "evidenceUrl": "https://runrepeat.com/nike-structure-26",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes",
       "rank": 40
@@ -3950,7 +3950,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-d93f6e6f163a",
@@ -3958,7 +3958,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-735eee8edca2",
@@ -3966,7 +3966,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-63c8b08409de",
@@ -3974,7 +3974,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-d0d74f8d2437",
@@ -3982,7 +3982,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-5bcd667afd78",
@@ -3990,7 +3990,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-e43d1ebb125a",
@@ -3998,7 +3998,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-d4cb264e8fde",
@@ -4006,7 +4006,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-4f8b14e3b2f1",
@@ -4014,7 +4014,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-9e126d2154d1",
@@ -4022,7 +4022,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-9eff2afc767a",
@@ -4030,7 +4030,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-ba155458ef74",
@@ -4038,7 +4038,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-80e53ea2c8e5",
@@ -4046,7 +4046,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-864696ab962d",
@@ -4054,7 +4054,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-b2cce620abf6",
@@ -4062,7 +4062,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-00a9d6ad709f",
@@ -4070,7 +4070,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-888caf9997b4",
@@ -4078,7 +4078,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-e3151f08bb13",
@@ -4086,7 +4086,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-a26cdb941b29",
@@ -4094,7 +4094,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-49793b175dae",
@@ -4102,7 +4102,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-5e3e00948a3a",
@@ -4110,7 +4110,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-e0a57deeb64b",
@@ -4118,7 +4118,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-9fba0d9b5862",
@@ -4126,7 +4126,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-296adc9116e7",
@@ -4134,7 +4134,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-602d720b34d8",
@@ -4326,7 +4326,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-78cd616bd16c",
@@ -5542,7 +5542,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     },
     {
       "item_id": "shoe-037e1da6854e",
@@ -5790,7 +5790,7 @@
       "value": 5942,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 25
+      "rank": 24
     }
   ]
 }
