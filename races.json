@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.17-race-data-142",
+  "version": "2026.12.17-race-data-143",
   "sources": [
     "마라톤온라인",
     "마라톤GO",
@@ -31,7 +31,7 @@
       "status": "closed",
       "courseLabel": "Full,10K,4km,20km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "제2회 청춘 릴레이 마라톤",
@@ -55,7 +55,7 @@
       "status": "closed",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "2026 슬로우런마라톤(a.k.a. 동계훈련)",
@@ -78,7 +78,7 @@
       "status": "closed",
       "courseLabel": "10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "2026 코리아 시즌 레이스",
@@ -102,7 +102,7 @@
       "status": "closed",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "경주 통포트레일",
@@ -124,7 +124,7 @@
       "status": "open",
       "courseLabel": "18km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "대회취소",
@@ -147,7 +147,7 @@
       "status": "closed",
       "courseLabel": "10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "2027 제11회 새해일출런",
@@ -171,7 +171,7 @@
       "status": "closed",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "제19회 전국새해알몸마라톤",
@@ -194,7 +194,7 @@
       "status": "closed",
       "courseLabel": "10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "2027 서울 불암산트레일",
@@ -216,7 +216,7 @@
       "status": "open",
       "courseLabel": "12km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "2027 전마협 새해 동계 마라톤",
@@ -240,7 +240,7 @@
       "status": "open",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "제19회 제천의림지삼한초록길 알몸마라톤",
@@ -262,7 +262,7 @@
       "status": "open",
       "courseLabel": "7km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "제21회 여수해양마라톤",
@@ -287,7 +287,7 @@
       "status": "open",
       "courseLabel": "Full,Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "광주 무등산트레일",
@@ -309,7 +309,7 @@
       "status": "open",
       "courseLabel": "20km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "2027 북극곰 마라톤",
@@ -333,7 +333,7 @@
       "status": "open",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "스노우 트레일 런 태백 2027",
@@ -355,7 +355,7 @@
       "status": "open",
       "courseLabel": "17k",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "대관령시리즈 겨울편 트레일런&트레킹",
@@ -380,7 +380,7 @@
       "status": "open",
       "courseLabel": "10K,5K,600m,1.2km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "2027 평창 대관령 알몸마라톤",
@@ -403,7 +403,7 @@
       "status": "open",
       "courseLabel": "10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "2027 전마협 고흥 누리호 마라톤대회",
@@ -427,7 +427,7 @@
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
       "registrationDataStatus": "needs-review",
       "registrationDataIssue": "원문 접수 기간이 대회일 이후로 표시돼 상태를 자동 확정하지 않았습니다.",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "2027 초코런",
@@ -450,7 +450,7 @@
       "status": "open",
       "courseLabel": "10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "희망드림 제24회 동계마라톤대회",
@@ -504,7 +504,7 @@
       "status": "open",
       "courseLabel": "Half,10K,5K,32 km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "2027 희망 청춘 런",
@@ -528,7 +528,7 @@
       "status": "open",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "2027 서울마라톤",
@@ -553,7 +553,7 @@
       "status": "closed",
       "courseLabel": "Full,10K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     },
     {
       "name": "제9회 오션뷰 기장바다마라톤",
@@ -579,7 +579,7 @@
       "status": "open",
       "courseLabel": "Half,10K,3km 슬로우조깅",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-17T06:02:53.852Z"
+      "lastObservedAt": "2026-12-17T13:21:15.211Z"
     }
   ],
   "lastSuccessfulRefreshAt": "2026-12-16T21:11:09.922Z",
@@ -590,7 +590,7 @@
     "rule": "필수 필드와 정적 검증을 통과한 값만 게시"
   },
   "sourceRefreshAudit": {
-    "checkedAt": "2026-12-17T06:02:53.852Z",
+    "checkedAt": "2026-12-17T13:21:15.211Z",
     "targets": [
       {
         "url": "https://marathongo.co.kr/raceDetail/domestic/2026-isunshin-run-festa",
