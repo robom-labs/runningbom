@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T23:07:19.000Z",
-  "sourceCatalogRevision": "catalog-38bfd6d1a4ff71c8",
+  "generatedAt": "2026-12-18T07:13:22.038Z",
+  "sourceCatalogRevision": "catalog-af006bb1935114f8",
   "featureRecords": [
     {
       "id": "nike-pegasus42-105",
@@ -201,15 +201,15 @@
     {
       "id": "nike-zoomfly6",
       "identitySha256": "cab735f28ab1ba1f7b679bc97042f9908e0dbadc2b3cf1c38418772d9546044e",
-      "publicEvidenceSha256": "9260af5ddb01862006b082a625031be3a8be68db0e7d8856d1a714e7ea4a7a3d",
+      "publicEvidenceSha256": "c3c78c3473f75674f2623aba3d1f6dfdf37f6b0be61afa6ef409696daa4a4b24",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "nike-zoomfly6",
         "sku": "FN8454-404",
         "brand": "NIKE",
         "source": "https://www.nike.com/kr/t/나이키-줌-플라이-6-남성-로드-레이싱화-r5abpTB8/FN8454-404",
-        "sourceSha256": "72c0d1e90bf24f6a74eed5748a1fad016d4991935e9b184c15aee92d405a84ee",
-        "checkedAt": "2026-12-11T00:42:18.372Z",
+        "sourceSha256": "ee94ee6680cf7cd9bb67e7fa208eeb547a97727cbb60c47fabcdb23b776f8746",
+        "checkedAt": "2026-12-18T07:12:31.704Z",
         "headline": "줌X 폼을 넣은 쿠션 구성이에요. 밑창 안에 탄소 섬유판을 넣은 구성이에요.",
         "supportingText": "",
         "features": [
@@ -237,7 +237,7 @@
             "korean": "줌X 폼을 넣은 쿠션 구성이에요.",
             "match": "줌X",
             "source": "https://www.nike.com/kr/t/나이키-줌-플라이-6-남성-로드-레이싱화-r5abpTB8/FN8454-404",
-            "sourceSha256": "72c0d1e90bf24f6a74eed5748a1fad016d4991935e9b184c15aee92d405a84ee"
+            "sourceSha256": "ee94ee6680cf7cd9bb67e7fa208eeb547a97727cbb60c47fabcdb23b776f8746"
           },
           {
             "id": "carbon",
@@ -245,7 +245,7 @@
             "korean": "밑창 안에 탄소 섬유판을 넣은 구성이에요.",
             "match": "탄소 섬유 플레이트",
             "source": "https://www.nike.com/kr/t/나이키-줌-플라이-6-남성-로드-레이싱화-r5abpTB8/FN8454-404",
-            "sourceSha256": "72c0d1e90bf24f6a74eed5748a1fad016d4991935e9b184c15aee92d405a84ee"
+            "sourceSha256": "ee94ee6680cf7cd9bb67e7fa208eeb547a97727cbb60c47fabcdb23b776f8746"
           }
         ]
       }
@@ -3165,15 +3165,15 @@
     {
       "id": "shoe-ff9d9ae6ac9b",
       "identitySha256": "fa3c9dcf7d5eb85731b298b9f734afaa0169920eb5c43d11fe584b1a45e3b076",
-      "publicEvidenceSha256": "c631f68bdf0f37bf64c68231a5d950c415a670e6ce13a10396310a30f6b565b1",
+      "publicEvidenceSha256": "c21832bdd3b58b528f1aaa2a09e0409894e7c9711c4801ab4017860adf7de6d2",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-ff9d9ae6ac9b",
         "sku": "4069157099639",
         "brand": "PUMA",
         "source": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
-        "sourceSha256": "6ddecaafa6e1df91a0f71e0c3b786ba088fda3ace6219aa0aa082939d5127f57",
-        "checkedAt": "2026-12-11T00:42:18.001Z",
+        "sourceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d",
+        "checkedAt": "2026-12-18T07:12:30.707Z",
         "headline": "발밑 쿠션에 NITRO 폼을 사용했어요. 밑창 안에 탄소 섬유판을 넣은 구성이에요.",
         "supportingText": "밑창 고무에 푸마그립을 사용했어요.",
         "features": [
@@ -3206,7 +3206,7 @@
             "korean": "발밑 쿠션에 NITRO 폼을 사용했어요.",
             "match": "NITROFOAM",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
-            "sourceSha256": "6ddecaafa6e1df91a0f71e0c3b786ba088fda3ace6219aa0aa082939d5127f57"
+            "sourceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d"
           },
           {
             "id": "carbon",
@@ -3214,7 +3214,7 @@
             "korean": "밑창 안에 탄소 섬유판을 넣은 구성이에요.",
             "match": "carbon fibre PWRPLATE",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
-            "sourceSha256": "6ddecaafa6e1df91a0f71e0c3b786ba088fda3ace6219aa0aa082939d5127f57"
+            "sourceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d"
           },
           {
             "id": "pumagrip",
@@ -3222,7 +3222,7 @@
             "korean": "밑창 고무에 푸마그립을 사용했어요.",
             "match": "PUMAGRIP",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
-            "sourceSha256": "6ddecaafa6e1df91a0f71e0c3b786ba088fda3ace6219aa0aa082939d5127f57"
+            "sourceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d"
           }
         ]
       }
@@ -3282,15 +3282,15 @@
     {
       "id": "shoe-f0466d19d18a",
       "identitySha256": "d9e5524cd87da1b856676f0cc589fe96e5024d3f6d485ec61aa70eb591aebb6f",
-      "publicEvidenceSha256": "97d18e3ca90c7ea0d7b9ada84bf3741ce310531d4d79928756669b0c0a79b288",
+      "publicEvidenceSha256": "e464af35019787fcdf06668b90f917b898cbb78f83d8713bbd85cbedc6b9cd44",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-f0466d19d18a",
         "sku": "4070033043998",
         "brand": "PUMA",
         "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-        "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4",
-        "checkedAt": "2026-12-17T23:03:22.383Z",
+        "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1",
+        "checkedAt": "2026-12-18T07:10:23.313Z",
         "headline": "발밑 쿠션에 NITRO 폼을 사용했어요. 밑창 안에 탄소 섬유판을 넣은 구성이에요.",
         "supportingText": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "features": [
@@ -3323,7 +3323,7 @@
             "korean": "발밑 쿠션에 NITRO 폼을 사용했어요.",
             "match": "NITROFOAM",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4"
+            "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1"
           },
           {
             "id": "carbon",
@@ -3331,7 +3331,7 @@
             "korean": "밑창 안에 탄소 섬유판을 넣은 구성이에요.",
             "match": "carbon composite PWRPLATE",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4"
+            "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1"
           },
           {
             "id": "engineeredmesh",
@@ -3339,7 +3339,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "engineered mesh",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4"
+            "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1"
           }
         ]
       }
@@ -4634,15 +4634,15 @@
     {
       "id": "shoe-023d51e319a9",
       "identitySha256": "e8d06a91b4309f9b5509d406886bcfec35cd3821e9fab575c4681819d3a42687",
-      "publicEvidenceSha256": "c14460f65cb3d5e92d847dcf9912b714dac7f203067a58097b804890a90b342e",
+      "publicEvidenceSha256": "78d16f183b761fa5ccba6874ac9757318d7a71e805896b8cbae7647e6315dfdc",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-023d51e319a9",
         "sku": null,
         "brand": "PUMA",
         "source": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
-        "sourceSha256": "6ddecaafa6e1df91a0f71e0c3b786ba088fda3ace6219aa0aa082939d5127f57",
-        "checkedAt": "2026-12-11T00:42:18.001Z",
+        "sourceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d",
+        "checkedAt": "2026-12-18T07:12:30.707Z",
         "headline": "발밑 쿠션에 NITRO 폼을 사용했어요. 밑창 안에 탄소 섬유판을 넣은 구성이에요.",
         "supportingText": "밑창 고무에 푸마그립을 사용했어요.",
         "features": [
@@ -4675,7 +4675,7 @@
             "korean": "발밑 쿠션에 NITRO 폼을 사용했어요.",
             "match": "NITROFOAM",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
-            "sourceSha256": "6ddecaafa6e1df91a0f71e0c3b786ba088fda3ace6219aa0aa082939d5127f57"
+            "sourceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d"
           },
           {
             "id": "carbon",
@@ -4683,7 +4683,7 @@
             "korean": "밑창 안에 탄소 섬유판을 넣은 구성이에요.",
             "match": "carbon fibre PWRPLATE",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
-            "sourceSha256": "6ddecaafa6e1df91a0f71e0c3b786ba088fda3ace6219aa0aa082939d5127f57"
+            "sourceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d"
           },
           {
             "id": "pumagrip",
@@ -4691,7 +4691,7 @@
             "korean": "밑창 고무에 푸마그립을 사용했어요.",
             "match": "PUMAGRIP",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
-            "sourceSha256": "6ddecaafa6e1df91a0f71e0c3b786ba088fda3ace6219aa0aa082939d5127f57"
+            "sourceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d"
           }
         ]
       }
@@ -31713,15 +31713,15 @@
     {
       "id": "shoe-864696ab962d",
       "identitySha256": "648de1fd918a43654f5e8c84ec694dce789b2fd9df87411cb5bacc9f4a8cd635",
-      "publicEvidenceSha256": "397c86b8002eccc594d6093dd6f25fbdebd8c0e263601b43b1d57167ae829561",
+      "publicEvidenceSha256": "3fad12ffccd58c855055e326595f2150e7f97a89bc77588dac807f45f8bdbd24",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-864696ab962d",
         "sku": null,
         "brand": "PUMA",
         "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-        "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4",
-        "checkedAt": "2026-12-17T23:03:22.383Z",
+        "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1",
+        "checkedAt": "2026-12-18T07:10:23.313Z",
         "headline": "발밑 쿠션에 NITRO 폼을 사용했어요. 밑창 안에 탄소 섬유판을 넣은 구성이에요.",
         "supportingText": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "features": [
@@ -31754,7 +31754,7 @@
             "korean": "발밑 쿠션에 NITRO 폼을 사용했어요.",
             "match": "NITROFOAM",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4"
+            "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1"
           },
           {
             "id": "carbon",
@@ -31762,7 +31762,7 @@
             "korean": "밑창 안에 탄소 섬유판을 넣은 구성이에요.",
             "match": "carbon composite PWRPLATE",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4"
+            "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1"
           },
           {
             "id": "engineeredmesh",
@@ -31770,7 +31770,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "engineered mesh",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4"
+            "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1"
           }
         ]
       }
@@ -44232,15 +44232,15 @@
     {
       "id": "shoe-235999da370b",
       "identitySha256": "98b7c014d0a1a7e0a1f7cda17d6d4f8bef1dcacf30b557b45338a0fe4fc679e8",
-      "publicEvidenceSha256": "f248daed493b3967019bb7f78947624264066190dd3f71c1d3214771cc03b75b",
+      "publicEvidenceSha256": "c0dcb627cd753436528e7b0d99d802e95aa868ed65b5ae391f5eb665f0d1a234",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-235999da370b",
         "sku": "4070033044032",
         "brand": "PUMA",
         "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-        "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4",
-        "checkedAt": "2026-12-17T23:03:22.383Z",
+        "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1",
+        "checkedAt": "2026-12-18T07:10:23.313Z",
         "headline": "발밑 쿠션에 NITRO 폼을 사용했어요. 밑창 안에 탄소 섬유판을 넣은 구성이에요.",
         "supportingText": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "features": [
@@ -44273,7 +44273,7 @@
             "korean": "발밑 쿠션에 NITRO 폼을 사용했어요.",
             "match": "NITROFOAM",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4"
+            "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1"
           },
           {
             "id": "carbon",
@@ -44281,7 +44281,7 @@
             "korean": "밑창 안에 탄소 섬유판을 넣은 구성이에요.",
             "match": "carbon composite PWRPLATE",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4"
+            "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1"
           },
           {
             "id": "engineeredmesh",
@@ -44289,7 +44289,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "engineered mesh",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4"
+            "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1"
           }
         ]
       }
@@ -46247,15 +46247,15 @@
     {
       "id": "shoe-e94e6d421a22",
       "identitySha256": "2901c40022f48bb84a1a5c8df1f14358a0d43f835cac92049451c76a70bd0ef5",
-      "publicEvidenceSha256": "2f0262d415f33438a2775e2853a8fa311d87bc7221bcc97abb3323dad3ccd331",
+      "publicEvidenceSha256": "97f3d3ebe4d648c6c98cd5069967bb55f3e352b8dcb18d90cc5b3623c5a8ee0d",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-e94e6d421a22",
         "sku": "4070033044001",
         "brand": "PUMA",
         "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-        "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4",
-        "checkedAt": "2026-12-17T23:03:22.383Z",
+        "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1",
+        "checkedAt": "2026-12-18T07:10:23.313Z",
         "headline": "발밑 쿠션에 NITRO 폼을 사용했어요. 밑창 안에 탄소 섬유판을 넣은 구성이에요.",
         "supportingText": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "features": [
@@ -46288,7 +46288,7 @@
             "korean": "발밑 쿠션에 NITRO 폼을 사용했어요.",
             "match": "NITROFOAM",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4"
+            "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1"
           },
           {
             "id": "carbon",
@@ -46296,7 +46296,7 @@
             "korean": "밑창 안에 탄소 섬유판을 넣은 구성이에요.",
             "match": "carbon composite PWRPLATE",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4"
+            "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1"
           },
           {
             "id": "engineeredmesh",
@@ -46304,7 +46304,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "engineered mesh",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4"
+            "sourceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1"
           }
         ]
       }
@@ -47101,8 +47101,8 @@
       "productSource": "https://about.nike.com/en/newsroom/releases/nike-swooshfly-makes-race-day-feel-more-possible",
       "imageSource": "https://nmp.about.nike.com/about/prod/eddc157e-0aec-42be-8dca-64bb7a6bd83e/swooshfly-1.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzJ9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=494caa351154ec3a27db4168371503a8f2be18551ea25122edca43068e50ccd7",
       "sourceUrl": "https://about.nike.com/en/newsroom/releases/nike-swooshfly-makes-race-day-feel-more-possible",
-      "identityEvidenceSha256": "1b8b62d129677f04f1b48c9e004bdb836c3f0bba0b918407315a8a799784ada2",
-      "checkedAt": "2026-12-17T18:39:40.673Z"
+      "identityEvidenceSha256": "98c12171290a61c96a3d9f9e47d43cb7e79d6dcd321d4b461ec40c890db35bc2",
+      "checkedAt": "2026-12-18T07:10:45.339Z"
     },
     {
       "id": "shoe-1f283e1d4c33",
@@ -47205,8 +47205,8 @@
       "productSource": "https://www.saucony.co.kr/product/detail.html?product_no=570",
       "imageSource": "https://ecimg.cafe24img.com/pg2062b97563073024/sauconykorea/web/product/big/20260826/20d2dff5762c5048d1728632eb013208.jpg",
       "sourceUrl": "https://www.saucony.co.kr/product/detail.html?product_no=570",
-      "identityEvidenceSha256": "95623651538f905634e3d80d25c07ebe50696a4dd0883b6b382791099770d8c5",
-      "checkedAt": "2026-12-17T18:38:38.190Z"
+      "identityEvidenceSha256": "43e75e15eeec87a005f287d0c16c83aca706cc373955eaed49d64d590cdb34a5",
+      "checkedAt": "2026-12-18T07:10:20.567Z"
     },
     {
       "id": "shoe-2612df1800f4",
@@ -52327,8 +52327,8 @@
       "productSource": "https://emea.mizuno.com/eu/en/mizuno-neo-zen-2/J1GD268674.html",
       "imageSource": "https://emea.mizuno.com/dw/image/v2/BDBS_PRD/on/demandware.static/-/Sites-masterCatalog_Mizuno/default/dwe72a1acb/AW26/Footwear/SH_J1GD268674_00.png?sw=950&sh=950",
       "sourceUrl": "https://emea.mizuno.com/eu/en/mizuno-neo-zen-2/J1GD268674.html",
-      "identityEvidenceSha256": "3103bad1b266dfcebe7540e2d03ab5daf4156f7190bb665a3aa4e2a90f870b13",
-      "checkedAt": "2026-12-16T21:57:56.517Z"
+      "identityEvidenceSha256": "44118e8ffe2e038b127463ca5b1ae1eccc7505c842a504c91e45aa77d4516d78",
+      "checkedAt": "2026-12-18T07:11:17.057Z"
     },
     {
       "id": "shoe-51abe7851135",
@@ -52418,8 +52418,8 @@
       "productSource": "https://www.saucony.co.kr/product/detail.html?product_no=569",
       "imageSource": "https://ecimg.cafe24img.com/pg2062b97563073024/sauconykorea/web/product/big/20260826/2a48e4839139981da2efdd1b329a3eca.jpg",
       "sourceUrl": "https://www.saucony.co.kr/product/detail.html?product_no=569",
-      "identityEvidenceSha256": "845aef3debb3524302d8eafab464c26ebc31a8dd913e787f513d1ca1a19b7c8d",
-      "checkedAt": "2026-12-17T18:39:06.863Z"
+      "identityEvidenceSha256": "7aade43443c6228a86b214fea5a9b7d4c17a6057a163d02e77e5b8bbcc44a517",
+      "checkedAt": "2026-12-18T07:11:16.661Z"
     },
     {
       "id": "shoe-f73b345303f9",
@@ -52587,8 +52587,8 @@
       "productSource": "https://about.nike.com/en-GB/newsroom/releases/introducing-nike-apex-the-next-leap-in-marathon-speed",
       "imageSource": "https://nmp.about.nike.com/about/prod/f2b9f389-3ac3-4c43-8555-765a028e2c3b/apex-1.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzJ9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=afabad29c693210e7c2c316dd67388c834c7fae02112c784cb4da650b2f174cf",
       "sourceUrl": "https://about.nike.com/en-GB/newsroom/releases/introducing-nike-apex-the-next-leap-in-marathon-speed",
-      "identityEvidenceSha256": "2ce1813d7794d4d02e71de8a9824e2d451377cdbcd500a988930b8757077f87d",
-      "checkedAt": "2026-12-17T23:03:28.604Z"
+      "identityEvidenceSha256": "69eb0c8e384343e7849acbfac7e7e10efb631f60accae9900bd2af55001e74ba",
+      "checkedAt": "2026-12-18T07:11:18.921Z"
     },
     {
       "id": "shoe-9d70531aa085",
@@ -53328,8 +53328,8 @@
       "productSource": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/309809/09/sv01/fnd/PNA/fmt/png/Deviate-NITRO%E2%84%A2-Elite-3-Men's-Road-Running-Shoes",
       "sourceUrl": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
-      "identityEvidenceSha256": "6ddecaafa6e1df91a0f71e0c3b786ba088fda3ace6219aa0aa082939d5127f57",
-      "checkedAt": "2026-12-11T00:42:18.001Z"
+      "identityEvidenceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d",
+      "checkedAt": "2026-12-18T07:12:30.707Z"
     },
     {
       "id": "shoe-8bd93fa37950",
@@ -53340,9 +53340,9 @@
       "color": "Lapis Lazuli-Sunset Glow-Electric Peppermint",
       "productSource": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=03",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/309809/03/sv01/fnd/PNA/fmt/png/Deviate-NITRO%E2%84%A2-Elite-3-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=07",
-      "identityEvidenceSha256": "6852fbefdaedba237178b771c1bd618eb0b57f123f635ec5c363618627b5d6a7",
-      "checkedAt": "2026-12-16T09:01:46.515Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
+      "identityEvidenceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d",
+      "checkedAt": "2026-12-18T07:12:30.707Z"
     },
     {
       "id": "shoe-e68460c9ef68",
@@ -53353,9 +53353,9 @@
       "color": "PUMA White-Pure Magenta",
       "productSource": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=05",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/309809/05/sv01/fnd/PNA/fmt/png/Deviate-NITRO%E2%84%A2-Elite-3-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=07",
-      "identityEvidenceSha256": "6852fbefdaedba237178b771c1bd618eb0b57f123f635ec5c363618627b5d6a7",
-      "checkedAt": "2026-12-16T09:01:46.515Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
+      "identityEvidenceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d",
+      "checkedAt": "2026-12-18T07:12:30.707Z"
     },
     {
       "id": "shoe-4eeaa7d38283",
@@ -53366,9 +53366,9 @@
       "color": "Glowing Red-PUMA Black",
       "productSource": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=06",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/309809/06/sv01/fnd/PNA/fmt/png/Deviate-NITRO%E2%84%A2-Elite-3-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=07",
-      "identityEvidenceSha256": "6852fbefdaedba237178b771c1bd618eb0b57f123f635ec5c363618627b5d6a7",
-      "checkedAt": "2026-12-16T09:01:46.515Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
+      "identityEvidenceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d",
+      "checkedAt": "2026-12-18T07:12:30.707Z"
     },
     {
       "id": "shoe-c3e317d24d14",
@@ -53392,9 +53392,9 @@
       "color": "PUMA White-Speed Blue",
       "productSource": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=08",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/309809/08/sv01/fnd/PNA/fmt/png/Deviate-NITRO%E2%84%A2-Elite-3-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=07",
-      "identityEvidenceSha256": "6852fbefdaedba237178b771c1bd618eb0b57f123f635ec5c363618627b5d6a7",
-      "checkedAt": "2026-12-16T09:01:46.515Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
+      "identityEvidenceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d",
+      "checkedAt": "2026-12-18T07:12:30.707Z"
     },
     {
       "id": "shoe-023d51e319a9",
@@ -53405,9 +53405,9 @@
       "color": "Heat Fire-PUMA Black",
       "productSource": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/309809/09/sv01/fnd/PNA/fmt/png/Deviate-NITRO%E2%84%A2-Elite-3-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=07",
-      "identityEvidenceSha256": "6852fbefdaedba237178b771c1bd618eb0b57f123f635ec5c363618627b5d6a7",
-      "checkedAt": "2026-12-16T09:01:46.515Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/deviate-nitro-elite-3-mens-road-running-shoes/309809?swatch=09",
+      "identityEvidenceSha256": "451c7549fed34cc1f681bb2d5589105e4e5f3381b299e8be1698599884f9b25d",
+      "checkedAt": "2026-12-18T07:12:30.707Z"
     },
     {
       "id": "shoe-67dedfc2db62",
@@ -53562,8 +53562,8 @@
       "productSource": "https://emea.mizuno.com/eu/en/wave-rider-30m/J1GM262057.html",
       "imageSource": "https://emea.mizuno.com/dw/image/v2/BDBS_PRD/on/demandware.static/-/Sites-masterCatalog_Mizuno/default/dw0ce11c15/AW26/Footwear/SH_J1GM262057_10.png?sw=950&sh=950",
       "sourceUrl": "https://emea.mizuno.com/eu/en/wave-rider-30m/J1GM262057.html",
-      "identityEvidenceSha256": "35902f98880586427e605e145188d1d50b095a6aa4f70168bfc89c52251cbbb2",
-      "checkedAt": "2026-12-16T21:56:01.018Z"
+      "identityEvidenceSha256": "e9cf04a74f74f33e8d8178c5ec49209ca78bc3af53bf40a165de5e2276b23f70",
+      "checkedAt": "2026-12-18T07:10:23.801Z"
     },
     {
       "id": "nike-zoomfly6",
@@ -53575,8 +53575,8 @@
       "productSource": "https://www.nike.com/kr/t/나이키-줌-플라이-6-남성-로드-레이싱화-r5abpTB8/FN8454-404",
       "imageSource": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/3c14f71e-c017-4bc8-a940-43ad9aebde09/ZOOM+FLY+6.png",
       "sourceUrl": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EC%A4%8C-%ED%94%8C%EB%9D%BC%EC%9D%B4-6-%EB%82%A8%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-r5abpTB8/FN8454-404",
-      "identityEvidenceSha256": "72c0d1e90bf24f6a74eed5748a1fad016d4991935e9b184c15aee92d405a84ee",
-      "checkedAt": "2026-12-11T00:42:18.372Z"
+      "identityEvidenceSha256": "ee94ee6680cf7cd9bb67e7fa208eeb547a97727cbb60c47fabcdb23b776f8746",
+      "checkedAt": "2026-12-18T07:12:31.704Z"
     },
     {
       "id": "shoe-883cb2ed2a19",
@@ -56279,8 +56279,8 @@
       "productSource": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312123/19/sv01/fnd/PNA/fmt/png/Deviate-NITRO%E2%84%A2-4-Men's-Road-Running-Shoes",
       "sourceUrl": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-      "identityEvidenceSha256": "b7a9613b2024fb29d7779cdc56e9d234c3a9bf7bbf67fecca1140bf6a41425e4",
-      "checkedAt": "2026-12-17T23:03:22.383Z"
+      "identityEvidenceSha256": "39767e6545e2fe7a80bfdb41db8f5723f1479f7aba12365b0a954f8d51d7d2d1",
+      "checkedAt": "2026-12-18T07:10:23.313Z"
     },
     {
       "id": "shoe-cd427a3d6d37",
