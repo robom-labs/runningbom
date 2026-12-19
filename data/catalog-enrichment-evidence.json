@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T07:00:38.386Z",
-  "sourceCatalogRevision": "catalog-d997ad3ca72d0aea",
+  "generatedAt": "2026-12-19T13:38:54.143Z",
+  "sourceCatalogRevision": "catalog-f0ee128b2c1689b4",
   "featureRecords": [
     {
       "id": "nike-pegasus42-105",
@@ -799,15 +799,15 @@
     {
       "id": "shoe-6e275275de3d",
       "identitySha256": "da421ff6bd019c1a82bae2b8df40236567f3019ab7b241f1f52478cfd93c2b4a",
-      "publicEvidenceSha256": "341785826e01900be775af69a7dd75d27b87d21588d1b2e9f3e5e3f61c5d8c5c",
+      "publicEvidenceSha256": "b6a74874f2112e4b73d222fd00172de2fdf9702c3bdf041d792b73005abe3a59",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-6e275275de3d",
         "sku": "HV8115-500",
         "brand": "NIKE",
         "source": "https://www.nike.com/kr/t/acg-%EC%A0%9C%EA%B0%80%EB%A7%88-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EC%97%AC%EC%84%B1-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D%ED%99%94-brBlZXrH/HV8115-500",
-        "sourceSha256": "5f9e035138a08c70537f8737766aad207a34e3612baa0e935123868a989cc59c",
-        "checkedAt": "2026-12-12T10:21:59.948Z",
+        "sourceSha256": "fadd0dc073fa7421dca896801ccfaf88bd4938a50ab5e4eb0108b4853a2a9a43",
+        "checkedAt": "2026-12-19T13:37:40.121Z",
         "headline": "줌X 폼을 넣은 쿠션 구성이에요. 지면을 붙잡는 밑창에 비브람 메가그립 고무를 사용했어요.",
         "supportingText": "",
         "features": [
@@ -835,7 +835,7 @@
             "korean": "줌X 폼을 넣은 쿠션 구성이에요.",
             "match": "줌X",
             "source": "https://www.nike.com/kr/t/acg-%EC%A0%9C%EA%B0%80%EB%A7%88-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EC%97%AC%EC%84%B1-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D%ED%99%94-brBlZXrH/HV8115-500",
-            "sourceSha256": "5f9e035138a08c70537f8737766aad207a34e3612baa0e935123868a989cc59c"
+            "sourceSha256": "fadd0dc073fa7421dca896801ccfaf88bd4938a50ab5e4eb0108b4853a2a9a43"
           },
           {
             "id": "vibrammegagrip",
@@ -843,7 +843,7 @@
             "korean": "지면을 붙잡는 밑창에 비브람 메가그립 고무를 사용했어요.",
             "match": "Vibram® 메가그립",
             "source": "https://www.nike.com/kr/t/acg-%EC%A0%9C%EA%B0%80%EB%A7%88-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EC%97%AC%EC%84%B1-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D%ED%99%94-brBlZXrH/HV8115-500",
-            "sourceSha256": "5f9e035138a08c70537f8737766aad207a34e3612baa0e935123868a989cc59c"
+            "sourceSha256": "fadd0dc073fa7421dca896801ccfaf88bd4938a50ab5e4eb0108b4853a2a9a43"
           }
         ]
       }
@@ -1618,15 +1618,15 @@
     {
       "id": "shoe-b9016fcab8fc",
       "identitySha256": "e78e080e100365cf545c285481182cfb1e839b220e5806f4263e7954cfb2f2d7",
-      "publicEvidenceSha256": "25f1ea914c1db4fee4f5c347b085612f9c26cfa401bf06fecd194089e690bbe2",
+      "publicEvidenceSha256": "bc8b8e42520cd2324d4e811acd9920accba8e6fbedc606bb64883ab9157984ab",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-b9016fcab8fc",
         "sku": "AL:0A85SE:73Q:070:M:1:",
         "brand": "Altra",
         "source": "https://www.altrarunning.com/en-us/products/mens-experience-wild-3-gtx-al0a85se?variant=51414816719015",
-        "sourceSha256": "60c609a6f168f824cfe0cf8bef80ec1a6826cc562c25d47c79e78eeced2d0f39",
-        "checkedAt": "2026-12-12T10:22:02.949Z",
+        "sourceSha256": "44849c7aeec446d5736c3e959cb79c29528e9bc5478a7fa9444749ce7940720a",
+        "checkedAt": "2026-12-19T13:37:42.249Z",
         "headline": "알트라 EGO 계열 폼을 쿠션에 사용했어요. 지면을 붙잡는 밑창에 비브람 메가그립 고무를 사용했어요.",
         "supportingText": "비가 스며드는 것을 막는 고어텍스 소재를 사용했어요.",
         "features": [
@@ -1659,7 +1659,7 @@
             "korean": "알트라 EGO 계열 폼을 쿠션에 사용했어요.",
             "match": "Altra EGO",
             "source": "https://www.altrarunning.com/en-us/products/mens-experience-wild-3-gtx-al0a85se?variant=51414816719015",
-            "sourceSha256": "60c609a6f168f824cfe0cf8bef80ec1a6826cc562c25d47c79e78eeced2d0f39"
+            "sourceSha256": "44849c7aeec446d5736c3e959cb79c29528e9bc5478a7fa9444749ce7940720a"
           },
           {
             "id": "vibrammegagrip",
@@ -1667,7 +1667,7 @@
             "korean": "지면을 붙잡는 밑창에 비브람 메가그립 고무를 사용했어요.",
             "match": "Vibram® Megagrip",
             "source": "https://www.altrarunning.com/en-us/products/mens-experience-wild-3-gtx-al0a85se?variant=51414816719015",
-            "sourceSha256": "60c609a6f168f824cfe0cf8bef80ec1a6826cc562c25d47c79e78eeced2d0f39"
+            "sourceSha256": "44849c7aeec446d5736c3e959cb79c29528e9bc5478a7fa9444749ce7940720a"
           },
           {
             "id": "goretex",
@@ -1675,7 +1675,7 @@
             "korean": "비가 스며드는 것을 막는 고어텍스 소재를 사용했어요.",
             "match": "GORE-TEX",
             "source": "https://www.altrarunning.com/en-us/products/mens-experience-wild-3-gtx-al0a85se?variant=51414816719015",
-            "sourceSha256": "60c609a6f168f824cfe0cf8bef80ec1a6826cc562c25d47c79e78eeced2d0f39"
+            "sourceSha256": "44849c7aeec446d5736c3e959cb79c29528e9bc5478a7fa9444749ce7940720a"
           }
         ]
       }
@@ -1683,15 +1683,15 @@
     {
       "id": "shoe-d54cd894da4a",
       "identitySha256": "99ca466207640bae31f371760758273b1eea03fec431200147858c650bf81ef3",
-      "publicEvidenceSha256": "bbd4b69c0fa39d8aeed93cc639eb08e57a074693ee165e4b0a8a9a49aaa870f3",
+      "publicEvidenceSha256": "eb25b5074e2c124c7fd836b338b8506a7c789fde806731a4c33c0bbc235d1b4c",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-d54cd894da4a",
         "sku": "AL:0A85P1:53H:070:M:1:",
         "brand": "Altra",
         "source": "https://www.altrarunning.com/en-us/products/mens-vanish-tempo-2-al0a85p1?variant=51099223883943",
-        "sourceSha256": "f1dbd6c920e277f47c5e182dca4b9e9b7d9584f1e8c1a6980bc881b437c6cf24",
-        "checkedAt": "2026-12-12T10:22:01.311Z",
+        "sourceSha256": "ddc46ba75c342fc6bb91b3fe62f98fdc01944d1694498248b2e5d6f4f2e98906",
+        "checkedAt": "2026-12-19T13:37:41.510Z",
         "headline": "밑창 안에 PEBAX 소재 판을 넣었어요. 부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "supportingText": "빠른 페이스 훈련을 위한 모델이에요.",
         "features": [
@@ -1724,7 +1724,7 @@
             "korean": "밑창 안에 PEBAX 소재 판을 넣었어요.",
             "match": "PEBAX plate",
             "source": "https://www.altrarunning.com/en-us/products/mens-vanish-tempo-2-al0a85p1?variant=51099223883943",
-            "sourceSha256": "f1dbd6c920e277f47c5e182dca4b9e9b7d9584f1e8c1a6980bc881b437c6cf24"
+            "sourceSha256": "ddc46ba75c342fc6bb91b3fe62f98fdc01944d1694498248b2e5d6f4f2e98906"
           },
           {
             "id": "engineeredmesh",
@@ -1732,7 +1732,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "engineered mesh",
             "source": "https://www.altrarunning.com/en-us/products/mens-vanish-tempo-2-al0a85p1?variant=51099223883943",
-            "sourceSha256": "f1dbd6c920e277f47c5e182dca4b9e9b7d9584f1e8c1a6980bc881b437c6cf24"
+            "sourceSha256": "ddc46ba75c342fc6bb91b3fe62f98fdc01944d1694498248b2e5d6f4f2e98906"
           },
           {
             "id": "speedwork",
@@ -1740,7 +1740,7 @@
             "korean": "빠른 페이스 훈련을 위한 모델이에요.",
             "match": "tempo runs",
             "source": "https://www.altrarunning.com/en-us/products/mens-vanish-tempo-2-al0a85p1?variant=51099223883943",
-            "sourceSha256": "f1dbd6c920e277f47c5e182dca4b9e9b7d9584f1e8c1a6980bc881b437c6cf24"
+            "sourceSha256": "ddc46ba75c342fc6bb91b3fe62f98fdc01944d1694498248b2e5d6f4f2e98906"
           }
         ]
       }
@@ -1748,15 +1748,15 @@
     {
       "id": "shoe-fdf77d9cae95",
       "identitySha256": "b0040a6ccdfac67a6969677da64303eb54e91a868459a58a43814c6714d03a3e",
-      "publicEvidenceSha256": "9c4ee51a154c406ca5b540fedac9d7c0d850bbd1d0386cc1532d2dba489fe45e",
+      "publicEvidenceSha256": "0e7737d441bb6bdb0b2c91d899d4c3409b48ec90f72a5527033640fd3dd9395f",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-fdf77d9cae95",
         "sku": "AL:0A85SW:57V:070:M:1:",
         "brand": "Altra",
         "source": "https://www.altrarunning.com/en-us/products/mens-vanish-carbon-3-al0a85sw?variant=51089484841127",
-        "sourceSha256": "a9687216aaacf98a7255b436137f6699e72681bc5ffc159bf03ee9e5e229f738",
-        "checkedAt": "2026-12-12T10:22:06.261Z",
+        "sourceSha256": "b0501055a6be6b319cfa67a52863bcde5991951a497a3ae2e955d5e4f24119d5",
+        "checkedAt": "2026-12-19T13:37:45.559Z",
         "headline": "발밑 쿠션에 PEBA 계열 폼을 사용했어요. 밑창 안에 탄소 섬유판을 넣은 구성이에요.",
         "supportingText": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "features": [
@@ -1789,7 +1789,7 @@
             "korean": "발밑 쿠션에 PEBA 계열 폼을 사용했어요.",
             "match": "PEBA foam",
             "source": "https://www.altrarunning.com/en-us/products/mens-vanish-carbon-3-al0a85sw?variant=51089484841127",
-            "sourceSha256": "a9687216aaacf98a7255b436137f6699e72681bc5ffc159bf03ee9e5e229f738"
+            "sourceSha256": "b0501055a6be6b319cfa67a52863bcde5991951a497a3ae2e955d5e4f24119d5"
           },
           {
             "id": "carbon",
@@ -1797,7 +1797,7 @@
             "korean": "밑창 안에 탄소 섬유판을 넣은 구성이에요.",
             "match": "carbon fiber plate",
             "source": "https://www.altrarunning.com/en-us/products/mens-vanish-carbon-3-al0a85sw?variant=51089484841127",
-            "sourceSha256": "a9687216aaacf98a7255b436137f6699e72681bc5ffc159bf03ee9e5e229f738"
+            "sourceSha256": "b0501055a6be6b319cfa67a52863bcde5991951a497a3ae2e955d5e4f24119d5"
           },
           {
             "id": "engineeredmesh",
@@ -1805,7 +1805,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "engineered mesh",
             "source": "https://www.altrarunning.com/en-us/products/mens-vanish-carbon-3-al0a85sw?variant=51089484841127",
-            "sourceSha256": "a9687216aaacf98a7255b436137f6699e72681bc5ffc159bf03ee9e5e229f738"
+            "sourceSha256": "b0501055a6be6b319cfa67a52863bcde5991951a497a3ae2e955d5e4f24119d5"
           }
         ]
       }
@@ -1930,15 +1930,15 @@
     {
       "id": "shoe-d2ec9fdb3b54",
       "identitySha256": "adcfb05b02c104476b89de7a5aa132b37573c3450b14221ddff3251f39e86701",
-      "publicEvidenceSha256": "baefaae4fc53a6237422450ff5550dc7ed66f71a7036a2b318c6b90473a028d4",
+      "publicEvidenceSha256": "82b44d0684d94acf90a474fb8bd644a45e4fc374c2fa3a01dafd2dcb8a947714",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-d2ec9fdb3b54",
         "sku": "AL:0A85UV:84D:070:M:1:",
         "brand": "Altra",
         "source": "https://www.altrarunning.com/en-us/products/mens-torin-st-al0a85uv?variant=50923180884135",
-        "sourceSha256": "6b144a636a3fe21222114dc3216d694781efaac54c4486496a17ac3c60c82e12",
-        "checkedAt": "2026-12-12T10:22:10.866Z",
+        "sourceSha256": "e8d448173d79c86ad873287c27d3a24c262c9eeab70e504269bdcd3c06abce91",
+        "checkedAt": "2026-12-19T13:37:50.179Z",
         "headline": "알트라 EGO 계열 폼을 쿠션에 사용했어요. 신발 겉감에 메시 소재를 사용했어요.",
         "supportingText": "",
         "features": [
@@ -1966,7 +1966,7 @@
             "korean": "알트라 EGO 계열 폼을 쿠션에 사용했어요.",
             "match": "Altra EGO",
             "source": "https://www.altrarunning.com/en-us/products/mens-torin-st-al0a85uv?variant=50923180884135",
-            "sourceSha256": "6b144a636a3fe21222114dc3216d694781efaac54c4486496a17ac3c60c82e12"
+            "sourceSha256": "e8d448173d79c86ad873287c27d3a24c262c9eeab70e504269bdcd3c06abce91"
           },
           {
             "id": "mesh",
@@ -1974,7 +1974,7 @@
             "korean": "신발 겉감에 메시 소재를 사용했어요.",
             "match": "breathable mesh",
             "source": "https://www.altrarunning.com/en-us/products/mens-torin-st-al0a85uv?variant=50923180884135",
-            "sourceSha256": "6b144a636a3fe21222114dc3216d694781efaac54c4486496a17ac3c60c82e12"
+            "sourceSha256": "e8d448173d79c86ad873287c27d3a24c262c9eeab70e504269bdcd3c06abce91"
           }
         ]
       }
@@ -3230,15 +3230,15 @@
     {
       "id": "shoe-768faf56a00c",
       "identitySha256": "7ed7431a035750c6a9757e73a8178e7fe64499456c302d3edd2a795a52182266",
-      "publicEvidenceSha256": "06c19f2d62fa54785872ae5ef1d21a814fda40ab699bb6b133eb47cc6542583f",
+      "publicEvidenceSha256": "026ccf11702219e66646855c93f10504e05fa9ec7ce51af0ac0d62ca678c9205",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-768faf56a00c",
         "sku": "4069157096096",
         "brand": "PUMA",
         "source": "https://us.puma.com/us/en/pd/voyage-nitro-4-terrains-mens-trail-running-shoes/311526?swatch=01",
-        "sourceSha256": "b1dd2e61d57f442ecedbb057bdbeb32cb2d2065fb8e82e8f7e9ca560ef6d2caf",
-        "checkedAt": "2026-12-12T10:21:56.146Z",
+        "sourceSha256": "bf6458d2c189aa14f8833c552fde54e4da4b859140364cb4454397bcb213b60e",
+        "checkedAt": "2026-12-19T13:37:36.072Z",
         "headline": "발밑 쿠션에 NITRO 폼을 사용했어요. 밑창 고무에 푸마그립을 사용했어요.",
         "supportingText": "",
         "features": [
@@ -3266,7 +3266,7 @@
             "korean": "발밑 쿠션에 NITRO 폼을 사용했어요.",
             "match": "NITROFOAM",
             "source": "https://us.puma.com/us/en/pd/voyage-nitro-4-terrains-mens-trail-running-shoes/311526?swatch=01",
-            "sourceSha256": "b1dd2e61d57f442ecedbb057bdbeb32cb2d2065fb8e82e8f7e9ca560ef6d2caf"
+            "sourceSha256": "bf6458d2c189aa14f8833c552fde54e4da4b859140364cb4454397bcb213b60e"
           },
           {
             "id": "pumagrip",
@@ -3274,7 +3274,7 @@
             "korean": "밑창 고무에 푸마그립을 사용했어요.",
             "match": "PUMAGRIP",
             "source": "https://us.puma.com/us/en/pd/voyage-nitro-4-terrains-mens-trail-running-shoes/311526?swatch=01",
-            "sourceSha256": "b1dd2e61d57f442ecedbb057bdbeb32cb2d2065fb8e82e8f7e9ca560ef6d2caf"
+            "sourceSha256": "bf6458d2c189aa14f8833c552fde54e4da4b859140364cb4454397bcb213b60e"
           }
         ]
       }
@@ -3282,15 +3282,15 @@
     {
       "id": "shoe-f0466d19d18a",
       "identitySha256": "d9e5524cd87da1b856676f0cc589fe96e5024d3f6d485ec61aa70eb591aebb6f",
-      "publicEvidenceSha256": "1b8fecadef20977946f456a364a1c4100086c1049599e111df7c0cf3d94a690a",
+      "publicEvidenceSha256": "9c64aa18c571067147fca597013c50329ebf758f5a2b917d6590a2c39da55fd1",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-f0466d19d18a",
         "sku": "4070033043998",
         "brand": "PUMA",
         "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-        "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b",
-        "checkedAt": "2026-12-19T06:57:23.336Z",
+        "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4",
+        "checkedAt": "2026-12-19T13:33:52.964Z",
         "headline": "발밑 쿠션에 NITRO 폼을 사용했어요. 밑창 안에 탄소 섬유판을 넣은 구성이에요.",
         "supportingText": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "features": [
@@ -3323,7 +3323,7 @@
             "korean": "발밑 쿠션에 NITRO 폼을 사용했어요.",
             "match": "NITROFOAM",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b"
+            "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4"
           },
           {
             "id": "carbon",
@@ -3331,7 +3331,7 @@
             "korean": "밑창 안에 탄소 섬유판을 넣은 구성이에요.",
             "match": "carbon composite PWRPLATE",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b"
+            "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4"
           },
           {
             "id": "engineeredmesh",
@@ -3339,7 +3339,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "engineered mesh",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b"
+            "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4"
           }
         ]
       }
@@ -3347,15 +3347,15 @@
     {
       "id": "shoe-5e2cb6814e73",
       "identitySha256": "97328b23a5de33af2052afb6f3a3ae6a6bede250f1ced731cb1040344665f751",
-      "publicEvidenceSha256": "28175abfd3eca1c918dfd1761accaab7ba104260d6e0be79fe160102858f6158",
+      "publicEvidenceSha256": "d1efd226d40011187f7103e0292cd85da91f809aef54f8ef436b8fe680b6893e",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-5e2cb6814e73",
         "sku": "4070033030059",
         "brand": "PUMA",
         "source": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
-        "sourceSha256": "4ace8668ff063b702aae5110cb7c786d9af3483e7531de60578df41d79feb59b",
-        "checkedAt": "2026-12-12T10:21:57.740Z",
+        "sourceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+        "checkedAt": "2026-12-19T13:37:38.109Z",
         "headline": "발밑 쿠션에 NITRO 폼을 사용했어요. 밑창 고무에 푸마그립을 사용했어요.",
         "supportingText": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "features": [
@@ -3388,7 +3388,7 @@
             "korean": "발밑 쿠션에 NITRO 폼을 사용했어요.",
             "match": "NITROFOAM",
             "source": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
-            "sourceSha256": "4ace8668ff063b702aae5110cb7c786d9af3483e7531de60578df41d79feb59b"
+            "sourceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a"
           },
           {
             "id": "pumagrip",
@@ -3396,7 +3396,7 @@
             "korean": "밑창 고무에 푸마그립을 사용했어요.",
             "match": "PUMAGRIP",
             "source": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
-            "sourceSha256": "4ace8668ff063b702aae5110cb7c786d9af3483e7531de60578df41d79feb59b"
+            "sourceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a"
           },
           {
             "id": "engineeredmesh",
@@ -3404,7 +3404,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "engineered mesh",
             "source": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
-            "sourceSha256": "4ace8668ff063b702aae5110cb7c786d9af3483e7531de60578df41d79feb59b"
+            "sourceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a"
           }
         ]
       }
@@ -4829,15 +4829,15 @@
     {
       "id": "shoe-95514d8a0a8c",
       "identitySha256": "d0e22508115e8ec44a3037b69e937f228c3df97390731a08979d1a1a36da963d",
-      "publicEvidenceSha256": "2feaa106f5aa5f4430a2932e339d19282a3b108371a8101ac55dd5b14f055e97",
+      "publicEvidenceSha256": "d12b871e32ae0f54c3bcab51313f23494dd0895852a117ac0a074a50c3ad40a8",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-95514d8a0a8c",
         "sku": "IU2827-001",
         "brand": "NIKE",
         "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EC%97%AC%EC%84%B1-%EC%8B%A0%EB%B0%9C-01E9TQhQ/IU2827-001",
-        "sourceSha256": "20c6d4476f2fdb90ff0396aee161a586e0520f60730e64a247138f7ec7e21f5b",
-        "checkedAt": "2026-12-12T10:22:04.781Z",
+        "sourceSha256": "fad431ccf736cfa516086b72b23fef6718846fe259194fddc853485ab6a7fef1",
+        "checkedAt": "2026-12-19T13:37:44.101Z",
         "headline": "줌X 폼을 넣은 쿠션 구성이에요. 공기주머니인 에어 줌을 쿠션에 더했어요.",
         "supportingText": "",
         "features": [
@@ -4865,7 +4865,7 @@
             "korean": "줌X 폼을 넣은 쿠션 구성이에요.",
             "match": "줌X",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EC%97%AC%EC%84%B1-%EC%8B%A0%EB%B0%9C-01E9TQhQ/IU2827-001",
-            "sourceSha256": "20c6d4476f2fdb90ff0396aee161a586e0520f60730e64a247138f7ec7e21f5b"
+            "sourceSha256": "fad431ccf736cfa516086b72b23fef6718846fe259194fddc853485ab6a7fef1"
           },
           {
             "id": "airzoom",
@@ -4873,7 +4873,7 @@
             "korean": "공기주머니인 에어 줌을 쿠션에 더했어요.",
             "match": "에어 줌",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EC%97%AC%EC%84%B1-%EC%8B%A0%EB%B0%9C-01E9TQhQ/IU2827-001",
-            "sourceSha256": "20c6d4476f2fdb90ff0396aee161a586e0520f60730e64a247138f7ec7e21f5b"
+            "sourceSha256": "fad431ccf736cfa516086b72b23fef6718846fe259194fddc853485ab6a7fef1"
           }
         ]
       }
@@ -4881,15 +4881,15 @@
     {
       "id": "shoe-7afadd9685ba",
       "identitySha256": "c243e20374f778028d23491b6668ec5118f69ce294f63053985890d6daab7cdb",
-      "publicEvidenceSha256": "4463ac127e609a676bb8a443d7cc987083d7d6e57ad29ded7b9ef9a8b1eb7aa1",
+      "publicEvidenceSha256": "d826808c3d428a1c778cf4d1c1c46e810a964d7fa256f594e00e903d9d42ca4d",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-7afadd9685ba",
         "sku": "IU2827-600",
         "brand": "NIKE",
         "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EC%97%AC%EC%84%B1-%EC%8B%A0%EB%B0%9C-01E9TQhQ/IU2827-600",
-        "sourceSha256": "ca820bf00f1672745998bce0721fe1410a39d4887065f36c377c3cc404875e28",
-        "checkedAt": "2026-12-12T10:22:05.664Z",
+        "sourceSha256": "d4e8411561b2d0b357dac85127e9c9871f7a48d896beff0679a21308d511e40b",
+        "checkedAt": "2026-12-19T13:37:44.804Z",
         "headline": "줌X 폼을 넣은 쿠션 구성이에요. 공기주머니인 에어 줌을 쿠션에 더했어요.",
         "supportingText": "",
         "features": [
@@ -4917,7 +4917,7 @@
             "korean": "줌X 폼을 넣은 쿠션 구성이에요.",
             "match": "줌X",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EC%97%AC%EC%84%B1-%EC%8B%A0%EB%B0%9C-01E9TQhQ/IU2827-600",
-            "sourceSha256": "ca820bf00f1672745998bce0721fe1410a39d4887065f36c377c3cc404875e28"
+            "sourceSha256": "d4e8411561b2d0b357dac85127e9c9871f7a48d896beff0679a21308d511e40b"
           },
           {
             "id": "airzoom",
@@ -4925,7 +4925,7 @@
             "korean": "공기주머니인 에어 줌을 쿠션에 더했어요.",
             "match": "에어 줌",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EC%97%AC%EC%84%B1-%EC%8B%A0%EB%B0%9C-01E9TQhQ/IU2827-600",
-            "sourceSha256": "ca820bf00f1672745998bce0721fe1410a39d4887065f36c377c3cc404875e28"
+            "sourceSha256": "d4e8411561b2d0b357dac85127e9c9871f7a48d896beff0679a21308d511e40b"
           }
         ]
       }
@@ -4933,15 +4933,15 @@
     {
       "id": "shoe-c4f886dfd6e1",
       "identitySha256": "620434c37da3abcea81f17f953bc17ddcf176b2e31ce6152ac3bf099c5b8dca8",
-      "publicEvidenceSha256": "03011516bd46af98433ba170dac9244ef6ed4deb64a2c2728da3d307e07d3f4d",
+      "publicEvidenceSha256": "5151fa379d39ad4cb8d2aa39ba5f741072b018387384aa9bd35c058feed1b2cf",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-c4f886dfd6e1",
         "sku": "IO9916-101",
         "brand": "NIKE",
         "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-m47MwihM/IO9916-101",
-        "sourceSha256": "b8f354c23481bc34bf8b5c218dc5a0ed6086b6a18deb1f850e829c1a5121987d",
-        "checkedAt": "2026-12-12T10:22:03.624Z",
+        "sourceSha256": "8a6ddf2668eb34ecccb859c75ed68df3ef9e06eb5a393a06f9e4edcaacbc2a0e",
+        "checkedAt": "2026-12-19T13:37:42.632Z",
         "headline": "줌X 폼을 넣은 쿠션 구성이에요. 부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "supportingText": "",
         "features": [
@@ -4969,7 +4969,7 @@
             "korean": "줌X 폼을 넣은 쿠션 구성이에요.",
             "match": "줌X",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-m47MwihM/IO9916-101",
-            "sourceSha256": "b8f354c23481bc34bf8b5c218dc5a0ed6086b6a18deb1f850e829c1a5121987d"
+            "sourceSha256": "8a6ddf2668eb34ecccb859c75ed68df3ef9e06eb5a393a06f9e4edcaacbc2a0e"
           },
           {
             "id": "engineeredmesh",
@@ -4977,7 +4977,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "엔지니어드 메쉬",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-m47MwihM/IO9916-101",
-            "sourceSha256": "b8f354c23481bc34bf8b5c218dc5a0ed6086b6a18deb1f850e829c1a5121987d"
+            "sourceSha256": "8a6ddf2668eb34ecccb859c75ed68df3ef9e06eb5a393a06f9e4edcaacbc2a0e"
           }
         ]
       }
@@ -5050,15 +5050,15 @@
     {
       "id": "shoe-0d23067d5918",
       "identitySha256": "4f4be28295aef062af9ba9bf1e77a7f4f3adf4aebb6c24227386ebcb5631b85a",
-      "publicEvidenceSha256": "125c044ac7e721d5c5ae1e62d86fa738ee21d4eaecefa50cfacb144fea4ffa2a",
+      "publicEvidenceSha256": "59d171cccaa6893924a3df4a8068fd46b73a0e0c7c0ba6a1ed4e0729cc008458",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-0d23067d5918",
         "sku": "HV8154-110",
         "brand": "NIKE",
         "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-m47MwihM/HV8154-110",
-        "sourceSha256": "01066cd730b48879f775324697a88d72c373ef8992fea88cba0227c79421a687",
-        "checkedAt": "2026-12-12T10:22:04.262Z",
+        "sourceSha256": "66684d395fdc5ea887cfcfa7fdca793c755c04b495311a39e131b3ea22dad30d",
+        "checkedAt": "2026-12-19T13:37:43.333Z",
         "headline": "줌X 폼을 넣은 쿠션 구성이에요. 부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "supportingText": "매일 반복하는 러닝 훈련용 모델이에요.",
         "features": [
@@ -5091,7 +5091,7 @@
             "korean": "줌X 폼을 넣은 쿠션 구성이에요.",
             "match": "줌X",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-m47MwihM/HV8154-110",
-            "sourceSha256": "01066cd730b48879f775324697a88d72c373ef8992fea88cba0227c79421a687"
+            "sourceSha256": "66684d395fdc5ea887cfcfa7fdca793c755c04b495311a39e131b3ea22dad30d"
           },
           {
             "id": "engineeredmesh",
@@ -5099,7 +5099,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "엔지니어드 메쉬",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-m47MwihM/HV8154-110",
-            "sourceSha256": "01066cd730b48879f775324697a88d72c373ef8992fea88cba0227c79421a687"
+            "sourceSha256": "66684d395fdc5ea887cfcfa7fdca793c755c04b495311a39e131b3ea22dad30d"
           },
           {
             "id": "dailyuse",
@@ -5107,7 +5107,7 @@
             "korean": "매일 반복하는 러닝 훈련용 모델이에요.",
             "match": "매일 러닝",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-m47MwihM/HV8154-110",
-            "sourceSha256": "01066cd730b48879f775324697a88d72c373ef8992fea88cba0227c79421a687"
+            "sourceSha256": "66684d395fdc5ea887cfcfa7fdca793c755c04b495311a39e131b3ea22dad30d"
           }
         ]
       }
@@ -5115,15 +5115,15 @@
     {
       "id": "shoe-95dccd06854e",
       "identitySha256": "806934653ce65836318c889ce57b6fab2711ccccd3b41e8297a3521b1c040995",
-      "publicEvidenceSha256": "b01a4319788c18981863480f6670a10c1b00e882b747263c01d01b17ef920a42",
+      "publicEvidenceSha256": "84065830719cdf7457313963e77f3c469be10924ff41788e10f7f77f8de76c28",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-95dccd06854e",
         "sku": "HM6804-004",
         "brand": "NIKE",
         "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/HM6804-004",
-        "sourceSha256": "a8484c7e951f93a95e2c44bd5cb65f85ad053be09c588faa460a83d6acd1f853",
-        "checkedAt": "2026-12-12T10:22:06.851Z",
+        "sourceSha256": "0948f2ad4ffa9204b183bc0e797c7909f60e38500734b980cc5d4672f7f8a0e9",
+        "checkedAt": "2026-12-19T13:37:46.007Z",
         "headline": "발밑 쿠션에 리액트X 폼을 사용했어요. 부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "supportingText": "매일 반복하는 러닝 훈련용 모델이에요.",
         "features": [
@@ -5156,7 +5156,7 @@
             "korean": "발밑 쿠션에 리액트X 폼을 사용했어요.",
             "match": "리액트X",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/HM6804-004",
-            "sourceSha256": "a8484c7e951f93a95e2c44bd5cb65f85ad053be09c588faa460a83d6acd1f853"
+            "sourceSha256": "0948f2ad4ffa9204b183bc0e797c7909f60e38500734b980cc5d4672f7f8a0e9"
           },
           {
             "id": "engineeredmesh",
@@ -5164,7 +5164,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "엔지니어드 메쉬",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/HM6804-004",
-            "sourceSha256": "a8484c7e951f93a95e2c44bd5cb65f85ad053be09c588faa460a83d6acd1f853"
+            "sourceSha256": "0948f2ad4ffa9204b183bc0e797c7909f60e38500734b980cc5d4672f7f8a0e9"
           },
           {
             "id": "dailyuse",
@@ -5172,7 +5172,7 @@
             "korean": "매일 반복하는 러닝 훈련용 모델이에요.",
             "match": "데일리 러닝",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/HM6804-004",
-            "sourceSha256": "a8484c7e951f93a95e2c44bd5cb65f85ad053be09c588faa460a83d6acd1f853"
+            "sourceSha256": "0948f2ad4ffa9204b183bc0e797c7909f60e38500734b980cc5d4672f7f8a0e9"
           }
         ]
       }
@@ -5180,15 +5180,15 @@
     {
       "id": "shoe-d68c4dd88599",
       "identitySha256": "019dd6e44ce12761bfd8bf80072287f525ac1d2ee5d209ed4ba7c1399e56c491",
-      "publicEvidenceSha256": "cc0a26317450159d88dcaab4c33ad90621c509f32331eea27af5d187c9ace846",
+      "publicEvidenceSha256": "c50f84d36253dcc245d2a922bccc57b8f147fd98088b767f00b274967e966605",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-d68c4dd88599",
         "sku": "HM6804-104",
         "brand": "NIKE",
         "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/HM6804-104",
-        "sourceSha256": "18c4625a1b1f67ad935fb7ee6b23144f29661bfc4f0b67ac4a97de84875065cf",
-        "checkedAt": "2026-12-12T10:22:15.843Z",
+        "sourceSha256": "fc23d327b06761941da18c4a4975acac97549ff0bc3f2b2860af45ad084f35b0",
+        "checkedAt": "2026-12-19T13:37:56.315Z",
         "headline": "발밑 쿠션에 리액트X 폼을 사용했어요. 부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "supportingText": "매일 반복하는 러닝 훈련용 모델이에요.",
         "features": [
@@ -5221,7 +5221,7 @@
             "korean": "발밑 쿠션에 리액트X 폼을 사용했어요.",
             "match": "리액트X",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/HM6804-104",
-            "sourceSha256": "18c4625a1b1f67ad935fb7ee6b23144f29661bfc4f0b67ac4a97de84875065cf"
+            "sourceSha256": "fc23d327b06761941da18c4a4975acac97549ff0bc3f2b2860af45ad084f35b0"
           },
           {
             "id": "engineeredmesh",
@@ -5229,7 +5229,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "엔지니어드 메쉬",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/HM6804-104",
-            "sourceSha256": "18c4625a1b1f67ad935fb7ee6b23144f29661bfc4f0b67ac4a97de84875065cf"
+            "sourceSha256": "fc23d327b06761941da18c4a4975acac97549ff0bc3f2b2860af45ad084f35b0"
           },
           {
             "id": "dailyuse",
@@ -5237,7 +5237,7 @@
             "korean": "매일 반복하는 러닝 훈련용 모델이에요.",
             "match": "데일리 러닝",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/HM6804-104",
-            "sourceSha256": "18c4625a1b1f67ad935fb7ee6b23144f29661bfc4f0b67ac4a97de84875065cf"
+            "sourceSha256": "fc23d327b06761941da18c4a4975acac97549ff0bc3f2b2860af45ad084f35b0"
           }
         ]
       }
@@ -5245,15 +5245,15 @@
     {
       "id": "shoe-c1dfde342c4c",
       "identitySha256": "f45574397ad4d48496c6b566ba9b3c6804d9e3eeebb8478c5be55721dbb8f111",
-      "publicEvidenceSha256": "7131bd2f96fc6f1f891b2ba8ce520b186d90f643f3ac8ef54d578cda0471aec9",
+      "publicEvidenceSha256": "4fe8b58c7bc36c739718033891b59830227bb4afc1f8652bd954499868d3f0dc",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-c1dfde342c4c",
         "sku": "IB1881-003",
         "brand": "NIKE",
         "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4-42-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-wsTF7yIV/IB1881-003",
-        "sourceSha256": "ac7e8152c3745be764aeab9b7e2364a5533159c286ab7161daa1e44829addc65",
-        "checkedAt": "2026-12-12T10:22:13.833Z",
+        "sourceSha256": "6abf3e4ac087e85abd329c8cb24bdb4e492f869f517c4cbdb7b9044e02699386",
+        "checkedAt": "2026-12-19T13:37:53.894Z",
         "headline": "발밑 쿠션에 리액트X 폼을 사용했어요. 공기주머니인 에어 줌을 쿠션에 더했어요.",
         "supportingText": "신발 겉감에 메시 소재를 사용했어요.",
         "features": [
@@ -5286,7 +5286,7 @@
             "korean": "발밑 쿠션에 리액트X 폼을 사용했어요.",
             "match": "리액트X",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4-42-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-wsTF7yIV/IB1881-003",
-            "sourceSha256": "ac7e8152c3745be764aeab9b7e2364a5533159c286ab7161daa1e44829addc65"
+            "sourceSha256": "6abf3e4ac087e85abd329c8cb24bdb4e492f869f517c4cbdb7b9044e02699386"
           },
           {
             "id": "airzoom",
@@ -5294,7 +5294,7 @@
             "korean": "공기주머니인 에어 줌을 쿠션에 더했어요.",
             "match": "에어 줌",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4-42-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-wsTF7yIV/IB1881-003",
-            "sourceSha256": "ac7e8152c3745be764aeab9b7e2364a5533159c286ab7161daa1e44829addc65"
+            "sourceSha256": "6abf3e4ac087e85abd329c8cb24bdb4e492f869f517c4cbdb7b9044e02699386"
           },
           {
             "id": "mesh",
@@ -5302,7 +5302,7 @@
             "korean": "신발 겉감에 메시 소재를 사용했어요.",
             "match": "통기성이 뛰어난 경량 메쉬",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4-42-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-wsTF7yIV/IB1881-003",
-            "sourceSha256": "ac7e8152c3745be764aeab9b7e2364a5533159c286ab7161daa1e44829addc65"
+            "sourceSha256": "6abf3e4ac087e85abd329c8cb24bdb4e492f869f517c4cbdb7b9044e02699386"
           }
         ]
       }
@@ -5310,15 +5310,15 @@
     {
       "id": "shoe-0d885e3f36b4",
       "identitySha256": "3f04e067e342b45a9154ccb729e75a5eb2358d320bffbbc932f20cc7ef53784c",
-      "publicEvidenceSha256": "b45c594a0a36c3f69b8c4daccc4105601bd4504972deec5761cecd2cab535e45",
+      "publicEvidenceSha256": "a1970ebd035bae11803d8eaf55a68d7c395f2f3e96d6ea087c73839037010c5e",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-0d885e3f36b4",
         "sku": "IB1881-001",
         "brand": "NIKE",
         "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4-42-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-wsTF7yIV/IB1881-001",
-        "sourceSha256": "dcf26a3c586e4ce31ba6cada88bb6ccb87b6c1c313648f1727ba6102273e430f",
-        "checkedAt": "2026-12-12T10:22:14.288Z",
+        "sourceSha256": "7692cc85655ed9976c059c57592eb689830f636846f4dddc57e04d398647ef74",
+        "checkedAt": "2026-12-19T13:37:54.576Z",
         "headline": "발밑 쿠션에 리액트X 폼을 사용했어요. 공기주머니인 에어 줌을 쿠션에 더했어요.",
         "supportingText": "신발 겉감에 메시 소재를 사용했어요.",
         "features": [
@@ -5351,7 +5351,7 @@
             "korean": "발밑 쿠션에 리액트X 폼을 사용했어요.",
             "match": "리액트X",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4-42-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-wsTF7yIV/IB1881-001",
-            "sourceSha256": "dcf26a3c586e4ce31ba6cada88bb6ccb87b6c1c313648f1727ba6102273e430f"
+            "sourceSha256": "7692cc85655ed9976c059c57592eb689830f636846f4dddc57e04d398647ef74"
           },
           {
             "id": "airzoom",
@@ -5359,7 +5359,7 @@
             "korean": "공기주머니인 에어 줌을 쿠션에 더했어요.",
             "match": "에어 줌",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4-42-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-wsTF7yIV/IB1881-001",
-            "sourceSha256": "dcf26a3c586e4ce31ba6cada88bb6ccb87b6c1c313648f1727ba6102273e430f"
+            "sourceSha256": "7692cc85655ed9976c059c57592eb689830f636846f4dddc57e04d398647ef74"
           },
           {
             "id": "mesh",
@@ -5367,7 +5367,7 @@
             "korean": "신발 겉감에 메시 소재를 사용했어요.",
             "match": "통기성이 뛰어난 경량 메쉬",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4-42-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-wsTF7yIV/IB1881-001",
-            "sourceSha256": "dcf26a3c586e4ce31ba6cada88bb6ccb87b6c1c313648f1727ba6102273e430f"
+            "sourceSha256": "7692cc85655ed9976c059c57592eb689830f636846f4dddc57e04d398647ef74"
           }
         ]
       }
@@ -5375,15 +5375,15 @@
     {
       "id": "shoe-74d8253bc8ec",
       "identitySha256": "2a6b376864ffa1459f2aaf13685ac107ea5fdaa8c2bca05e92bd596753647a5c",
-      "publicEvidenceSha256": "e8d02afa71948fb058a0f36de9c31f271dead45901fd9e20442a002ccdbdd80d",
+      "publicEvidenceSha256": "92cdb72608b874270ae1c1c170fdb411496b788b67f9787f1bfd28de8837e9eb",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-74d8253bc8ec",
         "sku": "IQ0468-001",
         "brand": "NIKE",
         "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/IQ0468-001",
-        "sourceSha256": "e767d3792d377a9e6313205814f53af415d9a34922f88e1eda66ba1f0a15a8c3",
-        "checkedAt": "2026-12-12T10:22:15.002Z",
+        "sourceSha256": "7f7b21621e666568d4030cf6d7947e65618a7bfef5ea37390ba43842f6afb756",
+        "checkedAt": "2026-12-19T13:37:55.962Z",
         "headline": "발밑 쿠션에 리액트X 폼을 사용했어요. 부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "supportingText": "매일 반복하는 러닝 훈련용 모델이에요.",
         "features": [
@@ -5416,7 +5416,7 @@
             "korean": "발밑 쿠션에 리액트X 폼을 사용했어요.",
             "match": "리액트X",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/IQ0468-001",
-            "sourceSha256": "e767d3792d377a9e6313205814f53af415d9a34922f88e1eda66ba1f0a15a8c3"
+            "sourceSha256": "7f7b21621e666568d4030cf6d7947e65618a7bfef5ea37390ba43842f6afb756"
           },
           {
             "id": "engineeredmesh",
@@ -5424,7 +5424,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "엔지니어드 메쉬",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/IQ0468-001",
-            "sourceSha256": "e767d3792d377a9e6313205814f53af415d9a34922f88e1eda66ba1f0a15a8c3"
+            "sourceSha256": "7f7b21621e666568d4030cf6d7947e65618a7bfef5ea37390ba43842f6afb756"
           },
           {
             "id": "dailyuse",
@@ -5432,7 +5432,7 @@
             "korean": "매일 반복하는 러닝 훈련용 모델이에요.",
             "match": "데일리 러닝",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/IQ0468-001",
-            "sourceSha256": "e767d3792d377a9e6313205814f53af415d9a34922f88e1eda66ba1f0a15a8c3"
+            "sourceSha256": "7f7b21621e666568d4030cf6d7947e65618a7bfef5ea37390ba43842f6afb756"
           }
         ]
       }
@@ -5739,15 +5739,15 @@
     {
       "id": "shoe-0ab793dd88ce",
       "identitySha256": "d0176c67eaeb84c56be45b7f370a862db916113c6a94694e172293bfb7b9c823",
-      "publicEvidenceSha256": "0d97a1ffdcfca678e880052e38c9dc3ac9d982e18d373dad4a879ebada67e0c0",
+      "publicEvidenceSha256": "bad9568e5d95f110f1953ff82e47b5eb9df888dff468e445b31a342a06b1db85",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-0ab793dd88ce",
         "sku": "HF5668-601",
         "brand": "NIKE",
         "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-acg-%EC%9A%B8%ED%8A%B8%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%9D%B4-%ED%8A%B8%EB%A0%88%EC%9D%BC-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-RxqUulb3/HF5668-601",
-        "sourceSha256": "9122ce9321d3d0997654491f397b562e832563f8bcb892f0c933c5584d548f0b",
-        "checkedAt": "2026-12-12T10:21:59.493Z",
+        "sourceSha256": "0810279179286159632359924231328762b446fa7b4e37e79dc399657dd0d79d",
+        "checkedAt": "2026-12-19T13:37:39.128Z",
         "headline": "줌X 폼을 넣은 쿠션 구성이에요. 밑창 안에 탄소 섬유판을 넣은 구성이에요.",
         "supportingText": "지면을 붙잡는 밑창에 비브람 메가그립 고무를 사용했어요.",
         "features": [
@@ -5780,7 +5780,7 @@
             "korean": "줌X 폼을 넣은 쿠션 구성이에요.",
             "match": "줌X",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-acg-%EC%9A%B8%ED%8A%B8%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%9D%B4-%ED%8A%B8%EB%A0%88%EC%9D%BC-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-RxqUulb3/HF5668-601",
-            "sourceSha256": "9122ce9321d3d0997654491f397b562e832563f8bcb892f0c933c5584d548f0b"
+            "sourceSha256": "0810279179286159632359924231328762b446fa7b4e37e79dc399657dd0d79d"
           },
           {
             "id": "carbon",
@@ -5788,7 +5788,7 @@
             "korean": "밑창 안에 탄소 섬유판을 넣은 구성이에요.",
             "match": "카본 플레이트",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-acg-%EC%9A%B8%ED%8A%B8%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%9D%B4-%ED%8A%B8%EB%A0%88%EC%9D%BC-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-RxqUulb3/HF5668-601",
-            "sourceSha256": "9122ce9321d3d0997654491f397b562e832563f8bcb892f0c933c5584d548f0b"
+            "sourceSha256": "0810279179286159632359924231328762b446fa7b4e37e79dc399657dd0d79d"
           },
           {
             "id": "vibrammegagrip",
@@ -5796,7 +5796,7 @@
             "korean": "지면을 붙잡는 밑창에 비브람 메가그립 고무를 사용했어요.",
             "match": "Vibram® 메가그립",
             "source": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-acg-%EC%9A%B8%ED%8A%B8%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%9D%B4-%ED%8A%B8%EB%A0%88%EC%9D%BC-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-RxqUulb3/HF5668-601",
-            "sourceSha256": "9122ce9321d3d0997654491f397b562e832563f8bcb892f0c933c5584d548f0b"
+            "sourceSha256": "0810279179286159632359924231328762b446fa7b4e37e79dc399657dd0d79d"
           }
         ]
       }
@@ -31713,15 +31713,15 @@
     {
       "id": "shoe-864696ab962d",
       "identitySha256": "648de1fd918a43654f5e8c84ec694dce789b2fd9df87411cb5bacc9f4a8cd635",
-      "publicEvidenceSha256": "765a17931e352bdc070bb5e12134e77ffb06480661e6351499e86297738bfb8e",
+      "publicEvidenceSha256": "f6d65f7c776c4bed0f556e673a4ad962081a8bb8c16b254f0397fe6fecfad873",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-864696ab962d",
         "sku": null,
         "brand": "PUMA",
         "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-        "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b",
-        "checkedAt": "2026-12-19T06:57:23.336Z",
+        "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4",
+        "checkedAt": "2026-12-19T13:33:52.964Z",
         "headline": "발밑 쿠션에 NITRO 폼을 사용했어요. 밑창 안에 탄소 섬유판을 넣은 구성이에요.",
         "supportingText": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "features": [
@@ -31754,7 +31754,7 @@
             "korean": "발밑 쿠션에 NITRO 폼을 사용했어요.",
             "match": "NITROFOAM",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b"
+            "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4"
           },
           {
             "id": "carbon",
@@ -31762,7 +31762,7 @@
             "korean": "밑창 안에 탄소 섬유판을 넣은 구성이에요.",
             "match": "carbon composite PWRPLATE",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b"
+            "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4"
           },
           {
             "id": "engineeredmesh",
@@ -31770,7 +31770,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "engineered mesh",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b"
+            "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4"
           }
         ]
       }
@@ -33403,15 +33403,15 @@
     {
       "id": "shoe-95fffaa9d4b9",
       "identitySha256": "229ab1130e9595d37dce7e099786c948a63fc7bd422f092bec3b24e625c61049",
-      "publicEvidenceSha256": "016a3d192c56ce3f6ee6d33ee8bdaa99cb333201a7b0da2405ab75e4fc7b7219",
+      "publicEvidenceSha256": "dbdb5088fd0737ec81c134f08a8e9ec306214ac081384c1aba5cd3163a692cb5",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-95fffaa9d4b9",
         "sku": null,
         "brand": "PUMA",
         "source": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
-        "sourceSha256": "4ace8668ff063b702aae5110cb7c786d9af3483e7531de60578df41d79feb59b",
-        "checkedAt": "2026-12-12T10:21:57.740Z",
+        "sourceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+        "checkedAt": "2026-12-19T13:37:38.109Z",
         "headline": "발밑 쿠션에 NITRO 폼을 사용했어요. 밑창 고무에 푸마그립을 사용했어요.",
         "supportingText": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "features": [
@@ -33444,7 +33444,7 @@
             "korean": "발밑 쿠션에 NITRO 폼을 사용했어요.",
             "match": "NITROFOAM",
             "source": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
-            "sourceSha256": "4ace8668ff063b702aae5110cb7c786d9af3483e7531de60578df41d79feb59b"
+            "sourceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a"
           },
           {
             "id": "pumagrip",
@@ -33452,7 +33452,7 @@
             "korean": "밑창 고무에 푸마그립을 사용했어요.",
             "match": "PUMAGRIP",
             "source": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
-            "sourceSha256": "4ace8668ff063b702aae5110cb7c786d9af3483e7531de60578df41d79feb59b"
+            "sourceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a"
           },
           {
             "id": "engineeredmesh",
@@ -33460,7 +33460,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "engineered mesh",
             "source": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
-            "sourceSha256": "4ace8668ff063b702aae5110cb7c786d9af3483e7531de60578df41d79feb59b"
+            "sourceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a"
           }
         ]
       }
@@ -44232,15 +44232,15 @@
     {
       "id": "shoe-235999da370b",
       "identitySha256": "98b7c014d0a1a7e0a1f7cda17d6d4f8bef1dcacf30b557b45338a0fe4fc679e8",
-      "publicEvidenceSha256": "43db5d337771238eff9dff1adc27133b3458a5df979d517789b28d7b621cc2dc",
+      "publicEvidenceSha256": "4b5bc8ec155ecb90f760a6baea78c7f5db429edd7406bcbc4a0f8e64042e9c5a",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-235999da370b",
         "sku": "4070033044032",
         "brand": "PUMA",
         "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-        "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b",
-        "checkedAt": "2026-12-19T06:57:23.336Z",
+        "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4",
+        "checkedAt": "2026-12-19T13:33:52.964Z",
         "headline": "발밑 쿠션에 NITRO 폼을 사용했어요. 밑창 안에 탄소 섬유판을 넣은 구성이에요.",
         "supportingText": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "features": [
@@ -44273,7 +44273,7 @@
             "korean": "발밑 쿠션에 NITRO 폼을 사용했어요.",
             "match": "NITROFOAM",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b"
+            "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4"
           },
           {
             "id": "carbon",
@@ -44281,7 +44281,7 @@
             "korean": "밑창 안에 탄소 섬유판을 넣은 구성이에요.",
             "match": "carbon composite PWRPLATE",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b"
+            "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4"
           },
           {
             "id": "engineeredmesh",
@@ -44289,7 +44289,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "engineered mesh",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b"
+            "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4"
           }
         ]
       }
@@ -46247,15 +46247,15 @@
     {
       "id": "shoe-e94e6d421a22",
       "identitySha256": "2901c40022f48bb84a1a5c8df1f14358a0d43f835cac92049451c76a70bd0ef5",
-      "publicEvidenceSha256": "2e55c363fdaf8dc9cd00157fe7070dcf57480989aafb4d2d7d13cfd918b1d729",
+      "publicEvidenceSha256": "5927347a94f2968224e60a90e3ce63284c8cd9cc1242f61f35702ac61cfcd045",
       "decisionEvidence": {
         "schemaVersion": 1,
         "productId": "shoe-e94e6d421a22",
         "sku": "4070033044001",
         "brand": "PUMA",
         "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-        "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b",
-        "checkedAt": "2026-12-19T06:57:23.336Z",
+        "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4",
+        "checkedAt": "2026-12-19T13:33:52.964Z",
         "headline": "발밑 쿠션에 NITRO 폼을 사용했어요. 밑창 안에 탄소 섬유판을 넣은 구성이에요.",
         "supportingText": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
         "features": [
@@ -46288,7 +46288,7 @@
             "korean": "발밑 쿠션에 NITRO 폼을 사용했어요.",
             "match": "NITROFOAM",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b"
+            "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4"
           },
           {
             "id": "carbon",
@@ -46296,7 +46296,7 @@
             "korean": "밑창 안에 탄소 섬유판을 넣은 구성이에요.",
             "match": "carbon composite PWRPLATE",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b"
+            "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4"
           },
           {
             "id": "engineeredmesh",
@@ -46304,7 +46304,7 @@
             "korean": "부위별 짜임을 조절한 메시 겉감을 사용했어요.",
             "match": "engineered mesh",
             "source": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-            "sourceSha256": "8599eac3147389b104d0444cbcc55e08d07cbeacdeca91afb5c3fa134f94361b"
+            "sourceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4"
           }
         ]
       }
@@ -47088,8 +47088,8 @@
       "productSource": "https://www.altrarunning.com/en-us/products/mens-experience-wild-3-gtx-al0a85se?variant=51414816719015",
       "imageSource": "https://www.altrarunning.com/cdn/shop/files/AL0A85SE73Q-HERO.png?v=1790272724&width=1200",
       "sourceUrl": "https://www.altrarunning.com/en-us/products/mens-experience-wild-3-gtx-al0a85se",
-      "identityEvidenceSha256": "60c609a6f168f824cfe0cf8bef80ec1a6826cc562c25d47c79e78eeced2d0f39",
-      "checkedAt": "2026-12-12T10:22:02.949Z"
+      "identityEvidenceSha256": "44849c7aeec446d5736c3e959cb79c29528e9bc5478a7fa9444749ce7940720a",
+      "checkedAt": "2026-12-19T13:37:42.249Z"
     },
     {
       "id": "nike-swooshfly-announced",
@@ -47101,8 +47101,8 @@
       "productSource": "https://about.nike.com/en/newsroom/releases/nike-swooshfly-makes-race-day-feel-more-possible",
       "imageSource": "https://nmp.about.nike.com/about/prod/eddc157e-0aec-42be-8dca-64bb7a6bd83e/swooshfly-1.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzJ9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=494caa351154ec3a27db4168371503a8f2be18551ea25122edca43068e50ccd7",
       "sourceUrl": "https://about.nike.com/en/newsroom/releases/nike-swooshfly-makes-race-day-feel-more-possible",
-      "identityEvidenceSha256": "98c12171290a61c96a3d9f9e47d43cb7e79d6dcd321d4b461ec40c890db35bc2",
-      "checkedAt": "2026-12-19T06:57:26.638Z"
+      "identityEvidenceSha256": "beff560d55f95ccfa8d81193072a5be1f1e2110db65f44b18f60ba723d3329c3",
+      "checkedAt": "2026-12-19T13:35:49.992Z"
     },
     {
       "id": "shoe-1f283e1d4c33",
@@ -47140,8 +47140,8 @@
       "productSource": "https://www.nike.com/kr/t/acg-%EC%A0%9C%EA%B0%80%EB%A7%88-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EC%97%AC%EC%84%B1-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D%ED%99%94-brBlZXrH/HV8115-500",
       "imageSource": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b519ea32-1cca-4442-9ed9-fea0e56a6441/W+NIKE+ACG+ZEGAMA+TRAIL.png",
       "sourceUrl": "https://www.nike.com/kr/t/acg-%EC%A0%9C%EA%B0%80%EB%A7%88-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EC%97%AC%EC%84%B1-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D%ED%99%94-brBlZXrH/HV8115-500",
-      "identityEvidenceSha256": "5f9e035138a08c70537f8737766aad207a34e3612baa0e935123868a989cc59c",
-      "checkedAt": "2026-12-12T10:21:59.948Z"
+      "identityEvidenceSha256": "fadd0dc073fa7421dca896801ccfaf88bd4938a50ab5e4eb0108b4853a2a9a43",
+      "checkedAt": "2026-12-19T13:37:40.121Z"
     },
     {
       "id": "shoe-8cd3d1ba9dc0",
@@ -47205,8 +47205,8 @@
       "productSource": "https://www.saucony.co.kr/product/detail.html?product_no=570",
       "imageSource": "https://ecimg.cafe24img.com/pg2062b97563073024/sauconykorea/web/product/big/20260826/20d2dff5762c5048d1728632eb013208.jpg",
       "sourceUrl": "https://www.saucony.co.kr/product/detail.html?product_no=570",
-      "identityEvidenceSha256": "8a807e78a31b9e3fb4637b65de45e0ea08d829781ae2ea6a1f413d374a9de2b9",
-      "checkedAt": "2026-12-18T23:03:52.349Z"
+      "identityEvidenceSha256": "ad13016af41fbe43cb5ad3e16f8c39a3d22b34b7a084953c789df913fbaaa1d4",
+      "checkedAt": "2026-12-19T13:33:50.842Z"
     },
     {
       "id": "shoe-2612df1800f4",
@@ -52171,8 +52171,8 @@
       "productSource": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/HM6804-004",
       "imageSource": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/597ae1d8-e4cc-4c27-8ae3-cce03b69b288/W+NIKE+VOMERO+18.png",
       "sourceUrl": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/HM6804-004",
-      "identityEvidenceSha256": "a8484c7e951f93a95e2c44bd5cb65f85ad053be09c588faa460a83d6acd1f853",
-      "checkedAt": "2026-12-12T10:22:06.851Z"
+      "identityEvidenceSha256": "0948f2ad4ffa9204b183bc0e797c7909f60e38500734b980cc5d4672f7f8a0e9",
+      "checkedAt": "2026-12-19T13:37:46.007Z"
     },
     {
       "id": "nike-vomero18",
@@ -52288,8 +52288,8 @@
       "productSource": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EC%97%AC%EC%84%B1-%EC%8B%A0%EB%B0%9C-01E9TQhQ/IU2827-001",
       "imageSource": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/3e2c16ec-412f-424a-bf2b-3369f57713cd/W+NIKE+VOMERO+PREMIUM+QS.png",
       "sourceUrl": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EC%97%AC%EC%84%B1-%EC%8B%A0%EB%B0%9C-01E9TQhQ/IU2827-001",
-      "identityEvidenceSha256": "20c6d4476f2fdb90ff0396aee161a586e0520f60730e64a247138f7ec7e21f5b",
-      "checkedAt": "2026-12-12T10:22:04.781Z"
+      "identityEvidenceSha256": "fad431ccf736cfa516086b72b23fef6718846fe259194fddc853485ab6a7fef1",
+      "checkedAt": "2026-12-19T13:37:44.101Z"
     },
     {
       "id": "shoe-11d87a800ee4",
@@ -52327,8 +52327,8 @@
       "productSource": "https://emea.mizuno.com/eu/en/mizuno-neo-zen-2/J1GD268674.html",
       "imageSource": "https://emea.mizuno.com/dw/image/v2/BDBS_PRD/on/demandware.static/-/Sites-masterCatalog_Mizuno/default/dwe72a1acb/AW26/Footwear/SH_J1GD268674_00.png?sw=950&sh=950",
       "sourceUrl": "https://emea.mizuno.com/eu/en/mizuno-neo-zen-2/J1GD268674.html",
-      "identityEvidenceSha256": "44118e8ffe2e038b127463ca5b1ae1eccc7505c842a504c91e45aa77d4516d78",
-      "checkedAt": "2026-12-18T07:11:17.057Z"
+      "identityEvidenceSha256": "181e0760971188c49e45a85ab3f967b07273eb97e8789cab1768c96698fb6cf0",
+      "checkedAt": "2026-12-19T13:35:47.163Z"
     },
     {
       "id": "shoe-51abe7851135",
@@ -52418,8 +52418,8 @@
       "productSource": "https://www.saucony.co.kr/product/detail.html?product_no=569",
       "imageSource": "https://ecimg.cafe24img.com/pg2062b97563073024/sauconykorea/web/product/big/20260826/2a48e4839139981da2efdd1b329a3eca.jpg",
       "sourceUrl": "https://www.saucony.co.kr/product/detail.html?product_no=569",
-      "identityEvidenceSha256": "662115d4c9cbb6f5768903a71393631d42f3f6e80060bf45cfc9f9f64a3cd35c",
-      "checkedAt": "2026-12-18T23:04:16.677Z"
+      "identityEvidenceSha256": "e3422f8a172757350c0755ffc32a697cc6881c6fff723ef28bc126cfffd50a51",
+      "checkedAt": "2026-12-19T13:34:56.785Z"
     },
     {
       "id": "shoe-f73b345303f9",
@@ -52457,8 +52457,8 @@
       "productSource": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/HM6804-104",
       "imageSource": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d0fed865-53b4-4f41-9e81-82c1e98b7093/W+NIKE+VOMERO+18.png",
       "sourceUrl": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/HM6804-104",
-      "identityEvidenceSha256": "18c4625a1b1f67ad935fb7ee6b23144f29661bfc4f0b67ac4a97de84875065cf",
-      "checkedAt": "2026-12-12T10:22:15.843Z"
+      "identityEvidenceSha256": "fc23d327b06761941da18c4a4975acac97549ff0bc3f2b2860af45ad084f35b0",
+      "checkedAt": "2026-12-19T13:37:56.315Z"
     },
     {
       "id": "nike-alphafly4-announced",
@@ -52470,8 +52470,8 @@
       "productSource": "https://about.nike.com/en/newsroom/releases/nike-alphafly-4-helps-more-runners-go-the-distance-with-speed-and-confidence",
       "imageSource": "https://nmp.about.nike.com/about/prod/c9986c86-7bae-4c2c-b88d-3cef71db275a/nike-alphafly-4-womens-hero.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzN9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=83d95ecd3ecce76537e0e8a401732e602c8e39ebfb3badb641aebb9ae11bb2b4",
       "sourceUrl": "https://about.nike.com/en/newsroom/releases/nike-alphafly-4-helps-more-runners-go-the-distance-with-speed-and-confidence",
-      "identityEvidenceSha256": "20f8a0a808b03ceebd1706fdc8a107f87efdb0e4aa7330bb67b074708dc06b54",
-      "checkedAt": "2026-12-18T23:04:53.755Z"
+      "identityEvidenceSha256": "45ebba911a7371dad9453f77d03695a459b4c28ec6f4e57a913ff8d4942dbeb4",
+      "checkedAt": "2026-12-19T13:34:14.108Z"
     },
     {
       "id": "shoe-5f45a967400b",
@@ -52509,8 +52509,8 @@
       "productSource": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EC%97%AC%EC%84%B1-%EC%8B%A0%EB%B0%9C-01E9TQhQ/IU2827-600",
       "imageSource": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c125e80f-1310-476e-90b3-c02ca6bdf02b/W+NIKE+VOMERO+PREMIUM+QS.png",
       "sourceUrl": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EC%97%AC%EC%84%B1-%EC%8B%A0%EB%B0%9C-01E9TQhQ/IU2827-600",
-      "identityEvidenceSha256": "ca820bf00f1672745998bce0721fe1410a39d4887065f36c377c3cc404875e28",
-      "checkedAt": "2026-12-12T10:22:05.664Z"
+      "identityEvidenceSha256": "d4e8411561b2d0b357dac85127e9c9871f7a48d896beff0679a21308d511e40b",
+      "checkedAt": "2026-12-19T13:37:44.804Z"
     },
     {
       "id": "shoe-43b177729828",
@@ -52548,8 +52548,8 @@
       "productSource": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-acg-%EC%9A%B8%ED%8A%B8%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%9D%B4-%ED%8A%B8%EB%A0%88%EC%9D%BC-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-RxqUulb3/HF5668-601",
       "imageSource": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/3d053046-1b6b-4694-9e5c-107e824c97ef/NIKE+ACG+ULTRAFLY+TRAIL.png",
       "sourceUrl": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-acg-%EC%9A%B8%ED%8A%B8%EB%9D%BC%ED%94%8C%EB%9D%BC%EC%9D%B4-%ED%8A%B8%EB%A0%88%EC%9D%BC-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%A0%88%EC%9D%B4%EC%8B%B1%ED%99%94-RxqUulb3/HF5668-601",
-      "identityEvidenceSha256": "9122ce9321d3d0997654491f397b562e832563f8bcb892f0c933c5584d548f0b",
-      "checkedAt": "2026-12-12T10:21:59.493Z"
+      "identityEvidenceSha256": "0810279179286159632359924231328762b446fa7b4e37e79dc399657dd0d79d",
+      "checkedAt": "2026-12-19T13:37:39.128Z"
     },
     {
       "id": "shoe-8e5d5e0b4841",
@@ -52613,8 +52613,8 @@
       "productSource": "https://www.altrarunning.com/en-us/products/mens-vanish-tempo-2-al0a85p1?variant=51099223883943",
       "imageSource": "https://www.altrarunning.com/cdn/shop/files/AL0A85P153H-HERO.png?v=1790608389&width=1200",
       "sourceUrl": "https://www.altrarunning.com/en-us/products/mens-vanish-tempo-2-al0a85p1",
-      "identityEvidenceSha256": "f1dbd6c920e277f47c5e182dca4b9e9b7d9584f1e8c1a6980bc881b437c6cf24",
-      "checkedAt": "2026-12-12T10:22:01.311Z"
+      "identityEvidenceSha256": "ddc46ba75c342fc6bb91b3fe62f98fdc01944d1694498248b2e5d6f4f2e98906",
+      "checkedAt": "2026-12-19T13:37:41.510Z"
     },
     {
       "id": "shoe-fdf77d9cae95",
@@ -52626,8 +52626,8 @@
       "productSource": "https://www.altrarunning.com/en-us/products/mens-vanish-carbon-3-al0a85sw?variant=51089484841127",
       "imageSource": "https://www.altrarunning.com/cdn/shop/files/AL0A85SW57V-HERO.png?v=1786717978&width=1200",
       "sourceUrl": "https://www.altrarunning.com/en-us/products/mens-vanish-carbon-3-al0a85sw",
-      "identityEvidenceSha256": "a9687216aaacf98a7255b436137f6699e72681bc5ffc159bf03ee9e5e229f738",
-      "checkedAt": "2026-12-12T10:22:06.261Z"
+      "identityEvidenceSha256": "b0501055a6be6b319cfa67a52863bcde5991951a497a3ae2e955d5e4f24119d5",
+      "checkedAt": "2026-12-19T13:37:45.559Z"
     },
     {
       "id": "shoe-b28c8df7f985",
@@ -52704,8 +52704,8 @@
       "productSource": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312123/19/sv01/fnd/PNA/fmt/png/Deviate-NITRO%E2%84%A2-4-Men's-Road-Running-Shoes",
       "sourceUrl": "https://us.puma.com/us/en/pd/deviate-nitro-4-mens-road-running-shoes/312123?swatch=19",
-      "identityEvidenceSha256": "7fad9d33169c85f2f46c20f268303becbc66258c65aa8708530ceeb152e936e7",
-      "checkedAt": "2026-10-31T22:48:37.157Z"
+      "identityEvidenceSha256": "2de1fdf4b705faaa9df9c892e3ee143e22aa13f4b90c968eb333daf0e6a4a3f4",
+      "checkedAt": "2026-12-19T13:33:52.964Z"
     },
     {
       "id": "shoe-1d022852de62",
@@ -53029,8 +53029,8 @@
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/20/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
       "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
-      "identityEvidenceSha256": "4ace8668ff063b702aae5110cb7c786d9af3483e7531de60578df41d79feb59b",
-      "checkedAt": "2026-12-12T10:21:57.740Z"
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-602d720b34d8",
@@ -53041,9 +53041,9 @@
       "color": "PUMA Black-PUMA White",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=01",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/01/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-6fffe347272d",
@@ -53054,9 +53054,9 @@
       "color": "PUMA White-Silver Mist",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=02",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/02/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-87015c8a3a0f",
@@ -53067,9 +53067,9 @@
       "color": "Apple Spritz-Lux Lime",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=03",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/03/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-704ee21c4560",
@@ -53080,9 +53080,9 @@
       "color": "Vibrant Silver-Lux Lime",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=04",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/04/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-e3cfbeed9f26",
@@ -53093,9 +53093,9 @@
       "color": "Fresh Water-Emerald Ice",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=06",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/06/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-198f1cfa355e",
@@ -53106,9 +53106,9 @@
       "color": "Warm White-PUMA Black",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/07/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-2c72fe4d8e21",
@@ -53119,9 +53119,9 @@
       "color": "PUMA White-Glowing Red-Sun Stream",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=08",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/08/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-1de10fe96226",
@@ -53132,9 +53132,9 @@
       "color": "PUMA Black-Shadow Gray",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=09",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/09/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-d24732098b8c",
@@ -53145,9 +53145,9 @@
       "color": "New Navy-Blue Jewel",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=11",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/11/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-ab30f04050db",
@@ -53158,9 +53158,9 @@
       "color": "Gray Echo",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=12",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/12/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-70d17f3e4b6b",
@@ -53171,9 +53171,9 @@
       "color": "Fresh Pear-Dark Olive",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=13",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/13/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-83b3683487be",
@@ -53184,9 +53184,9 @@
       "color": "Ruby Shimmer-Royal Sapphire",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=14",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/14/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-d3262a6a538b",
@@ -53197,9 +53197,9 @@
       "color": "PUMA Black-Ultra Red",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=16",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/16/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-6f33d8801093",
@@ -53210,9 +53210,9 @@
       "color": "Inky Depths-Ultra Red",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=17",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/17/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-149d793cc6ec",
@@ -53223,9 +53223,9 @@
       "color": "Zen Blue-Gray Echo",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=19",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/19/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-95fffaa9d4b9",
@@ -53236,9 +53236,9 @@
       "color": "Sunny Lime-PUMA Silver",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/20/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-003a6bd161c5",
@@ -53249,9 +53249,9 @@
       "color": "PUMA Team Royal-Vibrant Blue",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=21",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/21/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-cb34437936f6",
@@ -53262,9 +53262,9 @@
       "color": "PUMA Black-Flat Dark Gray",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=24",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/24/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-2c321cdc52c2",
@@ -53275,9 +53275,9 @@
       "color": "Slate Sky-Gray Sky",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=27",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/27/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-ecedd3171010",
@@ -53288,9 +53288,9 @@
       "color": "Mouse Gray-Evening Blue",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=28",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/28/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-c7c69acaada0",
@@ -53301,9 +53301,9 @@
       "color": "Créme De Mint-Moody Gray",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=31",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/31/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-90288eafea01",
@@ -53314,9 +53314,9 @@
       "color": "Ultra Red-Red Rhythm",
       "productSource": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=32",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/312125/32/sv01/fnd/PNA/fmt/png/MagMax-NITRO%E2%84%A2-2-Men's-Road-Running-Shoes",
-      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=07",
-      "identityEvidenceSha256": "05287b2d86de5e4616c8952ab98463d7764d48df68e33352459e954eed2c8243",
-      "checkedAt": "2026-12-15T14:50:58.069Z"
+      "sourceUrl": "https://us.puma.com/us/en/pd/magmax-nitro-2-mens-road-running-shoes/312125?swatch=20",
+      "identityEvidenceSha256": "4d217b585e05e8e9a633c4fb467420a02977c027be82bd74cba9ab7fa3b4321a",
+      "checkedAt": "2026-12-19T13:37:38.109Z"
     },
     {
       "id": "shoe-ff9d9ae6ac9b",
@@ -53497,8 +53497,8 @@
       "productSource": "https://www.altrarunning.com/en-us/products/mens-torin-st-al0a85uv?variant=50923180884135",
       "imageSource": "https://www.altrarunning.com/cdn/shop/files/AL0A85UV84D-HERO.png?v=1782754840&width=1200",
       "sourceUrl": "https://www.altrarunning.com/en-us/products/mens-torin-st-al0a85uv",
-      "identityEvidenceSha256": "6b144a636a3fe21222114dc3216d694781efaac54c4486496a17ac3c60c82e12",
-      "checkedAt": "2026-12-12T10:22:10.866Z"
+      "identityEvidenceSha256": "e8d448173d79c86ad873287c27d3a24c262c9eeab70e504269bdcd3c06abce91",
+      "checkedAt": "2026-12-19T13:37:50.179Z"
     },
     {
       "id": "shoe-468c8b721139",
@@ -53523,8 +53523,8 @@
       "productSource": "https://us.puma.com/us/en/pd/voyage-nitro-4-terrains-mens-trail-running-shoes/311526?swatch=01",
       "imageSource": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/311526/01/sv01/fnd/PNA/fmt/png/Voyage-NITRO%E2%84%A2-4-Terrains-Men's-Trail-Running-Shoes",
       "sourceUrl": "https://us.puma.com/us/en/pd/voyage-nitro-4-terrains-mens-trail-running-shoes/311526?swatch=01",
-      "identityEvidenceSha256": "b1dd2e61d57f442ecedbb057bdbeb32cb2d2065fb8e82e8f7e9ca560ef6d2caf",
-      "checkedAt": "2026-12-12T10:21:56.146Z"
+      "identityEvidenceSha256": "bf6458d2c189aa14f8833c552fde54e4da4b859140364cb4454397bcb213b60e",
+      "checkedAt": "2026-12-19T13:37:36.072Z"
     },
     {
       "id": "shoe-9bfde422868a",
@@ -53562,8 +53562,8 @@
       "productSource": "https://emea.mizuno.com/eu/en/wave-rider-30m/J1GM262057.html",
       "imageSource": "https://emea.mizuno.com/dw/image/v2/BDBS_PRD/on/demandware.static/-/Sites-masterCatalog_Mizuno/default/dw0ce11c15/AW26/Footwear/SH_J1GM262057_10.png?sw=950&sh=950",
       "sourceUrl": "https://emea.mizuno.com/eu/en/wave-rider-30m/J1GM262057.html",
-      "identityEvidenceSha256": "e9cf04a74f74f33e8d8178c5ec49209ca78bc3af53bf40a165de5e2276b23f70",
-      "checkedAt": "2026-12-18T07:10:23.801Z"
+      "identityEvidenceSha256": "dc1831a968c2085d49a9ed5b464e684b311d70fa4fde2eadf8f9a26556c714b2",
+      "checkedAt": "2026-12-19T13:33:53.269Z"
     },
     {
       "id": "nike-zoomfly6",
@@ -53770,8 +53770,8 @@
       "productSource": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-m47MwihM/IO9916-101",
       "imageSource": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/82000f7b-aa20-4fed-8210-d6f4dd0e35da/W+NIKE+VOMERO+PLUS+ESS.png",
       "sourceUrl": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-m47MwihM/IO9916-101",
-      "identityEvidenceSha256": "b8f354c23481bc34bf8b5c218dc5a0ed6086b6a18deb1f850e829c1a5121987d",
-      "checkedAt": "2026-12-12T10:22:03.624Z"
+      "identityEvidenceSha256": "8a6ddf2668eb34ecccb859c75ed68df3ef9e06eb5a393a06f9e4edcaacbc2a0e",
+      "checkedAt": "2026-12-19T13:37:42.632Z"
     },
     {
       "id": "shoe-e225f7b024f3",
@@ -53835,8 +53835,8 @@
       "productSource": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-m47MwihM/HV8154-110",
       "imageSource": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/63cac2f4-1888-47c6-94ee-ce3c4ed200fd/W+NIKE+VOMERO+PLUS.png",
       "sourceUrl": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-m47MwihM/HV8154-110",
-      "identityEvidenceSha256": "01066cd730b48879f775324697a88d72c373ef8992fea88cba0227c79421a687",
-      "checkedAt": "2026-12-12T10:22:04.262Z"
+      "identityEvidenceSha256": "66684d395fdc5ea887cfcfa7fdca793c755c04b495311a39e131b3ea22dad30d",
+      "checkedAt": "2026-12-19T13:37:43.333Z"
     },
     {
       "id": "shoe-c1dfde342c4c",
@@ -53848,8 +53848,8 @@
       "productSource": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4-42-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-wsTF7yIV/IB1881-003",
       "imageSource": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/978fc05d-a2fc-4c69-bdda-ecca00671a1e/W+NIKE+AIR+ZOOM+PEGASUS+42.png",
       "sourceUrl": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4-42-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-wsTF7yIV/IB1881-003",
-      "identityEvidenceSha256": "ac7e8152c3745be764aeab9b7e2364a5533159c286ab7161daa1e44829addc65",
-      "checkedAt": "2026-12-12T10:22:13.833Z"
+      "identityEvidenceSha256": "6abf3e4ac087e85abd329c8cb24bdb4e492f869f517c4cbdb7b9044e02699386",
+      "checkedAt": "2026-12-19T13:37:53.894Z"
     },
     {
       "id": "shoe-0d885e3f36b4",
@@ -53861,8 +53861,8 @@
       "productSource": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4-42-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-wsTF7yIV/IB1881-001",
       "imageSource": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/477482d2-8c60-4e50-a9b4-665d2f681d67/W+NIKE+AIR+ZOOM+PEGASUS+42.png",
       "sourceUrl": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%ED%8E%98%EA%B0%80%EC%88%98%EC%8A%A4-42-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-wsTF7yIV/IB1881-001",
-      "identityEvidenceSha256": "dcf26a3c586e4ce31ba6cada88bb6ccb87b6c1c313648f1727ba6102273e430f",
-      "checkedAt": "2026-12-12T10:22:14.288Z"
+      "identityEvidenceSha256": "7692cc85655ed9976c059c57592eb689830f636846f4dddc57e04d398647ef74",
+      "checkedAt": "2026-12-19T13:37:54.576Z"
     },
     {
       "id": "shoe-74d8253bc8ec",
@@ -53874,8 +53874,8 @@
       "productSource": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/IQ0468-001",
       "imageSource": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/de572aaa-8ed3-4fe6-81cc-eacd93885a98/W+NIKE+VOMERO+18+VIS.png",
       "sourceUrl": "https://www.nike.com/kr/t/%EB%82%98%EC%9D%B4%ED%82%A4-%EB%B3%B4%EB%A9%94%EB%A1%9C-18-%EC%97%AC%EC%84%B1-%EB%A1%9C%EB%93%9C-%EB%9F%AC%EB%8B%9D%ED%99%94-t2gD5z3G/IQ0468-001",
-      "identityEvidenceSha256": "e767d3792d377a9e6313205814f53af415d9a34922f88e1eda66ba1f0a15a8c3",
-      "checkedAt": "2026-12-12T10:22:15.002Z"
+      "identityEvidenceSha256": "7f7b21621e666568d4030cf6d7947e65618a7bfef5ea37390ba43842f6afb756",
+      "checkedAt": "2026-12-19T13:37:55.962Z"
     },
     {
       "id": "shoe-2f15d30e67d5",
