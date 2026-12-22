@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T22:39:18.518Z",
+  "checkedAt": "2026-12-22T10:09:43.803Z",
   "source": "RunRepeat",
   "sourceUrl": "https://runrepeat.com/catalog/running-shoes",
   "metric": "published-page-views",
@@ -421,7 +421,7 @@
       "model": "Salomon Aero Blaze 4 GRVL",
       "value": 4535,
       "evidenceUrl": "https://runrepeat.com/salomon-aero-blaze-4-grvl",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=9",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
       "rank": 62
     },
     {
@@ -461,7 +461,7 @@
       "model": "Salomon S/Lab Pulsar 4",
       "value": 617,
       "evidenceUrl": "https://runrepeat.com/salomon-s-lab-pulsar-4",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=17",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=18",
       "rank": 98
     },
     {
@@ -509,7 +509,7 @@
       "model": "Brooks Cascadia 20",
       "value": 4867,
       "evidenceUrl": "https://runrepeat.com/brooks-cascadia-20",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
       "rank": 59
     },
     {
@@ -581,7 +581,7 @@
       "model": "ASICS Gel Cumulus 28",
       "value": 8018,
       "evidenceUrl": "https://runrepeat.com/asics-gel-cumulus-28",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=2",
       "rank": 39
     },
     {
