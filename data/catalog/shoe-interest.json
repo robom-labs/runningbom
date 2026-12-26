@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T09:55:18.101Z",
+  "checkedAt": "2026-12-26T19:26:21.308Z",
   "source": "RunRepeat",
   "sourceUrl": "https://runrepeat.com/catalog/running-shoes",
   "metric": "published-page-views",
@@ -149,7 +149,7 @@
       "model": "HOKA Rocket X 3",
       "value": 5407,
       "evidenceUrl": "https://runrepeat.com/hoka-rocket-x-3",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=6",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
       "rank": 51
     },
     {
@@ -605,7 +605,7 @@
       "model": "ASICS Magic Speed 5",
       "value": 7010,
       "evidenceUrl": "https://runrepeat.com/asics-magic-speed-5",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=11",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=10",
       "rank": 40
     },
     {
@@ -653,7 +653,7 @@
       "model": "adidas Galaxy 7",
       "value": 2287,
       "evidenceUrl": "https://runrepeat.com/adidas-galaxy-7",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=9",
       "rank": 86
     },
     {
