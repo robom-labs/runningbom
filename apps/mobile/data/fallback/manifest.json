@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "static-fa364e9e048ae5eacaa4",
-  "generatedAt": "2026-12-27T22:25:02.410Z",
+  "contentVersion": "static-8a89a2746fbcc1738bfe",
+  "generatedAt": "2026-12-28T22:37:44.368Z",
   "minimumAppVersion": "0.19.0",
   "checksums": {
-    "races.json": "09098115794b81633b96c238a5270e5046af42bbb53dc581a023a2654b20d9fc",
+    "races.json": "39d57906c244a68dc153e58aae83622f0517f10dcc09cdd34884ebc30b61f4ba",
     "shoes.json": "6995c88202f71b27a4683bde2cdd48521e25f6be18d8013f375e0d0f62bb7ea3",
     "upcoming-shoes.json": "8cb8da12ddd7b39aaa145571c915d3521cc9398a713879ddb8ca9c462cd23378",
     "coaching.json": "b74bb0f52aed26946bbdd9fe1a9f36c8b4d3b25e9d5dd1ab90643467aa0f3ce4"
   },
   "sizes": {
-    "races.json": 29712,
+    "races.json": 28746,
     "shoes.json": 7183,
     "upcoming-shoes.json": 238,
     "coaching.json": 1582015
   },
   "recordCounts": {
-    "races.json": 26,
+    "races.json": 25,
     "shoes.json": 8,
     "upcoming-shoes.json": 0,
     "coaching.json": 60
