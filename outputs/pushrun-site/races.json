@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.28-race-data-172",
+  "version": "2026.12.28-race-data-173",
   "sources": [
     "마라톤온라인",
     "마라톤GO",
@@ -29,7 +29,7 @@
       "status": "closed",
       "courseLabel": "10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.01",
@@ -53,7 +53,7 @@
       "status": "closed",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.03",
@@ -76,7 +76,7 @@
       "status": "closed",
       "courseLabel": "10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.09",
@@ -98,7 +98,7 @@
       "status": "open",
       "courseLabel": "12km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.10",
@@ -122,7 +122,7 @@
       "status": "open",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.10",
@@ -144,7 +144,7 @@
       "status": "open",
       "courseLabel": "7km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.10",
@@ -169,7 +169,7 @@
       "status": "closed",
       "courseLabel": "Full,Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.16",
@@ -192,7 +192,7 @@
       "status": "open",
       "courseLabel": "10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.17",
@@ -214,7 +214,7 @@
       "status": "open",
       "courseLabel": "20km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.23",
@@ -238,7 +238,7 @@
       "status": "open",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.23",
@@ -260,7 +260,7 @@
       "status": "open",
       "courseLabel": "6.32km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.24",
@@ -282,7 +282,7 @@
       "status": "open",
       "courseLabel": "17k",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.30",
@@ -307,7 +307,7 @@
       "status": "open",
       "courseLabel": "10K,5K,600m,1.2km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.30",
@@ -331,7 +331,7 @@
       "status": "open",
       "courseLabel": "Half,10K,32km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.01.31",
@@ -354,7 +354,7 @@
       "status": "open",
       "courseLabel": "10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.02.13",
@@ -378,7 +378,7 @@
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
       "registrationDataStatus": "needs-review",
       "registrationDataIssue": "원문 접수 기간이 대회일 이후로 표시돼 상태를 자동 확정하지 않았습니다.",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.02.14",
@@ -401,7 +401,7 @@
       "status": "open",
       "courseLabel": "10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.02.14",
@@ -423,7 +423,7 @@
       "status": "open",
       "courseLabel": "22km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "희망드림 제24회 동계마라톤대회",
@@ -469,11 +469,11 @@
       "registrationOpenAt": "2026-11-04T00:00:00+09:00",
       "registrationCloseAt": "2027-02-14T23:59:00+09:00",
       "registrationOpenTimeConfirmed": false,
-      "registrationPeriodLabel": "11/04 - 02/14",
+      "registrationPeriodLabel": "11/04 - 02/11",
       "registrationPeriodSource": "마라톤GO 공개 일정 상세",
-      "sourceDetailUrl": "https://marathongo.co.kr/raceDetail/domestic/romantic-runner-marathon-2027-hope-youth-run",
+      "sourceDetailUrl": "https://marathongo.co.kr/raceDetail/domestic/2027-hope-youth-run",
       "sourceName": "마라톤GO",
-      "dataVerifiedAt": "2026-12-27T22:25:02.410Z",
+      "dataVerifiedAt": "2026-12-28T06:51:46.628Z",
       "status": "open",
       "courseLabel": "5K,10K,Half,32 km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
@@ -483,7 +483,7 @@
           "label": "10K",
           "distance": "10K",
           "opensAt": "2026-11-04T00:00:00+09:00",
-          "closesAt": "2027-02-14T23:59:00+09:00",
+          "closesAt": "2027-02-11T23:59:00+09:00",
           "timeConfirmed": false,
           "id": "10k"
         },
@@ -491,7 +491,7 @@
           "label": "10K",
           "distance": "10K",
           "opensAt": "2026-11-04T00:00:00+09:00",
-          "closesAt": "2027-02-11T23:59:00+09:00",
+          "closesAt": "2027-02-14T23:59:00+09:00",
           "timeConfirmed": false,
           "id": "10k-2"
         },
@@ -507,7 +507,7 @@
           "label": "5K",
           "distance": "5K",
           "opensAt": "2026-11-04T00:00:00+09:00",
-          "closesAt": "2027-02-14T23:59:00+09:00",
+          "closesAt": "2027-02-11T23:59:00+09:00",
           "timeConfirmed": false,
           "id": "5k"
         },
@@ -515,7 +515,7 @@
           "label": "5K",
           "distance": "5K",
           "opensAt": "2026-11-04T00:00:00+09:00",
-          "closesAt": "2027-02-11T23:59:00+09:00",
+          "closesAt": "2027-02-14T23:59:00+09:00",
           "timeConfirmed": false,
           "id": "5k-2"
         },
@@ -523,7 +523,7 @@
           "label": "Half",
           "distance": "Half",
           "opensAt": "2026-11-04T00:00:00+09:00",
-          "closesAt": "2027-02-14T23:59:00+09:00",
+          "closesAt": "2027-02-11T23:59:00+09:00",
           "timeConfirmed": false,
           "id": "half"
         },
@@ -531,7 +531,7 @@
           "label": "Half",
           "distance": "Half",
           "opensAt": "2026-11-04T00:00:00+09:00",
-          "closesAt": "2027-02-11T23:59:00+09:00",
+          "closesAt": "2027-02-14T23:59:00+09:00",
           "timeConfirmed": false,
           "id": "half-2"
         }
@@ -559,7 +559,7 @@
       "status": "closed",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.02.20",
@@ -583,7 +583,7 @@
       "status": "open",
       "courseLabel": "Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.02.21",
@@ -608,7 +608,7 @@
       "status": "open",
       "courseLabel": "Full,Half,10K,5K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.02.27",
@@ -633,7 +633,7 @@
       "status": "open",
       "courseLabel": "Half,10K,5K,32km",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.03.21",
@@ -658,7 +658,7 @@
       "status": "closed",
       "courseLabel": "Full,10K",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     },
     {
       "name": "2027.04.18",
@@ -684,7 +684,7 @@
       "status": "open",
       "courseLabel": "Half,10K,3km 슬로우조깅",
       "linkVerifiedFrom": "마라톤GO 공개 일정 상세",
-      "lastObservedAt": "2026-12-27T22:25:02.410Z"
+      "lastObservedAt": "2026-12-28T06:51:46.628Z"
     }
   ],
   "lastSuccessfulRefreshAt": "2026-12-27T22:25:02.410Z",
@@ -695,7 +695,7 @@
     "rule": "필수 필드와 정적 검증을 통과한 값만 게시"
   },
   "sourceRefreshAudit": {
-    "checkedAt": "2026-12-27T22:25:02.410Z",
+    "checkedAt": "2026-12-28T06:51:46.628Z",
     "targets": [
       {
         "url": "https://marathongo.co.kr/raceDetail/domestic/1231run-jgm-run",
@@ -718,6 +718,11 @@
         "reason": "필수 일정 필드 부족"
       },
       {
+        "url": "https://marathongo.co.kr/raceDetail/domestic/2027-hope-youth-run",
+        "outcome": "parsed",
+        "raceDate": "2027-02-20"
+      },
+      {
         "url": "https://marathongo.co.kr/raceDetail/domestic/2027-neverstop-1500k-team-marathon",
         "outcome": "failed",
         "reason": "필수 일정 필드 부족"
@@ -728,19 +733,9 @@
         "raceDate": "2026-12-27"
       },
       {
-        "url": "https://marathongo.co.kr/raceDetail/domestic/romantic-runner-marathon-2027-hope-youth-run",
-        "outcome": "parsed",
-        "raceDate": "2027-02-20"
-      },
-      {
         "url": "https://marathongo.co.kr/raceDetail/domestic/hope-dream-24th-winter-marathon-2027",
         "outcome": "failed",
         "reason": "필수 일정 필드 부족"
-      },
-      {
-        "url": "https://marathongo.co.kr/raceDetail/domestic/2027-hope-youth-run",
-        "outcome": "parsed",
-        "raceDate": "2027-02-20"
       },
       {
         "url": "https://marathongo.co.kr/raceDetail/domestic/19th-jecheon-irimji-samhan-green-naked-marathon-2027",
@@ -856,6 +851,11 @@
         "url": "https://marathongo.co.kr/raceDetail/domestic/marathon-canceled-running-festival-2026",
         "outcome": "parsed",
         "raceDate": "2026-12-28"
+      },
+      {
+        "url": "https://marathongo.co.kr/raceDetail/domestic/romantic-runner-marathon-2027-hope-youth-run",
+        "outcome": "parsed",
+        "raceDate": "2027-02-20"
       },
       {
         "url": "https://marathongo.co.kr/raceDetail/domestic/snow-trail-run-taebaek-2027",
