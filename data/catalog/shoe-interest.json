@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T21:21:58.751Z",
+  "checkedAt": "2026-12-31T10:50:39.939Z",
   "source": "RunRepeat",
   "sourceUrl": "https://runrepeat.com/catalog/running-shoes",
   "metric": "published-page-views",
@@ -91,7 +91,7 @@
     {
       "item_id": "shoe-c0400e55dd93",
       "model": "HOKA Challenger 8",
-      "value": 6271,
+      "value": 6400,
       "evidenceUrl": "https://runrepeat.com/hoka-challenger-8",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
       "rank": 45
@@ -102,15 +102,15 @@
       "value": 4990,
       "evidenceUrl": "https://runrepeat.com/hoka-clifton-pro",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 56
+      "rank": 55
     },
     {
       "item_id": "shoe-70f6433d33aa",
       "model": "HOKA Gaviota 6",
-      "value": 3888,
+      "value": 4011,
       "evidenceUrl": "https://runrepeat.com/hoka-gaviota-6",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=5",
-      "rank": 69
+      "rank": 65
     },
     {
       "item_id": "shoe-69a4346a83b2",
@@ -126,7 +126,7 @@
       "value": 5781,
       "evidenceUrl": "https://runrepeat.com/hoka-clifton-11-gtx",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 49
+      "rank": 48
     },
     {
       "item_id": "shoe-f938a498aa80",
@@ -139,10 +139,10 @@
     {
       "item_id": "shoe-15413687e801",
       "model": "HOKA Arahi 9",
-      "value": 3758,
+      "value": 3814,
       "evidenceUrl": "https://runrepeat.com/hoka-arahi-9",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=11",
-      "rank": 75
+      "rank": 70
     },
     {
       "item_id": "shoe-30ac1dcdf217",
@@ -150,12 +150,12 @@
       "value": 5821,
       "evidenceUrl": "https://runrepeat.com/hoka-rocket-x-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=6",
-      "rank": 48
+      "rank": 47
     },
     {
       "item_id": "shoe-28c3e7c62837",
       "model": "HOKA Tecton X 4",
-      "value": 8657,
+      "value": 8642,
       "evidenceUrl": "https://runrepeat.com/hoka-tecton-x-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=5",
       "rank": 36
@@ -166,7 +166,7 @@
       "value": 2100,
       "evidenceUrl": "https://runrepeat.com/hoka-mafate-x",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=13",
-      "rank": 89
+      "rank": 88
     },
     {
       "item_id": "shoe-8e681f264cc1",
@@ -182,15 +182,15 @@
       "value": 3453,
       "evidenceUrl": "https://runrepeat.com/hoka-rocket-x-trail",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 80
+      "rank": 79
     },
     {
       "item_id": "shoe-b08de6b8540e",
       "model": "HOKA Speedgoat 6",
       "value": 1795,
       "evidenceUrl": "https://runrepeat.com/hoka-speedgoat-6",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
-      "rank": 92
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
+      "rank": 91
     },
     {
       "item_id": "shoe-de33814003e1",
@@ -198,7 +198,7 @@
       "value": 2157,
       "evidenceUrl": "https://runrepeat.com/hoka-tecton-x-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=2",
-      "rank": 88
+      "rank": 87
     },
     {
       "item_id": "shoe-745aa0bba61f",
@@ -206,7 +206,7 @@
       "value": 5631,
       "evidenceUrl": "https://runrepeat.com/hoka-cielo-x-1-3-0",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 51
+      "rank": 50
     },
     {
       "item_id": "shoe-a9182cdb02df",
@@ -214,15 +214,15 @@
       "value": 4340,
       "evidenceUrl": "https://runrepeat.com/hoka-mach-x-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=10",
-      "rank": 64
+      "rank": 63
     },
     {
       "item_id": "shoe-aa5f7b982665",
       "model": "HOKA Skyward X",
-      "value": 1575,
+      "value": 1576,
       "evidenceUrl": "https://runrepeat.com/hoka-skyward-x",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 95
+      "rank": 94
     },
     {
       "item_id": "shoe-5cf50a5552e1",
@@ -254,7 +254,7 @@
       "value": 4930,
       "evidenceUrl": "https://runrepeat.com/altra-lone-peak-9",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=4",
-      "rank": 59
+      "rank": 58
     },
     {
       "item_id": "shoe-3d187a4e40e7",
@@ -278,15 +278,15 @@
       "value": 1865,
       "evidenceUrl": "https://runrepeat.com/altra-timp-6",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=10",
-      "rank": 91
+      "rank": 90
     },
     {
       "item_id": "shoe-8ba758755f04",
       "model": "Altra Experience Flow 3",
-      "value": 3657,
+      "value": 3724,
       "evidenceUrl": "https://runrepeat.com/altra-experience-flow-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=11",
-      "rank": 78
+      "rank": 76
     },
     {
       "item_id": "shoe-34b29453ee6d",
@@ -294,7 +294,7 @@
       "value": 1581,
       "evidenceUrl": "https://runrepeat.com/altra-experience-flow-st",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=10",
-      "rank": 94
+      "rank": 93
     },
     {
       "item_id": "shoe-ed9c8c7e1c36",
@@ -302,7 +302,7 @@
       "value": 3264,
       "evidenceUrl": "https://runrepeat.com/on-cloudmonster",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 82
+      "rank": 81
     },
     {
       "item_id": "shoe-cab913788c7a",
@@ -339,7 +339,7 @@
     {
       "item_id": "shoe-676682f543ca",
       "model": "KIPRUN Kipsummit Max",
-      "value": 3945,
+      "value": 3990,
       "evidenceUrl": "https://runrepeat.com/kiprun-kipsummit-max",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=5",
       "rank": 66
@@ -350,7 +350,7 @@
       "value": 3632,
       "evidenceUrl": "https://runrepeat.com/kiprun-kipstorm-elite",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 79
+      "rank": 78
     },
     {
       "item_id": "shoe-ff9d9ae6ac9b",
@@ -358,7 +358,7 @@
       "value": 1694,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-elite-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
-      "rank": 93
+      "rank": 92
     },
     {
       "item_id": "shoe-f0466d19d18a",
@@ -395,10 +395,10 @@
     {
       "item_id": "shoe-74bbd4a084f1",
       "model": "Mizuno Wave Inspire 22",
-      "value": 2253,
+      "value": 2347,
       "evidenceUrl": "https://runrepeat.com/mizuno-wave-inspire-22",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=5",
-      "rank": 86
+      "rank": 85
     },
     {
       "item_id": "shoe-1e0f846cb41a",
@@ -406,15 +406,15 @@
       "value": 5582,
       "evidenceUrl": "https://runrepeat.com/mizuno-wave-rider-30",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=9",
-      "rank": 52
+      "rank": 51
     },
     {
       "item_id": "shoe-bfa14fe681a1",
       "model": "Mizuno Neo Zen 2",
-      "value": 4456,
+      "value": 4524,
       "evidenceUrl": "https://runrepeat.com/mizuno-neo-zen-2",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=5",
-      "rank": 62
+      "rank": 61
     },
     {
       "item_id": "shoe-eb155fec4be3",
@@ -422,30 +422,22 @@
       "value": 4934,
       "evidenceUrl": "https://runrepeat.com/salomon-aero-blaze-4-grvl",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 58
+      "rank": 57
     },
     {
       "item_id": "shoe-726004e8a47f",
       "model": "Salomon Aero Glide 4 GRVL",
-      "value": 7184,
+      "value": 7290,
       "evidenceUrl": "https://runrepeat.com/salomon-aero-glide-4-grvl",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=5",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=6",
       "rank": 41
-    },
-    {
-      "item_id": "shoe-4d0be7d4cd06",
-      "model": "Salomon Aero Glide 4",
-      "value": 5887,
-      "evidenceUrl": "https://runrepeat.com/salomon-aero-glide-4",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=4",
-      "rank": 47
     },
     {
       "item_id": "shoe-4bbf7d24a76e",
       "model": "Salomon Genesis 2",
       "value": 3807,
       "evidenceUrl": "https://runrepeat.com/salomon-genesis-2",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=10",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
       "rank": 72
     },
     {
@@ -454,7 +446,7 @@
       "value": 3347,
       "evidenceUrl": "https://runrepeat.com/salomon-ultra-glide-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
-      "rank": 81
+      "rank": 80
     },
     {
       "item_id": "shoe-38ed9fd533fe",
@@ -462,7 +454,7 @@
       "value": 678,
       "evidenceUrl": "https://runrepeat.com/salomon-s-lab-pulsar-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=17",
-      "rank": 98
+      "rank": 97
     },
     {
       "item_id": "shoe-0b4cf830d938",
@@ -470,7 +462,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-5a63abca4f74",
@@ -510,7 +502,7 @@
       "value": 4916,
       "evidenceUrl": "https://runrepeat.com/brooks-cascadia-20",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 60
+      "rank": 59
     },
     {
       "item_id": "shoe-01278f532f43",
@@ -518,7 +510,7 @@
       "value": 2574,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-trail",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=6",
-      "rank": 84
+      "rank": 83
     },
     {
       "item_id": "shoe-3a8532b474b0",
@@ -547,7 +539,7 @@
     {
       "item_id": "shoe-9a2a0f118e28",
       "model": "ASICS Gel Kayano 33",
-      "value": 15064,
+      "value": 15318,
       "evidenceUrl": "https://runrepeat.com/asics-gel-kayano-33",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=5",
       "rank": 18
@@ -563,7 +555,7 @@
     {
       "item_id": "shoe-4224c3cad6f4",
       "model": "ASICS GT 2000 15",
-      "value": 22869,
+      "value": 23581,
       "evidenceUrl": "https://runrepeat.com/asics-gt-2000-15",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
       "rank": 9
@@ -579,7 +571,7 @@
     {
       "item_id": "shoe-0d15c760aa29",
       "model": "ASICS Gel Cumulus 28",
-      "value": 7949,
+      "value": 8069,
       "evidenceUrl": "https://runrepeat.com/asics-gel-cumulus-28",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
       "rank": 37
@@ -589,7 +581,7 @@
       "model": "ASICS Novablast 6 GTX",
       "value": 8880,
       "evidenceUrl": "https://runrepeat.com/asics-novablast-6-gtx",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=9",
       "rank": 34
     },
     {
@@ -598,7 +590,7 @@
       "value": 3814,
       "evidenceUrl": "https://runrepeat.com/asics-gel-excite-11",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
-      "rank": 70
+      "rank": 69
     },
     {
       "item_id": "shoe-f0cf27dee560",
@@ -614,7 +606,7 @@
       "value": 3209,
       "evidenceUrl": "https://runrepeat.com/asics-gt-1000-15",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
-      "rank": 83
+      "rank": 82
     },
     {
       "item_id": "shoe-41ec3ea8d26e",
@@ -622,7 +614,7 @@
       "value": 2210,
       "evidenceUrl": "https://runrepeat.com/asics-glideride-max-2",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=7",
-      "rank": 87
+      "rank": 86
     },
     {
       "item_id": "shoe-c5ef21503010",
@@ -630,7 +622,7 @@
       "value": 14403,
       "evidenceUrl": "https://runrepeat.com/adidas-adizero-adios-pro-5",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=2",
-      "rank": 20
+      "rank": 19
     },
     {
       "item_id": "shoe-91c58941c098",
@@ -654,7 +646,7 @@
       "value": 1972,
       "evidenceUrl": "https://runrepeat.com/adidas-galaxy-7",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=9",
-      "rank": 90
+      "rank": 89
     },
     {
       "item_id": "shoe-1c12df656d7c",
@@ -670,7 +662,7 @@
       "value": 2567,
       "evidenceUrl": "https://runrepeat.com/adidas-runfalcon-5",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=14",
-      "rank": 85
+      "rank": 84
     },
     {
       "item_id": "shoe-e4c5d8bd0820",
@@ -678,7 +670,7 @@
       "value": 5144,
       "evidenceUrl": "https://runrepeat.com/adidas-adizero-takumi-sen-11",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=4",
-      "rank": 54
+      "rank": 53
     },
     {
       "item_id": "shoe-db71d2f06c1a",
@@ -694,7 +686,7 @@
       "value": 4992,
       "evidenceUrl": "https://runrepeat.com/adidas-supernova-rise-2",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=2",
-      "rank": 55
+      "rank": 54
     },
     {
       "item_id": "shoe-d2f23d9224df",
@@ -702,7 +694,7 @@
       "value": 4976,
       "evidenceUrl": "https://runrepeat.com/adidas-galaxy-8",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=13",
-      "rank": 57
+      "rank": 56
     },
     {
       "item_id": "shoe-0d4a4008b6a0",
@@ -725,16 +717,16 @@
       "model": "adidas Duramo Speed 2",
       "value": 3725,
       "evidenceUrl": "https://runrepeat.com/adidas-duramo-speed-2",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=9",
-      "rank": 76
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
+      "rank": 75
     },
     {
       "item_id": "shoe-ee32b806b016",
       "model": "adidas Adizero Adios 9",
-      "value": 5267,
+      "value": 5322,
       "evidenceUrl": "https://runrepeat.com/adidas-adizero-adios-9",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=5",
-      "rank": 53
+      "rank": 52
     },
     {
       "item_id": "shoe-d210d51441b7",
@@ -742,7 +734,7 @@
       "value": 4365,
       "evidenceUrl": "https://runrepeat.com/adidas-adizero-prime-x-3-strung",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=2",
-      "rank": 63
+      "rank": 62
     },
     {
       "item_id": "shoe-207dc9e6f0e0",
@@ -757,8 +749,8 @@
       "model": "adidas Hyperboost GTX",
       "value": 4839,
       "evidenceUrl": "https://runrepeat.com/adidas-hyperboost-gtx",
-      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=4",
-      "rank": 61
+      "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
+      "rank": 60
     },
     {
       "item_id": "shoe-ea82d6e1974b",
@@ -766,7 +758,7 @@
       "value": 5669,
       "evidenceUrl": "https://runrepeat.com/adidas-supernova-prima-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=6",
-      "rank": 50
+      "rank": 49
     },
     {
       "item_id": "shoe-cf23b34b7b8c",
@@ -774,7 +766,7 @@
       "value": 1183,
       "evidenceUrl": "https://runrepeat.com/adidas-adizero-adios-pro-evo-2",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=14",
-      "rank": 97
+      "rank": 96
     },
     {
       "item_id": "shoe-fc501fecfa1d",
@@ -782,7 +774,7 @@
       "value": 1502,
       "evidenceUrl": "https://runrepeat.com/adidas-duramo-speed",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
-      "rank": 96
+      "rank": 95
     },
     {
       "item_id": "shoe-78dd911447c2",
@@ -795,10 +787,10 @@
     {
       "item_id": "nike-alphafly4-announced",
       "model": "Nike Alphafly 4",
-      "value": 14478,
+      "value": 14134,
       "evidenceUrl": "https://runrepeat.com/nike-alphafly-4",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=3",
-      "rank": 19
+      "rank": 20
     },
     {
       "item_id": "shoe-8bd93fa37950",
@@ -806,7 +798,7 @@
       "value": 1694,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-elite-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
-      "rank": 93
+      "rank": 92
     },
     {
       "item_id": "shoe-e68460c9ef68",
@@ -814,7 +806,7 @@
       "value": 1694,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-elite-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
-      "rank": 93
+      "rank": 92
     },
     {
       "item_id": "shoe-4eeaa7d38283",
@@ -822,7 +814,7 @@
       "value": 1694,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-elite-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
-      "rank": 93
+      "rank": 92
     },
     {
       "item_id": "shoe-c3e317d24d14",
@@ -830,7 +822,7 @@
       "value": 1694,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-elite-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
-      "rank": 93
+      "rank": 92
     },
     {
       "item_id": "shoe-41548a3b7663",
@@ -838,7 +830,7 @@
       "value": 1694,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-elite-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
-      "rank": 93
+      "rank": 92
     },
     {
       "item_id": "shoe-023d51e319a9",
@@ -846,7 +838,7 @@
       "value": 1694,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-elite-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
-      "rank": 93
+      "rank": 92
     },
     {
       "item_id": "shoe-95dccd06854e",
@@ -910,7 +902,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-8a3a8b3af1c8",
@@ -918,7 +910,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-36edaeb3c881",
@@ -926,7 +918,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-c60346522e93",
@@ -934,7 +926,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-dd05919b602a",
@@ -942,7 +934,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-154b562fa256",
@@ -950,7 +942,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-c9eafd2afb18",
@@ -958,7 +950,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-3bbc0fab801f",
@@ -966,7 +958,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-6ff63e3eb961",
@@ -974,7 +966,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-07c10fc2d777",
@@ -982,7 +974,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-8acc2b46296b",
@@ -990,7 +982,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-2ad5a703b2ed",
@@ -998,7 +990,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-07e42a10deb4",
@@ -1006,7 +998,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-fde1cc3948c0",
@@ -1014,7 +1006,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-6ddd92d9c557",
@@ -1022,7 +1014,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-b050861489a7",
@@ -1030,7 +1022,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-8fe8aa917e34",
@@ -1038,7 +1030,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-57d7f8fc8bf4",
@@ -1046,7 +1038,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-f04988a8b137",
@@ -1054,7 +1046,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-7e1112a8352a",
@@ -1062,7 +1054,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-837a92f8d6c5",
@@ -1070,7 +1062,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-399c5d0c73c8",
@@ -1078,7 +1070,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-d62e3cae735f",
@@ -1086,7 +1078,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-2f9b3de2a3f0",
@@ -1094,7 +1086,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-20226d504d45",
@@ -1102,7 +1094,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-33257b9cc1b5",
@@ -1110,7 +1102,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-0143d69fb4df",
@@ -1118,7 +1110,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-4adc6d97fb82",
@@ -1126,7 +1118,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-1eb457989cbf",
@@ -1134,7 +1126,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-0aa73a064879",
@@ -1142,7 +1134,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-d6aa06c8e9b5",
@@ -1150,7 +1142,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-dc771e7555a5",
@@ -1158,7 +1150,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-4e703f751db6",
@@ -1166,7 +1158,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-5395fb4dcbb2",
@@ -1174,7 +1166,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-ef921c72660e",
@@ -1182,7 +1174,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-9aac8d0f7211",
@@ -1190,7 +1182,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-37b7bb3882b2",
@@ -1198,7 +1190,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-79fb44c57f08",
@@ -1206,7 +1198,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-1eb11c38350a",
@@ -1214,7 +1206,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-105c23e353c3",
@@ -1222,7 +1214,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-6d1b0ed0bfe9",
@@ -1230,7 +1222,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-d68ea3987baa",
@@ -1238,7 +1230,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-891cb73d2bf5",
@@ -1246,7 +1238,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-ad61eb023ea7",
@@ -1254,7 +1246,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-d193f0c6907f",
@@ -1262,7 +1254,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-ba9e0d65d9bd",
@@ -1270,7 +1262,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-4b64759a3b12",
@@ -1278,7 +1270,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-ce9e6db6e6b3",
@@ -1286,7 +1278,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-862fd68c3b13",
@@ -1294,7 +1286,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-d956ea106b16",
@@ -1302,7 +1294,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-c3d3d45871ee",
@@ -1310,7 +1302,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-8b85c5280372",
@@ -1318,7 +1310,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-f296108e97f3",
@@ -1326,7 +1318,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-bd85825982ae",
@@ -1334,7 +1326,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-b085dc3e54a4",
@@ -1342,7 +1334,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-539fde2a3dff",
@@ -1350,7 +1342,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-c894b923a271",
@@ -1358,7 +1350,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-47f17eb75bb4",
@@ -1366,7 +1358,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-baa29ddb9318",
@@ -1374,7 +1366,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-8003f0769448",
@@ -1382,7 +1374,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-011a7467fedd",
@@ -1390,7 +1382,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-fee03649a052",
@@ -1398,7 +1390,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-391487a277b0",
@@ -1406,7 +1398,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-150e7f84db85",
@@ -1414,7 +1406,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-147e7c0b5ce0",
@@ -1422,7 +1414,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-3f890a141b4d",
@@ -1430,7 +1422,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-10a154e201d0",
@@ -1438,7 +1430,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-1f101a50f7cb",
@@ -1446,7 +1438,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-a7795923b9f3",
@@ -1454,7 +1446,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-8641dbe47105",
@@ -1462,7 +1454,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-5d21bae54fe2",
@@ -1470,7 +1462,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-9e4c3e75f49f",
@@ -1478,7 +1470,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-015e1087885b",
@@ -1486,7 +1478,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-246ccd41be02",
@@ -1494,7 +1486,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-25e716a94490",
@@ -1502,7 +1494,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-c4ed244e410a",
@@ -1510,7 +1502,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-e767866bc598",
@@ -1518,7 +1510,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-fdb00450c485",
@@ -1526,7 +1518,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-5201fedc2212",
@@ -1534,7 +1526,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-7446e86b1a82",
@@ -1542,7 +1534,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-b7697b1564c7",
@@ -1550,7 +1542,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-ff502f205233",
@@ -1558,7 +1550,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-0f22c7f076e7",
@@ -1566,7 +1558,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-96faa8545685",
@@ -1574,7 +1566,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-9da45b629e25",
@@ -1582,7 +1574,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-1ae2120214b8",
@@ -1590,7 +1582,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-99ec7a613213",
@@ -1598,7 +1590,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-0ec0213f2251",
@@ -1606,7 +1598,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-33efddf9d348",
@@ -1614,7 +1606,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-6e918b8d903c",
@@ -1622,7 +1614,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-10728521ec1c",
@@ -1630,7 +1622,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-2a99f9ca30a8",
@@ -1638,7 +1630,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-596d31422919",
@@ -1646,7 +1638,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-ddbcb33815fd",
@@ -1654,7 +1646,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-4a45793bcc2e",
@@ -1662,7 +1654,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-ccf8a9fc16e9",
@@ -1670,7 +1662,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-fb017d3e4f59",
@@ -1678,7 +1670,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-56c2f6b1434c",
@@ -1686,7 +1678,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-dc327b4c4cf4",
@@ -1694,7 +1686,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-3ce000ef9415",
@@ -1702,7 +1694,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-fce9ff27d154",
@@ -1710,7 +1702,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-1ac877208187",
@@ -1718,7 +1710,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-f0ef15aa30ac",
@@ -1726,7 +1718,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-e25740fb5abc",
@@ -1734,7 +1726,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-62f4e10e9b94",
@@ -1742,7 +1734,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-396f11767677",
@@ -1750,7 +1742,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-dd6f7a885ca8",
@@ -1758,7 +1750,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-a97b5bb79688",
@@ -1766,7 +1758,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-886bdccbe209",
@@ -1774,7 +1766,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-29d45a126938",
@@ -1782,7 +1774,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-2a7cdae50295",
@@ -1790,7 +1782,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-c375490fefcb",
@@ -1798,7 +1790,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-b71cb45984c7",
@@ -1806,7 +1798,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-fdd0c7df2a71",
@@ -1814,7 +1806,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-2bc44ddde4f7",
@@ -1822,7 +1814,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-107bcd60e2ed",
@@ -1830,7 +1822,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-2c0448e23018",
@@ -4318,7 +4310,7 @@
       "value": 1694,
       "evidenceUrl": "https://runrepeat.com/puma-deviate-nitro-elite-3",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=12",
-      "rank": 93
+      "rank": 92
     },
     {
       "item_id": "shoe-9bfde422868a",
@@ -5134,7 +5126,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-243e5a37a76f",
@@ -5142,7 +5134,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-603b0cfca213",
@@ -5150,7 +5142,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-86705533b180",
@@ -5158,7 +5150,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-d5abf44f0726",
@@ -5166,7 +5158,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-372da714c7cd",
@@ -5174,7 +5166,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-1da3b8953e78",
@@ -5182,7 +5174,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-d390bea8db47",
@@ -5190,7 +5182,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-7759332d3738",
@@ -5198,7 +5190,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-378c9179751e",
@@ -5206,7 +5198,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-a8c4d04f220d",
@@ -5214,7 +5206,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-f5affe95db11",
@@ -5222,7 +5214,7 @@
       "value": 4023,
       "evidenceUrl": "https://runrepeat.com/brooks-ghost-amp",
       "sourcePage": "https://runrepeat.com/catalog/running-shoes?page=8",
-      "rank": 65
+      "rank": 64
     },
     {
       "item_id": "shoe-2f635056e475",
